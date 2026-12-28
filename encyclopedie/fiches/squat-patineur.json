@@ -1,0 +1,24 @@
+{
+  "noms": ["Skater squat", "スケータースクワット"],
+  "anatomie": [
+    "Une seule jambe porte le corps : le quadriceps et le grand fessier remontent, le moyen fessier empêche le bassin de tomber et le genou de rentrer. [nous]",
+    "Dans un squat sur une jambe, le moyen fessier travaille à 64 % de sa force maximale et le grand fessier à 59 %. [distefano-2009] Une autre étude trouve davantage : 82 et 71 %. [boren-2011]",
+    "Le genou et la cheville y sont plus sollicités que dans une fente arrière. [comfort-2015]"
+  ],
+  "technique": [
+    "Un livre ou un coussin sous le genou arrière fixe la profondeur ; on l'enlève quand la descente reste lente jusqu'en bas. [nous]",
+    "Le buste se penche un peu et les bras vont devant : ils servent de contrepoids. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le genou rentre et le bassin penche.", "corriger": "C'est souvent un manque de force de la hanche : descendre moins, et renforcer le moyen fessier. [crossley-2011] [nous]" },
+    { "quoi": "On tombe dans les derniers centimètres.", "corriger": "Rehausser l'appui sous le genou arrière. [nous]" }
+  ],
+  "risques": [
+    "Le genou d'appui, qui porte deux fois plus que dans un squat. [nous]"
+  ],
+  "prudence": [
+    "Douleur autour de la rotule : revenir à la fente arrière, plus douce pour le genou. [comfort-2015]",
+    "Équilibre incertain : deux doigts sur un mur. [nous]"
+  ],
+  "videos": ["yt-patineur-physio"]
+}

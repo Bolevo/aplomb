@@ -1,0 +1,23 @@
+{
+  "noms": ["Cossack squat", "Kosakenkniebeuge", "コサックスクワット"],
+  "comme": "squat",
+  "anatomie": [
+    "Une jambe porte tout le corps en flexion profonde, l'autre s'étire de l'intérieur jusqu'à l'arrière de la cuisse. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "La pointe du pied de la jambe tendue peut se lever vers le plafond : la hanche s'ouvre mieux. [nous]",
+    "Se tenir à un meuble solide pour apprendre la profondeur. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le talon de la jambe pliée se décolle.", "corriger": "S'arrêter plus haut, ou assouplir d'abord la cheville avec la position accroupie. [nous]" }
+  ],
+  "risques": [
+    "Le genou, très plié et chargé d'un seul côté. [nous]",
+    "Les adducteurs de la jambe tendue, étirés sous charge. [nous]"
+  ],
+  "prudence": [
+    "Genou douloureux, ménisque abîmé ou conflit de hanche : choisir la fente latérale. [nous]"
+  ],
+  "videos": ["yt-cosaque-ff"]
+}

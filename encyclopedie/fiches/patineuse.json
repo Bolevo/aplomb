@@ -1,0 +1,22 @@
+{
+  "noms": ["Skater step", "Curtsy step", "Lateral skater"],
+  "anatomie": [
+    "Le pas part de côté : le moyen fessier pousse et freine, le quadriceps et le grand fessier tiennent la flexion. [nous]",
+    "Nous n'avons pas trouvé d'étude sur ce pas. [nous]"
+  ],
+  "technique": [
+    "Rester à la même hauteur d'un côté à l'autre, comme sous un plafond bas. [nous]",
+    "Le bras opposé part devant le genou plié et équilibre le corps. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le genou d'appui rentre.", "corriger": "Réduire le pas et poser le pied à plat, orteils devant. [nous]" },
+    { "quoi": "Le pied arrière se pose et prend le poids.", "corriger": "L'effleurer du bout des orteils seulement. [nous]" }
+  ],
+  "risques": [
+    "La cheville, si le pied arrive sur son bord externe. [nous]"
+  ],
+  "prudence": [
+    "Entorse récente de la cheville ou genou instable : faire de petits pas de côté, sans croiser. [nous]"
+  ],
+  "videos": []
+}

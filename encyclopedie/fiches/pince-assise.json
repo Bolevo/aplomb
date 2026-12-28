@@ -1,0 +1,22 @@
+{
+  "noms": ["Seated forward fold", "Paschimottanasana", "Vorwärtsbeuge", "長座体前屈", "坐姿前屈"],
+  "anatomie": [
+    "L'arrière des cuisses s'étire si le bassin bascule ; s'il reste en arrière, c'est le dos qui s'arrondit. [nous]",
+    "Des fractures de vertèbres ont été décrites chez des personnes aux os fragiles, après des postures de yoga dos plié. [sinaki-2013] [sfeir-2018]"
+  ],
+  "technique": [
+    "S'asseoir sur un coussin fait basculer le bassin. [nous]",
+    "Plier les genoux autant qu'il faut pour garder le dos long. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On tire sur les pieds.", "corriger": "Poser les mains et laisser le souffle faire descendre. [nous]" },
+    { "quoi": "Le dos fait toute la flexion.", "corriger": "Se redresser, basculer le bassin, repartir. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, plié longtemps et assis. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos ou sciatique : la jambe vers le ciel, sur le dos. [nous]"
+  ],
+  "videos": ["yt-pince-dannyb"]
+}

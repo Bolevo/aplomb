@@ -1,0 +1,22 @@
+{
+  "noms": ["Single-leg stretch", "Einbein-Strecker"],
+  "anatomie": [
+    "Le buste reste enroulé pendant que les jambes changent : les abdominaux tiennent, les fléchisseurs des hanches bougent. [nous]",
+    "Les relevés de buste complets font travailler le psoas plus que l'enroulement partiel ; garder le buste immobile dirige l'effort vers le ventre. [juker-1998] [nous]"
+  ],
+  "technique": [
+    "La jambe tendue est aussi basse que le dos collé au sol le permet. [nous]",
+    "Les mains accompagnent le tibia sans tirer le genou. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin roule d'un côté à l'autre.", "corriger": "Ralentir et rapprocher la jambe tendue du plafond. [nous]" },
+    { "quoi": "La nuque tire.", "corriger": "Poser la tête, ou la porter d'une main, et continuer avec les jambes. [nous]" }
+  ],
+  "risques": [
+    "La nuque, puis le bas du dos si la jambe descend trop. [nous]"
+  ],
+  "prudence": [
+    "Nuque douloureuse : tête posée. [nous]"
+  ],
+  "videos": ["yt-jambe-pilatesology"]
+}

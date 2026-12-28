@@ -1,0 +1,26 @@
+{
+  "noms": ["Utkatasana", "Chair pose", "Stuhlhaltung", "椅子のポーズ", "幻椅式"],
+  "anatomie": [
+    "Le corps reste immobile, genoux pliés : le quadriceps porte l'essentiel, le grand fessier et les muscles du dos retiennent le buste. [ni-2014] [kelley-2018]"
+  ],
+  "technique": [
+    "Reculer les hanches d'abord, comme vers un tabouret placé trop loin. [nous]",
+    "Les bras levés tirent le buste vers l'avant : les laisser devant soi si le dos se creuse. [nous]",
+    "Souffler régulièrement, même quand les cuisses brûlent. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bas du dos se creuse.", "corriger": "Baisser un peu les bras et rentrer les côtes. [nous]" },
+    { "quoi": "Le poids passe sur l'avant des pieds.", "corriger": "Pouvoir remuer les orteils à tout moment. [nous]" }
+  ],
+  "risques": [
+    "La tension monte pendant l'effort : dos au mur, la minimale a dépassé 115 mmHg chez presque tous les participants, jeunes et en bonne santé, après 50 secondes environ ; on les arrêtait là. Aucun incident n'a été relevé. [jones-2026]",
+    "Les auteurs n'en tirent aucune durée à ne pas dépasser : ce seuil vient des efforts d'endurance, et la hausse est peut-être la réponse normale du corps à une tenue. Ils demandent de ne pas décourager les personnes hypertendues de faire de l'exercice. Genoux moins pliés, la tension monte moins. [jones-2026]",
+    "Répétées pendant des semaines, les tenues sont le type d'exercice qui abaisse le plus la tension au repos, de 8 mmHg en moyenne pour la maximale. La posture la mieux classée est la chaise contre un mur, [edwards-2023] pas la nôtre, sans appui. [nous]",
+    "Le genou, si l'on descend bas et longtemps. [nous]"
+  ],
+  "prudence": [
+    "Hypertension : à faire après avis si elle est mal équilibrée, plus haut et moins longtemps, sans jamais bloquer le souffle. [nous]",
+    "Douleur autour de la rotule : plier peu, 50° environ. [escamilla-2001] [willy-2019]"
+  ],
+  "videos": ["yt-chaise-adriene"]
+}

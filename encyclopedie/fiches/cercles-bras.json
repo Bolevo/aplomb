@@ -1,0 +1,21 @@
+{
+  "noms": ["Arm circles", "Armkreisen"],
+  "anatomie": [
+    "Le deltoïde tient les bras à l'horizontale. Le mouvement est minuscule ; c'est la durée qui fatigue. [nous]",
+    "Avec des charges légères, le muscle grossit autant qu'avec des lourdes si la série va jusqu'à la fatigue ; la force, elle, progresse moins. [lopez-2021]"
+  ],
+  "technique": [
+    "Les bras sont juste devant la ligne des épaules, pas en arrière. [nous]",
+    "Les paumes peuvent se tourner vers le plafond si l'épaule pince. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les épaules montent vers les oreilles.", "corriger": "Baisser un peu les bras. [nous]" }
+  ],
+  "risques": [
+    "Très peu de charge. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse bras levés : rester sous la hauteur des épaules. [nous]"
+  ],
+  "videos": []
+}

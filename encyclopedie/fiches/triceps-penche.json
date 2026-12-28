@@ -1,0 +1,22 @@
+{
+  "noms": ["Triceps kickback", "Trizeps-Kickback", "キックバック"],
+  "anatomie": [
+    "Le triceps tend le coude contre la pesanteur ; l'arrière de l'épaule et le dos tiennent la position. [nous]",
+    "La charge n'est forte que bras tendu : un poids léger suffit. [nous]"
+  ],
+  "technique": [
+    "Le bras reste le long du corps, seul l'avant-bras bouge. [nous]",
+    "Tenir une seconde bras tendu. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le coude descend.", "corriger": "Alléger. [nous]" },
+    { "quoi": "Le dos s'arrondit.", "corriger": "Se pencher moins, ou poser une main sur une table. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, penché longtemps. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos : une main et un genou en appui sur un siège, un bras à la fois. [nous]"
+  ],
+  "videos": ["yt-triceps-livestrong"]
+}

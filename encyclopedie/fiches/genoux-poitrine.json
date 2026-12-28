@@ -1,0 +1,21 @@
+{
+  "noms": ["Double knee to chest", "Apanasana", "Päckchen", "膝を抱えるストレッチ"],
+  "anatomie": [
+    "Le bas du dos s'arrondit et se détend, les fessiers s'étirent un peu. [nous]"
+  ],
+  "technique": [
+    "Tenir les tibias ou l'arrière des cuisses. [aaos-dos] [nous]",
+    "Cinq secondes près de la poitrine, puis relâcher. [aaos-dos]"
+  ],
+  "erreurs": [
+    { "quoi": "La tête se lève.", "corriger": "La laisser au sol, menton un peu rentré. [nous]" }
+  ],
+  "risques": [
+    "Aucune charge. [nous]"
+  ],
+  "prudence": [
+    "Genou douloureux : attraper derrière les cuisses. [nous]",
+    "Prothèse de hanche : ne pas dépasser l'angle droit sans avis. [nous]"
+  ],
+  "videos": ["yt-genoux-baptist"]
+}

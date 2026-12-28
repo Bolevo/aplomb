@@ -1,0 +1,21 @@
+{
+  "noms": ["Thread the needle", "Nadelöhr", "穿针式"],
+  "anatomie": [
+    "Le haut du dos tourne pendant que le bassin reste au-dessus des genoux ; l'arrière de l'épaule s'étire. [nous]",
+    "Chez des personnes qui ont mal à la nuque, assouplir le haut du dos a réduit la douleur plus que des exercices de stabilité, dans un petit essai. [kim-2026]"
+  ],
+  "technique": [
+    "Suivre la main des yeux quand elle monte. [nous]",
+    "Descendre l'épaule vers le sol sans s'y appuyer. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin part sur le côté.", "corriger": "Reculer un peu les fesses vers les talons. [nous]" }
+  ],
+  "risques": [
+    "La nuque, si l'on pose le poids sur la tête. [nous]"
+  ],
+  "prudence": [
+    "Épaule ou poignet douloureux : la même rotation, assis sur une chaise. [nhs-assis]"
+  ],
+  "videos": ["yt-aiguille-hinge"]
+}

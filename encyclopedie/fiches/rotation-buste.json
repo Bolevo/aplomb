@@ -1,0 +1,22 @@
+{
+  "noms": ["Standing trunk rotation", "Rumpfdrehen"],
+  "anatomie": [
+    "Le haut du dos tourne, le bassin suit peu. [nous]",
+    "Le bas du dos tourne très peu, par construction : la rotation vient surtout du thorax et des hanches. [nous]"
+  ],
+  "technique": [
+    "Tourner d'abord la poitrine, puis les bras, puis le regard. [nous]",
+    "Laisser le talon opposé se décoller si le genou tire. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les bras entraînent le buste.", "corriger": "Croiser les mains sur les épaules : il ne reste que le dos. [nhs-assis] [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos et le genou, si l'on tourne avec élan. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos : assis sur une chaise, le bassin est calé. [nhs-assis] [nous]",
+    "Ostéoporose : tourner lentement, dos droit, sans aller au bout. [brooke-wavell-2022] [nous]"
+  ],
+  "videos": []
+}

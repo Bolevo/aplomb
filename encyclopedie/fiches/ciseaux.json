@@ -1,0 +1,16 @@
+{
+  "noms": ["Scissors", "Schere"],
+  "comme": "jambe-simple",
+  "anatomie": [
+    "Les deux jambes restent longues : la levée d'une cuisse étire son arrière, la descente de l'autre charge les abdominaux. [nous]"
+  ],
+  "technique": [
+    "Tenir la jambe du haut derrière la cuisse ou le mollet, pas derrière le genou. [nous]"
+  ],
+  "erreurs": [],
+  "risques": [],
+  "prudence": [
+    "Sciatique : garder les genoux pliés, sans tirer sur la jambe. [nous]"
+  ],
+  "videos": ["yt-ciseaux-sic"]
+}

@@ -1,0 +1,83 @@
+import { readFileSync } from 'node:fs';
+import { beforeAll, expect, test } from 'vitest';
+import exercices from '../exercices/donnees/exercices.json';
+import { lireCorps } from './corps';
+import { compiler, poseA, type Position } from './mouvement';
+import { MOUVEMENTS } from './mouvements';
+import { chemin, surChemin } from './passage';
+import type { Cote } from './pose';
+import { resoudrePassage, tenir } from './chair';
+import { brasDedans, traverse } from './controle';
+import { Etat, hauteurs, NOMS } from './solveur';
+
+beforeAll(() => {
+  const b = readFileSync(new URL('./corps.bin', import.meta.url));
+  lireCorps(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength) as ArrayBuffer);
+});
+const parPosition = new Map<Position, string[]>();
+for (const [n, m] of Object.entries(MOUVEMENTS)) parPosition.set(m.position, [...(parPosition.get(m.position) ?? []), n]);
+const JOINTS = ['root', 'head', 'wrist.L', 'wrist.R', 'foot.L', 'foot.R', 'lowerleg01.L', 'lowerleg01.R', 'lowerarm01.L', 'lowerarm01.R'].map((n) => NOMS.indexOf(n));
+const bout = (n: string, cote: Cote, fin: boolean) => {
+  const m = MOUVEMENTS[n], c = compiler(m, cote);
+  return { p: fin ? poseA(c, c.phases.length - 1, 1) : poseA(c, 0, 0), tour: c.tour, oeil: c.oeil, position: m.position };
+};
+
+let i = 0;
+for (const [a, l] of parPosition) test(`from « ${a} » to every position: nothing jumps, nothing goes through the floor`, () => {
+  const E = new Etat();
+  for (const [, z] of parPosition) {
+    const from = l[(i * 7) % l.length], to = z[(i * 5 + 1) % z.length], c = chemin(bout(from, i % 2 ? 'G' : 'D', true), bout(to, i % 3 ? 'D' : 'G', false)), n = Math.ceil(c.s * 30);
+    i++;
+    let last: number[][] = [], fast = 0, deep = 0;
+    for (let k = 0; k <= n; k++) {
+      const q = surChemin(c, k / n); resoudrePassage(q.p, q.sol, E);
+      const now = JOINTS.map((j) => [...E.p[j]]);
+      if (k) now.forEach((p, j) => { fast = Math.max(fast, Math.hypot(...p.map((x, q) => x - last[j][q])) * 30); });
+      for (const [part, y] of Object.entries(hauteurs(E))) if (!/bras|main/.test(part)) deep = Math.max(deep, -y);
+      last = now;
+    }
+    expect(fast, `${from} > ${to}: fastest joint, m/s`).toBeLessThan(4.5);
+    expect(deep, `${from} > ${to}: through the floor, m`).toBeLessThan(0.022);
+  }
+});
+
+const noms = Object.keys(MOUVEMENTS);
+const mm = (x: number) => Math.round(x * 1000), FIXES = ['root', 'head', 'wrist.L', 'wrist.R', 'lowerarm01.L', 'lowerarm01.R', 'foot.L', 'foot.R'].map((n) => NOMS.indexOf(n));
+/** The way a body goes, between two exercises. */
+test.each(Array.from({ length: 6 }, (_, i) => i))('between two exercises, the body stays whole and on the floor (%i)', (lot) => {
+  const E = new Etat(), F = new Etat();
+  for (let i = lot; i < noms.length; i += 12) {
+    const a = bout(noms[i], 'D', true), b = i % 3 ? bout(noms[(i * 37 + 11) % noms.length], 'D', false) : bout(noms[i], 'G', false), titre = `${noms[i]} > ${i % 3 ? noms[(i * 37 + 11) % noms.length] : 'other side'}`;
+    const ch = chemin(a, b), N = Math.round(ch.s * 30); let sous = 0, leve: Record<string, number> | null = null, y0 = 0;
+    for (let k = 0; k <= N; k++) {
+      const q = surChemin(ch, k / N); resoudrePassage(q.p, q.sol, E); const h = hauteurs(E), quand = `${titre} at ${(k / 30).toFixed(2)} / ${ch.s.toFixed(1)} s`;
+      if (k === 0 || k === N) { tenir((k ? b : a).p, F); for (const j of FIXES) expect(Math.abs(E.p[j][1] - F.p[j][1]), `${quand}: ${NOMS[j]} not where the exercise has it, m`).toBeLessThan(0.012); }
+      const e = brasDedans(E); if (e.fond > 0.055) sous += 1 / 30;
+      const vol = Math.min(...Object.values(h));
+      if (sous >= 0.45 || vol >= 0.05) expect.fail(`${quand}: ${vol >= 0.05 ? `in the air, ${mm(vol)} mm` : `${e.ou} for too long`}`);
+      if (k % 5 === 0) { const l = leve, up = l ? Object.keys(l).filter((p) => l[p] < 0.006) : []; if (l && up.length) expect(Math.min(E.p[0][1] - y0, ...up.map((p) => h[p] - l[p])), `${quand}: lifted at once, m`).toBeLessThan(0.03); leve = h; y0 = E.p[0][1]; }
+    }
+  }
+});
+
+test('figure-quatre: the arm leaves by the hole between the legs, and the legs uncross before they cross the other way', () => {
+  for (const [a, b, cote] of [['figure-quatre', 'figure-quatre', 'G'], ['pont', 'figure-quatre', 'D'], ['figure-quatre', 'chat-vache', 'D']] as [string, string, Cote][]) {
+    const c = chemin(bout(a, 'D', true), bout(b, cote, false)), E = new Etat(), n = Math.round(c.s * 30);
+    for (let k = 0; k <= n; k++) {
+      const q = surChemin(c, k / n), quand = `${a} > ${b} at ${(k / 30).toFixed(2)} s`; resoudrePassage(q.p, q.sol, E);
+      expect(brasDedans(E).fond, quand).toBeLessThan(0.055);
+      for (const [ou, v] of Object.entries(traverse(E, 0.045))) if (/^(thigh|shin|foot)\.\w\|(thigh|shin|foot)/.test(ou)) expect(v, `${ou}, ${quand}`).toBeLessThan(0.062);
+    }
+  }
+});
+
+test.each(exercices.filter((e) => e.bilateral).map((e) => e.id))('%s, from one side to the other: she stays on the floor and her arms outside her body', (id) => {
+  const c = chemin(bout(id, 'D', true), bout(id, 'G', false)), E = new Etat(), n = Math.round(c.s * 15);
+  for (let k = 0; k <= n; k++) {
+    const q = surChemin(c, k / n), quand = `at ${(k / 15).toFixed(2)} s`; resoudrePassage(q.p, q.sol, E);
+    const h = hauteurs(E), bras = brasDedans(E);
+    expect(Math.min(...Object.values(h)), `in the air ${quand}, m`).toBeLessThan(0.025);
+    for (const [part, y] of Object.entries(h)) if (!/bras|main/.test(part)) expect(-y, `${part} through the floor ${quand}, m`).toBeLessThan(0.022);
+    expect(bras.fond, `${bras.ou} ${quand}, m`).toBeLessThan(0.06);
+  }
+});

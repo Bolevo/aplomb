@@ -1,0 +1,23 @@
+{
+  "noms": ["Lateral raise", "Seitheben", "サイドレイズ", "侧平举"],
+  "anatomie": [
+    "La partie moyenne du deltoïde lève le bras. Elle travaille plus bras presque tendu, sans le tourner, que coude plié ou bras tourné vers l'extérieur. [coratella-2020]",
+    "Tourner le pouce vers le bas fait travailler davantage l'arrière de l'épaule et le haut du trapèze. [coratella-2020] C'est aussi la position qui réduit le plus l'espace sous l'acromion : nous l'évitons. [escamilla-2009] [nous]"
+  ],
+  "technique": [
+    "Monter jusqu'à la hauteur des épaules, bras un peu devant le corps. [nous]",
+    "Redescendre en quatre secondes. [nous]",
+    "Un ou deux kilos suffisent souvent : le bras est long. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le buste se balance.", "corriger": "Alléger, genoux souples. [nous]" },
+    { "quoi": "Les épaules montent.", "corriger": "Les baisser avant de lever les bras. [nous]" }
+  ],
+  "risques": [
+    "L'épaule, au-dessus de l'horizontale ou pouce vers le bas. [escamilla-2009] [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse : pouce vers le haut, et s'arrêter sous la douleur. [escamilla-2009] [nous]"
+  ],
+  "videos": ["yt-elevation-jonah"]
+}

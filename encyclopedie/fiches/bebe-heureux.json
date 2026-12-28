@@ -1,0 +1,21 @@
+{
+  "noms": ["Happy baby", "Ananda balasana", "Glückliches Baby", "快乐婴儿式"],
+  "anatomie": [
+    "Les adducteurs et les fessiers s'étirent, hanches pliées et ouvertes. Le bas du dos repose au sol. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Tenir les tibias ou l'arrière des cuisses si les pieds sont trop loin. [nous]",
+    "Les genoux descendent vers les aisselles, le bassin reste lourd. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les épaules et la tête se décollent.", "corriger": "Passer une serviette autour des pieds. [nous]" }
+  ],
+  "risques": [
+    "Aucune charge. [nous]"
+  ],
+  "prudence": [
+    "Prothèse de hanche ou douleur à l'aine : genoux vers la poitrine, sans les ouvrir. [nous]"
+  ],
+  "videos": ["yt-bebe-hinge"]
+}

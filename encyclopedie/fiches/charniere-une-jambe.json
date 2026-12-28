@@ -1,0 +1,20 @@
+{
+  "noms": ["Single-leg deadlift", "Single-leg hip hinge", "Einbeiniges Kreuzheben"],
+  "comme": "charniere",
+  "anatomie": [
+    "Le grand et le moyen fessier y travaillent tous deux à 59 % de leur force maximale, presque autant que dans un squat sur une jambe. [distefano-2009]"
+  ],
+  "technique": [
+    "La jambe libre et le buste bougent ensemble ; on descend tant que le bassin reste face au sol. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin s'ouvre sur le côté.", "corriger": "Tourner les orteils du pied libre vers le sol. [nous]" }
+  ],
+  "risques": [
+    "La chute plus que la charge. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : une main sur un dossier de chaise. [nous]"
+  ],
+  "videos": ["yt-charniere-une-physio"]
+}

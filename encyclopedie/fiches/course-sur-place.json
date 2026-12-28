@@ -1,0 +1,22 @@
+{
+  "noms": ["High knees", "Kniehebelauf", "もも上げ", "高抬腿"],
+  "comme": "marche-active",
+  "anatomie": [
+    "Une minute de course sur place, quatre-vingt-dix secondes de repos : combinée à des squats et à des sauts en étoile, trois fois par semaine, elle a amélioré l'endurance de jeunes adultes en quatre semaines, même sans surveillance. [sian-2021]",
+    "Chez des gens qui ne font pas de sport, trois efforts vifs d'une ou deux minutes par jour vont de pair avec 38 à 40 % de décès en moins. C'est une association, pas une preuve. [stamatakis-2022]"
+  ],
+  "technique": [
+    "Rester sur l'avant du pied, foulée courte et légère. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le buste part en arrière.", "corriger": "Lever les genoux moins haut. [nous]" }
+  ],
+  "risques": [
+    "Le mollet, le tendon d'Achille et le genou, à chaque appui. [nous]"
+  ],
+  "prudence": [
+    "Articulations douloureuses : la marche rapide sur place. [nous]",
+    "Inactif depuis longtemps : quelques semaines de marche d'abord. [has-guide-2022] [nous]"
+  ],
+  "videos": []
+}

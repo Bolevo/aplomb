@@ -1,0 +1,33 @@
+{
+  "noms": ["Flexion de jambes", "Bodyweight squat", "Air squat", "Kniebeuge", "スクワット"],
+  "anatomie": [
+    "Les hanches, les genoux et les chevilles plient ensemble. Plus le buste s'incline, plus l'effort passe à la hanche et aux muscles du dos ; plus le tibia s'incline, plus il passe au quadriceps. [straub-2024]",
+    "Descendre jusqu'aux cuisses parallèles au sol fait travailler davantage le grand fessier qu'un demi-squat. Plus bas encore, les études se contredisent. Pour le quadriceps et les ischio-jambiers, l'effet de la profondeur n'est pas tranché. [straub-2024] [caterisano-2002]",
+    "Le poids du corps suffit pour progresser au début : neuf exercices sans charge lourde, dont le squat, deux fois par semaine pendant huit semaines, ont épaissi le quadriceps d'adultes de 30 à 64 ans. C'est une petite étude, 16 personnes pour ce groupe. [ogawa-2023]"
+  ],
+  "technique": [
+    "Le poids reste réparti sur tout le pied : le talon, la base du gros orteil et celle du petit. [stb-2026]",
+    "Les hanches partent d'abord, comme pour s'asseoir, puis les genoux avancent dans l'axe du deuxième orteil. [ace-squat]",
+    "Les genoux peuvent dépasser un peu la pointe des pieds. Les en empêcher soulage le genou, mais charge davantage la hanche et, sans doute, le bas du dos. [fry-2003] [illmeier-2023]",
+    "La bonne profondeur est la plus basse où les talons restent au sol et où le bas du dos ne s'arrondit pas. Elle change d'une personne à l'autre. [ace-squat] [stb-2026]",
+    "On inspire en descendant, on souffle en remontant. [ace-squat] [stb-2026]",
+    "Les bras tendus devant servent de contrepoids : ils aident à garder le buste droit. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les genoux rentrent l'un vers l'autre.", "corriger": "Les guider vers l'extérieur, dans l'axe des orteils. [stb-2026]" },
+    { "quoi": "Les talons se décollent.", "corriger": "Assouplir les chevilles avant, porter le poids vers les talons, ou glisser une cale mince dessous. [stb-2026] La cale reporte l'effort vers le quadriceps. [straub-2024]" },
+    { "quoi": "Le bas du dos s'arrondit en bas.", "corriger": "S'arrêter juste avant, sternum levé, regard devant soi. [stb-2026]" },
+    { "quoi": "Le souffle se bloque à la remontée.", "corriger": "Compter à voix haute, ou souffler tout au long de la remontée. [nous]" }
+  ],
+  "risques": [
+    "Le genou : la pression entre la rotule et le fémur augmente de la position debout jusqu'à 90° de flexion environ. Au-delà, les revues se contredisent. L'une la voit monter encore et conseille de s'arrêter cuisses à l'horizontale, sans danger pour un genou sain. [escamilla-2001] L'autre la voit baisser et juge le squat profond sûr aussi, s'il est bien appris et chargé peu à peu. [hartmann-2013]",
+    "Le bas du dos : quand la hanche est au bout de sa flexion, le bassin bascule, le dos s'arrondit et ses disques et ligaments sont plus chargés. [straub-2024]"
+  ],
+  "prudence": [
+    "Douleur autour de la rotule : s'accroupir est l'un des gestes qui la réveillent. Plier peu, 50° environ, comme pour s'asseoir sur un tabouret haut : c'est là que les forces sur le genou sont les plus faibles. Descendre ensuite selon la tolérance. [willy-2019] [escamilla-2001]",
+    "Bas du dos sensible : pieds plus écartés, buste peu incliné, et s'arrêter avant que le dos s'arrondisse. [straub-2024]",
+    "Conflit de hanche (douleur à l'aine en position accroupie) : éviter le squat profond, même sans douleur, écarter davantage les pieds et les ouvrir un peu. [straub-2024]",
+    "Équilibre ou force insuffisants : se tenir au dossier d'une chaise, ou s'asseoir et se relever d'une chaise. C'est ainsi que le service de santé britannique et la société japonaise d'orthopédie le conseillent aux personnes âgées ; la seconde demande de ne pas dépasser nettement 90° de flexion. [nhs-force] [joa-locomo]"
+  ],
+  "videos": ["yt-squat-university", "yt-major-mouvement-squat"]
+}

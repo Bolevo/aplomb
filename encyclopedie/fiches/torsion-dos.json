@@ -1,0 +1,21 @@
+{
+  "noms": ["Supine spinal twist", "Supta matsyendrasana", "Liegende Drehung", "仰卧扭转"],
+  "anatomie": [
+    "La hanche passe par-dessus le corps : le fessier et le côté du dos s'étirent, la poitrine s'ouvre. [nous]"
+  ],
+  "technique": [
+    "L'épaule reste lourde ; le genou descend où il peut. [nous]",
+    "Un coussin sous le genou permet de vraiment relâcher. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On pousse le genou vers le sol.", "corriger": "Laisser le poids de la jambe faire. [nous]" }
+  ],
+  "risques": [
+    "Aucune charge. Un craquement sans douleur est banal. [nous]"
+  ],
+  "prudence": [
+    "Prothèse de hanche : croiser la jambe peut être interdit. Demander à l'équipe qui a opéré. [nous]",
+    "Ostéoporose : petite amplitude, sans élan. [brooke-wavell-2022] [nous]"
+  ],
+  "videos": ["yt-torsion-vive"]
+}

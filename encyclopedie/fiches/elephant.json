@@ -1,0 +1,21 @@
+{
+  "noms": ["Elephant walk", "Alternating toe-touch pedal"],
+  "anatomie": [
+    "Les ischio-jambiers et les mollets s'allongent et se relâchent tour à tour, buste suspendu. [nous]",
+    "Un étirement voisin, accroupi puis genoux tendus, quatre semaines tous les jours : huit adultes ont gagné 22 cm, doigts vers le sol. L'étude n'avait pas de groupe témoin. [sairyo-2013]"
+  ],
+  "technique": [
+    "Les mains vont là où elles arrivent : tibias, livres ou sol. [nous]",
+    "Un genou plie pendant que l'autre se tend, sans à-coup. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On force pour toucher le sol.", "corriger": "Plier les genoux ou poser les mains sur une chaise. [nous]" }
+  ],
+  "risques": [
+    "Le vertige en se relevant. [nous]"
+  ],
+  "prudence": [
+    "Sciatique : l'étirement des ischio-jambiers peut l'aggraver. [arthrite-dos]"
+  ],
+  "videos": []
+}

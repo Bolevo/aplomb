@@ -1,0 +1,23 @@
+{
+  "noms": ["Standing roll-down", "Abrollen", "ロールダウン"],
+  "anatomie": [
+    "La colonne se plie de haut en bas, une vertèbre après l'autre, et l'arrière des jambes s'étire. [nous]",
+    "Descendre dos rond, sans charge, n'est pas dangereux pour un dos en bonne santé : on n'a pas trouvé de lien entre dos arrondi et mal de dos, dans des études de faible qualité. [saraceni-2020]"
+  ],
+  "technique": [
+    "Le menton descend le premier et remonte le dernier. [nous]",
+    "Les genoux restent souples, les bras pendent. [nous]",
+    "S'arrêter là où l'on est bien : toucher le sol n'est pas le but. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On descend d'un bloc, depuis les hanches.", "corriger": "S'adosser à un mur pour sentir chaque vertèbre s'en décoller. [nous]" },
+    { "quoi": "On remonte trop vite et la tête tourne.", "corriger": "Remonter en deux souffles. [nous]" }
+  ],
+  "risques": [
+    "Le vertige en se relevant. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos en crise ou sciatique : le chat et la vache à la place. [nous]"
+  ],
+  "videos": ["yt-enroule-filce"]
+}

@@ -1,0 +1,19 @@
+{
+  "noms": ["Pause squat", "Paused squat"],
+  "comme": "squat",
+  "anatomie": [
+    "S'arrêter en bas supprime le rebond : cuisses et fessiers relancent seuls le mouvement. [nous]",
+    "Un mouvement lent, sans relâcher les muscles, donne de la force même avec une charge modérée. L'essai qui l'a montré ralentissait le squat, sans pause en bas. [usui-2016]"
+  ],
+  "technique": [
+    "La pause se prend à la même profondeur que le squat, muscles serrés, sans s'asseoir sur les mollets. [nous]"
+  ],
+  "erreurs": [],
+  "risques": [
+    "On bloque facilement son souffle pendant la pause. [nous]"
+  ],
+  "prudence": [
+    "Douleur autour de la rotule : raccourcir la pause ou descendre moins. [nous]"
+  ],
+  "videos": []
+}

@@ -1,0 +1,22 @@
+{
+  "noms": ["Crab toe touch"],
+  "anatomie": [
+    "Un bras et la jambe opposée portent le corps pendant que les autres se croisent : épaules, triceps, fessiers et abdominaux travaillent ensemble. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Garder le bassin haut, puis chercher le pied. [nous]",
+    "Toucher le tibia suffit. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin s'assoit entre deux.", "corriger": "Ralentir, ou toucher le genou. [nous]" }
+  ],
+  "risques": [
+    "L'épaule d'appui, en extension sous charge. [nous]",
+    "Le poignet. [polovinets-2018]"
+  ],
+  "prudence": [
+    "Épaule ou poignet douloureux : le pont marché. [nous]"
+  ],
+  "videos": ["yt-crabe-openfit"]
+}

@@ -1,0 +1,27 @@
+{
+  "noms": ["Hip hinge", "Good morning", "Romanian deadlift", "Kreuzheben", "グッドモーニング", "早安式"],
+  "anatomie": [
+    "Le buste tourne autour des hanches : les ischio-jambiers et le grand fessier freinent puis remontent, les muscles du dos gardent la colonne immobile. [nous]",
+    "Plus la charge est lourde, plus les ischio-jambiers et les muscles du dos travaillent, sans que le dos plie davantage, chez des hommes entraînés. [vigotsky-2015]",
+    "Garder le dos plat dirige l'effort vers les hanches. Ce n'est pas une question de danger : arrondir le dos pour soulever n'est pas lié au mal de dos dans les études, qui sont de faible qualité. [saraceni-2020] [nous]"
+  ],
+  "technique": [
+    "Un bâton tenu le long du dos touche la tête, le haut du dos et le bassin : s'il se décolle, on s'arrête là. [nous]",
+    "Les genoux plient un peu au début, puis ne bougent plus. [nous]",
+    "Les poids glissent le long des cuisses. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le mouvement devient un squat.", "corriger": "Reculer les fesses vers un mur placé à un pas derrière soi. [nous]" },
+    { "quoi": "Le dos s'arrondit.", "corriger": "S'arrêter plus haut : c'est la limite de souplesse de l'arrière des cuisses. [nous]" },
+    { "quoi": "On se cambre en haut.", "corriger": "Finir debout, fessiers serrés, sans pousser le bassin plus loin. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, si la charge augmente plus vite que la maîtrise du geste. [nous]",
+    "L'arrière des cuisses, étiré sous charge : courbatures fréquentes les premières fois. [nous]"
+  ],
+  "prudence": [
+    "Crise de mal de dos : sans poids, peu penché, ou attendre qu'elle passe. [nous]",
+    "Vertiges tête penchée : garder le regard loin devant et remonter lentement. [nous]"
+  ],
+  "videos": ["yt-charniere-hinge"]
+}

@@ -1,0 +1,25 @@
+{
+  "noms": ["Lateral lunge", "Side lunge", "Seitlicher Ausfallschritt", "サイドランジ"],
+  "anatomie": [
+    "La jambe pliée travaille comme dans un squat ; de l'autre côté, les adducteurs s'étirent puis ramènent le corps. [nous]",
+    "Le long adducteur y travaille moins que jambe levée, allongé sur le côté. [delmore-2014]"
+  ],
+  "technique": [
+    "Le poids arrive sur le talon et les hanches reculent avant que le genou plie. [ace-fente-cote]",
+    "En bas, le tibia est vertical et le genou au-dessus du deuxième orteil. [ace-fente-cote]",
+    "On souffle en repoussant le sol pour revenir. [ace-fente-cote]"
+  ],
+  "erreurs": [
+    { "quoi": "Le genou tombe en dedans du pied.", "corriger": "Raccourcir le pas : c'est presque toujours lui qui est trop large. [ace-fente-cote]" },
+    { "quoi": "Le buste s'effondre vers l'avant.", "corriger": "Descendre moins, regard devant soi. [nous]" }
+  ],
+  "risques": [
+    "La rotule : genou très plié, la pression y est plus forte que dans une fente avant. [escamilla-2008-cote]",
+    "Les adducteurs, si le pas est lancé loin sans échauffement. [nous]"
+  ],
+  "prudence": [
+    "Douleur à l'aine ou élongation récente des adducteurs : préférer la fente arrière. [nous]",
+    "Genou sensible : descendre à mi-hauteur. [nous]"
+  ],
+  "videos": ["yt-fente-cote-chco"]
+}

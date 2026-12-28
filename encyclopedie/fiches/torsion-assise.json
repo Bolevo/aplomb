@@ -1,0 +1,24 @@
+{
+  "noms": ["Seated spinal twist", "Ardha matsyendrasana", "Drehsitz", "坐姿扭转"],
+  "anatomie": [
+    "Le haut du dos tourne, le fessier de la jambe croisée s'étire. [nous]",
+    "Jusqu'à 20° environ, tourner le buste demande peu d'effort ; au-delà, l'effort augmente peu à peu. [toren-2001]"
+  ],
+  "technique": [
+    "Grandir le dos avant chaque tour, les deux fesses au sol. [aaos-dos]",
+    "Une main derrière soi soutient le dos. [aaos-dos]",
+    "Les chirurgiens orthopédistes américains conseillent de tenir 30 secondes. [aaos-dos]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bras tire le buste.", "corriger": "Tourner avec le ventre et le dos ; le bras garde seulement la place. [nous]" },
+    { "quoi": "Le dos s'arrondit.", "corriger": "S'asseoir sur un coussin. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, si l'on tourne dos rond et de force. [nous]"
+  ],
+  "prudence": [
+    "Prothèse de hanche : ne pas croiser la jambe sans avis. [nous]",
+    "Ostéoporose : tourner peu, dos droit. [brooke-wavell-2022] [nous]"
+  ],
+  "videos": ["yt-torsion-abi"]
+}

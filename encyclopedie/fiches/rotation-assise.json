@@ -1,0 +1,22 @@
+{
+  "noms": ["Russian twist", "Russische Drehung", "ロシアンツイスト", "俄罗斯转体"],
+  "anatomie": [
+    "Les obliques tournent le buste ; le grand droit et les fléchisseurs des hanches l'empêchent de tomber en arrière. [nasm-rotation] [nous]"
+  ],
+  "technique": [
+    "Les épaules mènent, les bras suivent. [nasm-rotation]",
+    "La poitrine reste haute, le dos long. [nasm-rotation]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'arrondit.", "corriger": "Se redresser un peu : l'angle juste est celui où le dos reste long. [nasm-rotation] [nous]" },
+    { "quoi": "Les bras balancent de droite à gauche.", "corriger": "Ralentir et regarder ses mains. [nasm-rotation] [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, s'il s'arrondit et tourne ensemble. [nasm-rotation]"
+  ],
+  "prudence": [
+    "Mal de dos ou hernie discale : planche latérale plutôt. [nous]",
+    "Ostéoporose : éviter les torsions poussées dos rond ; rester droit et tourner peu. [brooke-wavell-2022] [nous]"
+  ],
+  "videos": ["yt-rotation-runna"]
+}

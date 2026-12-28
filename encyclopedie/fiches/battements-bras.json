@@ -1,0 +1,22 @@
+{
+  "noms": ["Triceps pulses", "Arm pulses"],
+  "anatomie": [
+    "L'arrière de l'épaule et le triceps tiennent les bras tendus derrière le corps, sans charge. La brûlure vient de la durée. [nous]",
+    "Sans charge, l'effet est surtout sur l'endurance. [lopez-2021] [nous]"
+  ],
+  "technique": [
+    "Des battements de quelques centimètres, épaules basses. [nous]",
+    "Le buste reste penché de la même façon, dos long. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les coudes plient.", "corriger": "Réduire l'amplitude. [nous]" },
+    { "quoi": "Les épaules roulent vers l'avant.", "corriger": "Ouvrir la poitrine. [nous]" }
+  ],
+  "risques": [
+    "Très peu de charge. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos : debout, buste droit. [nous]"
+  ],
+  "videos": []
+}

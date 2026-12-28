@@ -1,0 +1,22 @@
+{
+  "noms": ["Side-lying hip adduction", "Inner thigh lift", "側臥位股関節内転"],
+  "anatomie": [
+    "Les adducteurs lèvent la jambe du dessous. De six exercices comparés, c'est celui qui fait le plus travailler le long adducteur. [delmore-2014]",
+    "Chez des footballeurs, une version bien plus dure, l'exercice de Copenhague, a réduit de 41 % le risque de problèmes à l'aine sur une saison. [haroy-2019]"
+  ],
+  "technique": [
+    "Lever la jambe de 15 à 20 centimètres et tenir jusqu'à cinq secondes. [aaos-hanche]",
+    "Une main au sol devant le ventre empêche de rouler en arrière. [aaos-hanche]"
+  ],
+  "erreurs": [
+    { "quoi": "Le buste roule en arrière.", "corriger": "Avancer la main et le pied du dessus. [aaos-hanche] [nous]" },
+    { "quoi": "La jambe pivote et la cuisse travaille à sa place.", "corriger": "Garder le bord interne du pied vers le plafond. [nous]" }
+  ],
+  "risques": [
+    "Très peu de charge. [nous]"
+  ],
+  "prudence": [
+    "Douleur à l'aine ou au pubis, fréquente aussi en fin de grossesse : ne pas insister, et demander un avis. [nous]"
+  ],
+  "videos": ["yt-interieur-baptist"]
+}

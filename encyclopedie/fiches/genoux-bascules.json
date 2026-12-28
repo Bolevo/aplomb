@@ -1,0 +1,22 @@
+{
+  "noms": ["90/90 hip switch", "Shin box", "Hüftrotation im Sitzen"],
+  "anatomie": [
+    "Une hanche tourne vers l'intérieur, l'autre vers l'extérieur. La rotation interne est celle que l'on perd le plus en restant assis. [nous]",
+    "Étirement tenu ou mouvement actif : le gain de rotation est le même sur le moment, et il dure au moins quinze minutes. [head-2026]"
+  ],
+  "technique": [
+    "Les mains derrière soi soutiennent le dos. [nous]",
+    "Les pieds bien écartés laissent les genoux descendre. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'affaisse.", "corriger": "S'asseoir sur un coussin. [nous]" }
+  ],
+  "risques": [
+    "Le côté interne du genou, si l'on force la rotation. [nous]"
+  ],
+  "prudence": [
+    "Genou douloureux en torsion : la même bascule, sur le dos. [nous]",
+    "Prothèse de hanche : demander l'avis de l'équipe qui a opéré. [nous]"
+  ],
+  "videos": ["yt-9090-simone"]
+}

@@ -1,0 +1,23 @@
+{
+  "noms": ["Side-lying hip abduction", "Side leg raise", "Beinheben seitlich", "側臥位股関節外転"],
+  "anatomie": [
+    "Le moyen fessier lève la jambe et tient le bassin. De douze exercices comparés, c'est celui qui le fait le plus travailler : 81 % de sa force maximale. [distefano-2009]",
+    "Si la jambe avance ou si la pointe tourne vers le plafond, l'avant de la hanche prend sa place. [nous]"
+  ],
+  "technique": [
+    "Plier la jambe du dessous pour s'équilibrer, et lever celle du dessus jusqu'à 45° au plus. [aaos-hanche]",
+    "Ne pas tourner la jambe pour monter plus haut. [aaos-hanche]",
+    "Garder la jambe un peu en arrière de la ligne du corps. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin bascule en arrière.", "corriger": "Lever moins haut, une main au sol devant soi. [nous]" },
+    { "quoi": "La taille s'écrase d'un côté.", "corriger": "Éloigner le talon avant de lever. [nous]" }
+  ],
+  "risques": [
+    "Très peu de charge. Il peut réveiller une douleur du côté de la hanche. [nous]"
+  ],
+  "prudence": [
+    "Douleur sur le côté de la hanche : amplitude réduite, coussin sous celle du dessous. [nous]"
+  ],
+  "videos": ["yt-jambe-cote-nhs"]
+}

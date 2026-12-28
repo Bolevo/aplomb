@@ -1,0 +1,24 @@
+{
+  "noms": ["Clamshell", "Muschel", "クラムシェル", "蚌式"],
+  "anatomie": [
+    "La hanche tourne vers l'extérieur : le moyen fessier et le bas du grand fessier ouvrent le genou. [nous]",
+    "Le moyen fessier y travaille à 40 % environ de sa force maximale, deux fois moins que jambe tendue levée sur le côté. [distefano-2009]",
+    "C'est en revanche le meilleur des onze exercices comparés pour faire travailler les fessiers sans le tenseur du fascia lata, le muscle du devant de la hanche qui les remplace souvent. [selkowitz-2013]"
+  ],
+  "technique": [
+    "Les genoux plient à angle droit environ, talons joints et bassin immobile. [aaos-hanche]",
+    "Tenir jusqu'à cinq secondes en haut, puis refermer en cinq secondes. [aaos-hanche]",
+    "Une main sur la hanche vérifie qu'elle ne roule pas. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin roule en arrière.", "corriger": "Ouvrir moins : l'amplitude juste est petite. [aaos-hanche] [nous]" }
+  ],
+  "risques": [
+    "Très peu de charge. [nous]"
+  ],
+  "prudence": [
+    "Douleur sur le côté de la hanche, couché dessus : un coussin sous la hanche et un autre entre les genoux, ou se mettre sur l'autre côté. [nous]",
+    "Prothèse de hanche récente : demander à l'équipe qui a opéré avant d'ouvrir le genou. [nous]"
+  ],
+  "videos": ["yt-coquillage-baptist"]
+}

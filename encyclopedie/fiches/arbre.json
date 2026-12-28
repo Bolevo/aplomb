@@ -1,0 +1,25 @@
+{
+  "noms": ["Vrikshasana", "Tree pose", "Der Baum", "木のポーズ", "树式"],
+  "anatomie": [
+    "Le moyen fessier de la jambe d'appui garde le bassin de niveau, et les muscles du pied et de la cheville corrigent sans cesse. [nous]",
+    "De sept postures debout mesurées vers 70 ans, c'est celle qui demande le plus à ces muscles de la hanche, 12 % de plus que la marche. [wang-2013]",
+    "S'exercer à l'équilibre l'améliore après 65 ans, surtout avec trois séances par semaine pendant onze à douze semaines. [lesinski-2015]",
+    "Tenir dix secondes sur une jambe après 50 ans est un signe de bonne santé générale. [araujo-2022] Rien ne dit que s'entraîner à ce test allonge la vie. [nous]"
+  ],
+  "technique": [
+    "Fixer un point devant soi, la jambe d'appui bien ancrée. [liu-2021]",
+    "Le pied se pose contre le mollet ou la cuisse, jamais contre le genou, qui n'est pas fait pour être poussé de côté. [nous]",
+    "Combien de temps ? De 5 à 10 secondes, trois fois par jambe, pour le service de santé britannique ; une minute par jambe, trois fois par jour, pour la société japonaise d'orthopédie. [nhs-equilibre] [joa-locomo]"
+  ],
+  "erreurs": [
+    { "quoi": "La hanche d'appui part sur le côté.", "corriger": "Se grandir, et ramener le bassin au-dessus du pied. [nous]" },
+    { "quoi": "Le genou levé tire le bassin de travers.", "corriger": "Le laisser revenir un peu vers l'avant. [nous]" }
+  ],
+  "risques": [
+    "Tout le poids passe par une cheville : prudence après une entorse ou avec un cartilage abîmé. [liu-2021]"
+  ],
+  "prudence": [
+    "Équilibre fragile : près d'un mur ou d'une chaise. [liu-2021] Les orteils du pied levé peuvent aussi rester au sol. [nous]"
+  ],
+  "videos": ["yt-arbre-doctissimo"]
+}

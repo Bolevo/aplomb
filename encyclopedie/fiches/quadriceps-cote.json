@@ -1,0 +1,22 @@
+{
+  "noms": ["Side-lying quad stretch", "Quadrizepsdehnung", "侧卧股四头肌拉伸"],
+  "anatomie": [
+    "Le quadriceps s'étire, surtout le droit fémoral, qui passe devant la hanche. [nous]"
+  ],
+  "technique": [
+    "Tirer doucement le talon vers la fesse, genoux l'un contre l'autre. [nhs-etirement]",
+    "Rentrer le bassin fait plus que tirer sur le pied. [nous]",
+    "Le service de santé britannique conseille de tenir 15 à 20 secondes. [nhs-etirement]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos se creuse.", "corriger": "Plier la jambe du dessous vers la poitrine. [nous]" },
+    { "quoi": "Le genou s'ouvre vers le plafond.", "corriger": "Le garder à la hauteur de la hanche. [nhs-etirement]" }
+  ],
+  "risques": [
+    "L'avant du genou, plié à fond. [nous]"
+  ],
+  "prudence": [
+    "Genou qui plie mal ou douloureux : passer une serviette autour de la cheville et s'arrêter plus tôt. [nous]"
+  ],
+  "videos": ["yt-quadriceps-prehab"]
+}

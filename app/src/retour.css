@@ -1,0 +1,60 @@
+/* The way to the app, above the pages beside it: the encyclopedia and the help. In a browser, it scrolls away
+   with the page. Installed, there is no browser around: it stays in sight, and --haut is the room it takes. */
+:root {
+  --haut: 0px;
+}
+.retour {
+  display: flex;
+  align-items: center;
+  height: calc(env(safe-area-inset-top, 0px) + 48px);
+  margin: 0;
+  padding: env(safe-area-inset-top, 0px) max(12px, calc((100vw - 1240px) / 2)) 0;
+  background: #23706f;
+}
+.retour a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 14px 3px 5px;
+  border-radius: 10px;
+  background: #17595a;
+  color: #fff1da;
+  font: 600 16px/1.6 'Gabarito Variable', system-ui, sans-serif;
+  text-decoration: none;
+}
+/* a finger needs more than the plate */
+.retour a::after {
+  content: '';
+  position: absolute;
+  inset: -8px -12px;
+}
+.retour img {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+}
+.retour .installee {
+  display: none;
+}
+@media (display-mode: standalone) {
+  :root {
+    --haut: calc(env(safe-area-inset-top, 0px) + 48px);
+  }
+  .retour {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+  }
+  .retour .installee {
+    display: inline;
+  }
+  .retour .ailleurs {
+    display: none;
+  }
+}
+@media print {
+  .retour {
+    display: none;
+  }
+}

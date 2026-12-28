@@ -1,0 +1,17 @@
+{
+  "noms": ["Marching bridge", "Bridge march"],
+  "comme": "pont",
+  "anatomie": [
+    "À chaque pied levé, une seule hanche porte le bassin : le moyen fessier et les obliques l'empêchent de basculer. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cette variante. [nous]"
+  ],
+  "technique": [
+    "Passer le poids sur un pied avant de lever l'autre. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin descend un peu plus à chaque pas.", "corriger": "Lever le pied de quelques centimètres seulement, ou reposer le bassin entre deux pas. [nous]" }
+  ],
+  "risques": [],
+  "prudence": [],
+  "videos": []
+}

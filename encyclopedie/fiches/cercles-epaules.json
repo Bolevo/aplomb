@@ -1,0 +1,21 @@
+{
+  "noms": ["Arm circles", "Shoulder CARs", "Schulterkreisen"],
+  "anatomie": [
+    "L'épaule parcourt tout son cercle, bras tendu, et l'omoplate suit. [nous]",
+    "S'échauffer améliore la performance dans la plupart des mesures. [fradkin-2010] Un muscle plus chaud se contracte plus vite ; sa force maximale ne change pas. [wilson-2025]"
+  ],
+  "technique": [
+    "Les bras frôlent les oreilles en haut, si l'épaule le permet. [nous]",
+    "Le cercle ralentit là où il accroche. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos se cambre quand les bras passent derrière.", "corriger": "Faire un cercle plus petit, côtes basses. [nous]" }
+  ],
+  "risques": [
+    "Aucune charge. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse : un cercle devant soi, coudes pliés. [nous]"
+  ],
+  "videos": ["yt-epaule-tangelo"]
+}

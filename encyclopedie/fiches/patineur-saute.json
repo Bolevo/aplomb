@@ -1,0 +1,22 @@
+{
+  "noms": ["Skater hop", "Skater jump", "Speed skater"],
+  "comme": "patineuse",
+  "anatomie": [
+    "Sauter de côté muscle une direction que le squat et la course négligent. [nous]",
+    "Dans un bond sur une jambe, le moyen fessier travaille à la moitié environ de sa force maximale. [distefano-2009]"
+  ],
+  "technique": [
+    "Atterrir hanches en arrière et genou souple, et tenir une demi-seconde avant de repartir. [nous]",
+    "Chercher une réception douce : la consigne suffit à faire plier davantage le genou. [bathe-2023]"
+  ],
+  "erreurs": [
+    { "quoi": "Le genou rentre à la réception.", "corriger": "Sauter moins loin. [nous]" }
+  ],
+  "risques": [
+    "La cheville et le genou, sur une réception de côté et sur une jambe. [nous]"
+  ],
+  "prudence": [
+    "Entorse de la cheville ou du genou dans les derniers mois : garder le pas sans saut. [nous]"
+  ],
+  "videos": []
+}

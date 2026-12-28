@@ -1,0 +1,21 @@
+{
+  "noms": ["Teaser", "V-sit", "V-up"],
+  "comme": "demi-enroulement",
+  "anatomie": [
+    "Tenu en V, l'effort se concentre sur le ventre ; les épaules et le dos participent peu. [devorski-2022]",
+    "Les jambes levées tirent sur le bassin par les fléchisseurs de la hanche : le ventre doit le retenir. [nous]"
+  ],
+  "technique": [
+    "Plier les genoux raccourcit le levier et garde le mouvement propre. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'arrondit et l'on retombe sur le sacrum.", "corriger": "Ouvrir la poitrine, lever moins haut les jambes ou plier les genoux. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, chargé à la fois par le buste et par les jambes. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos, hernie discale ou sciatique : ne pas le faire. [nous]"
+  ],
+  "videos": []
+}

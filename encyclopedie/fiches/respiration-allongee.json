@@ -1,0 +1,24 @@
+{
+  "noms": ["Respiration lente", "Cohérence cardiaque", "Slow breathing", "Bauchatmung", "腹式呼吸"],
+  "anatomie": [
+    "Le diaphragme descend et le ventre se soulève ; l'air ressort seul, sans pousser. [nous]",
+    "Respirer lentement rend le cœur plus variable d'un battement à l'autre, pendant l'exercice et juste après : le signe que le nerf vague, celui du repos, est plus actif. [laborde-2022]",
+    "Les exercices de respiration baissent un peu la tension, de 7 mmHg en moyenne pour la maximale. Les études sont inégales. [garg-2024]",
+    "Contre le stress et l'anxiété, un effet semble exister, comme avec d'autres techniques de respiration, mais la plupart des études sont de mauvaise qualité. [rdp-coherence]"
+  ],
+  "technique": [
+    "Six respirations par minute est le rythme le plus courant : 3 à 4 secondes pour inspirer, 6 à 7 pour souffler. [rdp-coherence]",
+    "Le ventre bouge, la poitrine peu. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On inspire trop fort et la tête tourne.", "corriger": "Prendre moins d'air, et revenir quelques instants à son rythme. [nous]" }
+  ],
+  "risques": [
+    "Vraisemblablement aucun. [rdp-coherence] Des fourmillements ou la tête qui tourne disent seulement que l'on respire trop fort. [nous]"
+  ],
+  "prudence": [
+    "Elle ne remplace pas un traitement, de la tension ou de l'anxiété par exemple. [rdp-coherence]",
+    "Essoufflement chronique, ou angoisse qui monte quand on surveille son souffle : respirer comme il vient, sans compter. [nous]"
+  ],
+  "videos": ["yt-coherence-ohare"]
+}

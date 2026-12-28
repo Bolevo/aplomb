@@ -1,0 +1,2560 @@
+{
+  "straub-2024": {
+    "type": "etude",
+    "titre": "A Biomechanical Review of the Squat Exercise: Implications for Clinical Practice",
+    "auteur": "Straub et Powers, Int J Sports Phys Ther",
+    "annee": 2024,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10987311/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Synthèse commentée de deux kinésithérapeutes, preuve de niveau 5."
+  },
+  "caterisano-2002": {
+    "type": "etude",
+    "titre": "The effect of back squat depth on the EMG activity of 4 superficial hip and thigh muscles",
+    "auteur": "Caterisano et coll., J Strength Cond Res",
+    "annee": 2002,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12173958/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Dix pratiquants confirmés, barre de 100 à 125 % du poids du corps."
+  },
+  "ogawa-2023": {
+    "type": "etude",
+    "titre": "Effects of free weight and body mass-based resistance training on thigh muscle size, strength and intramuscular fat in healthy young and middle-aged individuals",
+    "auteur": "Ogawa et coll., Exp Physiol",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10988481/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Pas de groupe sans entraînement."
+  },
+  "fry-2003": {
+    "type": "etude",
+    "titre": "Effect of knee position on hip and knee torques during the barbell squat",
+    "auteur": "Fry et coll., J Strength Cond Res",
+    "annee": 2003,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14636100/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Sept hommes entraînés, barre égale au poids du corps."
+  },
+  "illmeier-2023": {
+    "type": "etude",
+    "titre": "The Limitations of Anterior Knee Displacement during Different Barbell Squat Techniques: A Comprehensive Review",
+    "auteur": "Illmeier et Rechberger, J Clin Med",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10143703/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Revue narrative, sur le squat avec barre de personnes entraînées."
+  },
+  "escamilla-2001": {
+    "type": "etude",
+    "titre": "Knee biomechanics of the dynamic squat exercise",
+    "auteur": "Escamilla, Med Sci Sports Exerc",
+    "annee": 2001,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11194098/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Revue."
+  },
+  "hartmann-2013": {
+    "type": "etude",
+    "titre": "Analysis of the load on the knee joint and vertebral column with changes in squatting depth and weight load",
+    "auteur": "Hartmann et coll., Sports Med",
+    "annee": 2013,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23821469/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Revue de plus de 164 articles."
+  },
+  "willy-2019": {
+    "type": "institution",
+    "titre": "Patellofemoral Pain, clinical practice guidelines",
+    "auteur": "Willy et coll., J Orthop Sports Phys Ther",
+    "annee": 2019,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31475628/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Recommandation des kinésithérapeutes américains."
+  },
+  "ace-squat": {
+    "type": "pratique",
+    "titre": "Bodyweight Squat",
+    "auteur": "American Council on Exercise",
+    "langue": "en",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "stb-2026": {
+    "type": "pratique",
+    "titre": "Übung des Monats: Kniebeuge",
+    "auteur": "Schwäbischer Turnerbund, fédération de gymnastique",
+    "annee": 2026,
+    "langue": "de",
+    "url": "https://www.stb.de/fileadmin/STB.de/Fitness-Gesundheitssport/Wissensspeicher/%C3%9Cbung_des_Monats/Kniebeuge_02-2026.pdf",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nhs-force": {
+    "type": "institution",
+    "titre": "Strength exercises",
+    "auteur": "NHS, service de santé britannique",
+    "annee": 2024,
+    "langue": "en",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nhs-equilibre": {
+    "type": "institution",
+    "titre": "Balance exercises",
+    "auteur": "NHS, service de santé britannique",
+    "langue": "en",
+    "url": "https://www.nhs.uk/live-well/exercise/balance-exercises/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "joa-locomo": {
+    "type": "institution",
+    "titre": "ロコトレ (entraînement de la locomotion)",
+    "auteur": "日本整形外科学会, société japonaise d’orthopédie",
+    "langue": "ja",
+    "url": "https://locomo-joa.jp/check/locotre/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Squat de 5 ou 6 répétitions, trois fois par jour."
+  },
+  "has-guide-2022": {
+    "type": "institution",
+    "titre": "Consultation et prescription médicale d’activité physique à des fins de santé chez l’adulte",
+    "auteur": "Haute Autorité de santé",
+    "annee": 2022,
+    "langue": "fr",
+    "url": "https://www.has-sante.fr/upload/docs/application/pdf/2018-10/guide_aps_vf.pdf",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Lu : les règles de prudence, pages 16 et 17."
+  },
+  "has-hta-2018": {
+    "type": "institution",
+    "titre": "Prescription d’activité physique : hypertension artérielle",
+    "auteur": "Haute Autorité de santé",
+    "annee": 2018,
+    "langue": "fr",
+    "url": "https://www.has-sante.fr/upload/docs/application/pdf/2018-10/ref_aps_hta_vf.pdf",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "has-grossesse-2022": {
+    "type": "institution",
+    "titre": "Prescription d’activité physique : grossesse et post-partum, synthèse",
+    "auteur": "Haute Autorité de santé",
+    "annee": 2022,
+    "langue": "fr",
+    "url": "https://www.has-sante.fr/upload/docs/application/pdf/2022-08/synthese_aps_grossesse_post_partum_vf.pdf",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "has-arthrose-2022": {
+    "type": "institution",
+    "titre": "Prescription d’activité physique : arthroses périphériques",
+    "auteur": "Haute Autorité de santé",
+    "annee": 2022,
+    "langue": "fr",
+    "url": "https://www.has-sante.fr/upload/docs/application/pdf/2022-08/fiche_aps_arthroses_vf.pdf",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "has-lombalgie-2024": {
+    "type": "institution",
+    "titre": "Prescription d’activité physique : lombalgie commune chronique, synthèse",
+    "auteur": "Haute Autorité de santé",
+    "annee": 2024,
+    "langue": "fr",
+    "url": "https://www.has-sante.fr/upload/docs/application/pdf/2024-04/synthese_aps_lombalgie_commune_chronique.pdf",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "oarsi-2019": {
+    "type": "institution",
+    "titre": "OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis",
+    "auteur": "Bannuru et coll., Osteoarthritis Cartilage",
+    "annee": 2019,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31278997/",
+    "lu": "resume",
+    "vu": "2026-12-28"
+  },
+  "brooke-wavell-2022": {
+    "type": "institution",
+    "titre": "Strong, steady and straight: UK consensus statement on physical activity and exercise for osteoporosis",
+    "auteur": "Brooke-Wavell et coll., Br J Sports Med",
+    "annee": 2022,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9304091/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "smith-2017": {
+    "type": "etude",
+    "titre": "Should exercises be painful in the management of chronic musculoskeletal pain? A systematic review and meta-analysis",
+    "auteur": "Smith et coll., Br J Sports Med",
+    "annee": 2017,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5739826/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Sept essais, 385 personnes."
+  },
+  "hummelmann-2026": {
+    "type": "etude",
+    "titre": "Breathing technique-dependent acute cardiopulmonary responses during squats in healthy females",
+    "auteur": "Hummelmann et coll., Physiol Rep",
+    "annee": 2026,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13097349/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Dix-sept femmes ; tension systolique de 16 à 23 % plus haute souffle bloqué."
+  },
+  "linsenbardt-1992": {
+    "type": "etude",
+    "titre": "Effect of breathing techniques on blood pressure response to resistance exercise",
+    "auteur": "Linsenbardt et coll., Br J Sports Med",
+    "annee": 1992,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1478931/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt hommes débutants."
+  },
+  "polovinets-2018": {
+    "type": "etude",
+    "titre": "Force transmission through the wrist during performance of push-ups on a hyperextended and a neutral wrist",
+    "auteur": "Polovinets et coll., J Hand Ther",
+    "annee": 2018,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28684196/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Quatorze volontaires."
+  },
+  "lafrance-2022": {
+    "type": "institution",
+    "titre": "Diagnosing, Managing, and Supporting Return to Work of Adults With Rotator Cuff Disorders: A Clinical Practice Guideline",
+    "auteur": "Lafrance et coll., J Orthop Sports Phys Ther",
+    "annee": 2022,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35881707/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Recommandation québécoise."
+  },
+  "lourenco-2018": {
+    "type": "etude",
+    "titre": "Urinary incontinence in female athletes: a systematic review",
+    "auteur": "de Mattos Lourenco et coll., Int Urogynecol J",
+    "annee": 2018,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29552736/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "22 études, 7 507 femmes."
+  },
+  "yt-squat-university": {
+    "type": "video",
+    "titre": "How To Squat Correctly (NO BACK PAIN)",
+    "auteur": "Squat University",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=my0tLDaWyDU",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-major-mouvement-squat": {
+    "type": "video",
+    "titre": "Le squat mauvais pour le genou? Conseil de kiné",
+    "auteur": "Major Mouvement",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=vAqVG0i0RE0",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "has-lombalgie-2019": {
+    "type": "institution",
+    "titre": "Prise en charge du patient présentant une lombalgie commune, fiche mémo",
+    "auteur": "Haute Autorité de santé",
+    "annee": 2019,
+    "langue": "fr",
+    "url": "https://www.has-sante.fr/upload/docs/application/pdf/2019-04/fm_lombalgie_v2_2.pdf",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Lu : les signes d’alerte."
+  },
+  "jasien-2015": {
+    "type": "etude",
+    "titre": "Intraocular Pressure Rise in Subjects with and without Glaucoma during Four Common Yoga Positions",
+    "auteur": "Jasien et coll., PLoS One",
+    "annee": 2015,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4689525/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Dix personnes avec un glaucome, dix sans."
+  },
+  "msd-vertige": {
+    "type": "institution",
+    "titre": "Vertige positionnel paroxystique bénin",
+    "auteur": "Le Manuel MSD, version grand public",
+    "annee": 2025,
+    "langue": "fr",
+    "url": "https://www.msdmanuals.com/fr/accueil/troubles-du-nez-de-la-gorge-et-de-l-oreille/troubles-de-l-oreille-interne/vertige-positionnel-paroxystique-b%C3%A9nin",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nhs-vertige": {
+    "type": "institution",
+    "titre": "Vertigo",
+    "auteur": "NHS, service de santé britannique",
+    "langue": "en",
+    "url": "https://www.nhs.uk/conditions/vertigo/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "gluppe-2023": {
+    "type": "etude",
+    "titre": "Curl-up exercises improve abdominal muscle strength without worsening inter-recti distance in women with diastasis recti abdominis postpartum: a randomised controlled trial",
+    "auteur": "Gluppe et coll., J Physiother",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37286390/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Essai randomisé, 70 femmes."
+  },
+  "escamilla-2016": {
+    "type": "etude",
+    "titre": "Muscle Activation Among Supine, Prone, and Side Position Exercises With and Without a Swiss Ball",
+    "auteur": "Escamilla et coll., Sports Health",
+    "annee": 2016,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4922527/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Dix-huit adultes de 23 à 45 ans. Activité mesurée par électrodes de surface, en pourcentage de la force maximale."
+  },
+  "schoenfeld-2014": {
+    "type": "etude",
+    "titre": "An electromyographic comparison of a modified version of the plank with a long lever and posterior tilt versus the traditional plank exercise",
+    "auteur": "Schoenfeld et coll., Sports Biomech",
+    "annee": 2014,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25325773/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Dix-neuf participants, planches de 30 secondes."
+  },
+  "devorski-2022": {
+    "type": "etude",
+    "titre": "Muscle Activation in the Shoulder Girdle and Lumbopelvic-Hip Complex During Common Therapeutic Exercises",
+    "auteur": "Devorski et coll., J Sport Rehabil",
+    "annee": 2022,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34525451/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Dix-sept jeunes adultes, exercices tenus jusqu’à l’échec."
+  },
+  "ekstrom-2007": {
+    "type": "etude",
+    "titre": "Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises",
+    "auteur": "Ekstrom et coll., J Orthop Sports Phys Ther",
+    "annee": 2007,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18560185/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Trente adultes en bonne santé."
+  },
+  "strand-2014": {
+    "type": "etude",
+    "titre": "Norms for an isometric muscle endurance test",
+    "auteur": "Strand et coll., J Hum Kinet",
+    "annee": 2014,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4096102/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Étudiants de 20 ans environ : pas de repère équivalent ici pour les autres âges."
+  },
+  "jones-2026": {
+    "type": "etude",
+    "titre": "Acute blood pressure responses to plank and wall sit isometric exercise in adults",
+    "auteur": "Jones et coll., J Hypertens",
+    "annee": 2026,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12746770/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Soixante-deux adultes, 27 ans en moyenne ; douze avaient au repos une tension un peu élevée. L’effort s’arrêtait à 115 mmHg de minimale."
+  },
+  "huang-2023": {
+    "type": "etude",
+    "titre": "Metabolic and cardiovascular responses to continuous and intermittent plank exercises",
+    "auteur": "Huang et coll., BMC Sports Sci Med Rehabil",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9806881/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Onze étudiants."
+  },
+  "stb-planche": {
+    "type": "pratique",
+    "titre": "Übung des Monats: Unterarmstütz/Plank",
+    "auteur": "Schwäbischer Turnerbund, fédération de gymnastique",
+    "annee": 2026,
+    "langue": "de",
+    "url": "https://www.stb.de/fileadmin/STB.de/Fitness-Gesundheitssport/Wissensspeicher/%C3%9Cbung_des_Monats/Unterarmst%C3%BCtz_05-26.pdf",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "aaos-dos": {
+    "type": "institution",
+    "titre": "Spine Conditioning Program",
+    "auteur": "American Academy of Orthopaedic Surgeons, chirurgiens orthopédistes",
+    "langue": "en",
+    "url": "https://www.orthoinfo.org/bodypart/back/spine-conditioning-program/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Programme pour reprendre après une blessure ou une opération du dos, puis pour s’entretenir."
+  },
+  "ace-planche": {
+    "type": "pratique",
+    "titre": "Front Plank",
+    "auteur": "American Council on Exercise",
+    "langue": "en",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "ace-psoas": {
+    "type": "pratique",
+    "titre": "Kneeling Hip-flexor Stretch",
+    "auteur": "American Council on Exercise",
+    "langue": "en",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/142/kneeling-hip-flexor-stretch/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "ace-pont": {
+    "type": "pratique",
+    "titre": "Glute Bridge",
+    "auteur": "American Council on Exercise",
+    "langue": "en",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/49/glute-bridge/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "ace-crunch": {
+    "type": "pratique",
+    "titre": "Crunch",
+    "auteur": "American Council on Exercise",
+    "langue": "en",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/52/crunch/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "ace-pompe": {
+    "type": "pratique",
+    "titre": "Push-Ups",
+    "auteur": "American Council on Exercise",
+    "langue": "en",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "ace-squat-saute": {
+    "type": "pratique",
+    "titre": "Squat Jumps",
+    "auteur": "American Council on Exercise",
+    "langue": "en",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/116/squat-jumps/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "konrad-2021": {
+    "type": "etude",
+    "titre": "The Influence of Stretching the Hip Flexor Muscles on Performance Parameters: A Systematic Review with Meta-Analysis",
+    "auteur": "Konrad et coll., Int J Environ Res Public Health",
+    "annee": 2021,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7922112/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Huit études, 165 personnes."
+  },
+  "ehresman-2025": {
+    "type": "etude",
+    "titre": "Improved Hip Flexibility and Gluteal Function Following a Daily Lunge-and-Reach Stretching Intervention",
+    "auteur": "Ehresman et coll., Int J Sports Phys Ther",
+    "annee": 2025,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12129636/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Vingt-trois jeunes adultes à la hanche raide, dont douze étirés."
+  },
+  "ingram-2025": {
+    "type": "etude",
+    "titre": "Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression",
+    "auteur": "Ingram et coll., Sports Med",
+    "annee": 2025,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39614059/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "189 études, 6 654 adultes, 27 ans en moyenne."
+  },
+  "warneke-2025": {
+    "type": "etude",
+    "titre": "Practical recommendations on stretching exercise: A Delphi consensus statement of international research experts",
+    "auteur": "Warneke et coll., J Sport Health Sci",
+    "annee": 2025,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12305623/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Accord de vingt chercheurs spécialistes de l’étirement."
+  },
+  "bathe-2023": {
+    "type": "etude",
+    "titre": "Training interventions to reduce the risk of injury to the lower extremity joints during landing movements in adult athletes: a systematic review and meta-analysis",
+    "auteur": "Bathe et coll., BMJ Open Sport Exerc Med",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10254820/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Trente et une études, 974 sportifs. Elles mesurent la réception, pas les blessures."
+  },
+  "leppanen-2017": {
+    "type": "etude",
+    "titre": "Sagittal Plane Hip, Knee, and Ankle Biomechanics and the Risk of Anterior Cruciate Ligament Injury: A Prospective Study",
+    "auteur": "Leppänen et coll., Orthop J Sports Med",
+    "annee": 2017,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5753918/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "171 joueuses de 12 à 21 ans suivies un à trois ans, 15 ruptures."
+  },
+  "ramirez-2023": {
+    "type": "etude",
+    "titre": "Effects of Plyometric Jump Training on the Reactive Strength Index in Healthy Individuals Across the Lifespan: A Systematic Review with Meta-analysis",
+    "auteur": "Ramirez-Campillo et coll., Sports Med",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10115703/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "61 études, 2 576 personnes, surtout des hommes et des sportifs."
+  },
+  "vetrovsky-2019": {
+    "type": "etude",
+    "titre": "The Efficacy and Safety of Lower-Limb Plyometric Training in Older Adults: A Systematic Review",
+    "auteur": "Vetrovsky et coll., Sports Med",
+    "annee": 2019,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6349785/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Douze études, 289 personnes."
+  },
+  "usui-2016": {
+    "type": "etude",
+    "titre": "Low-load Slow Movement Squat Training Increases Muscle Size and Strength but Not Power",
+    "auteur": "Usui et coll., Int J Sports Med",
+    "annee": 2016,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26667928/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Seize jeunes hommes, barre à la moitié de la charge maximale."
+  },
+  "axler-1997": {
+    "type": "etude",
+    "titre": "Low back loads over a variety of abdominal exercises: searching for the safest abdominal challenge",
+    "auteur": "Axler et McGill, Med Sci Sports Exerc",
+    "annee": 1997,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9219209/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Neuf personnes, douze exercices, charge estimée par un modèle."
+  },
+  "ni-2014": {
+    "type": "etude",
+    "titre": "Core muscle function during specific yoga poses",
+    "auteur": "Ni et coll., Complement Ther Med",
+    "annee": 2014,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24731894/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Trente pratiquants de yoga, onze postures."
+  },
+  "kelley-2018": {
+    "type": "etude",
+    "titre": "An electromyographic analysis of selected asana in experienced yogic practitioners",
+    "auteur": "Kelley et coll., J Bodyw Mov Ther",
+    "annee": 2018,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29332740/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Treize pratiquants confirmés, postures tenues 15 secondes."
+  },
+  "kadam-2026": {
+    "type": "etude",
+    "titre": "Lower extremity biomechanics during yoga: A scoping review",
+    "auteur": "Kadam et coll., J Bodyw Mov Ther",
+    "annee": 2026,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200407/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "25 études, dont 24 jugées de qualité faible par les auteurs."
+  },
+  "cramer-2018": {
+    "type": "etude",
+    "titre": "Injuries and other adverse events associated with yoga practice: A systematic review of epidemiological studies",
+    "auteur": "Cramer et coll., J Sci Med Sport",
+    "annee": 2018,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28958637/",
+    "lu": "resume",
+    "vu": "2026-12-28"
+  },
+  "aol-chien": {
+    "type": "pratique",
+    "titre": "Adho Mukha Svanasana (Downward Facing Dog Pose)",
+    "auteur": "The Art of Living, école de yoga",
+    "langue": "en",
+    "url": "https://www.artofliving.org/in-en/yoga/yoga-poses/adho-mukha-svanasana-downward-facing-dog-pose",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Elle ne dit pas sur quoi reposent ses contre-indications."
+  },
+  "ho-2020": {
+    "type": "etude",
+    "titre": "Effects of knee flexion angles in supine bridge exercise on trunk and pelvic muscle activity",
+    "auteur": "Ho et coll., Res Sports Med",
+    "annee": 2020,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32567954/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-cinq hommes actifs."
+  },
+  "lehecka-2017": {
+    "type": "etude",
+    "titre": "Building a better gluteal bridge: electromyographic analysis of hip muscle activity during modified single-leg bridges",
+    "auteur": "Lehecka et coll., Int J Sports Phys Ther",
+    "annee": 2017,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5534144/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-huit adultes de 18 à 30 ans."
+  },
+  "cogley-2005": {
+    "type": "etude",
+    "titre": "Comparison of muscle activation using various hand positions during the push-up exercise",
+    "auteur": "Cogley et coll., J Strength Cond Res",
+    "annee": 2005,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16095413/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Quarante personnes, une seule pompe par position."
+  },
+  "ebben-2011": {
+    "type": "etude",
+    "titre": "Kinetic analysis of several variations of push-ups",
+    "auteur": "Ebben et coll., J Strength Cond Res",
+    "annee": 2011,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21873902/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-trois personnes sportives."
+  },
+  "suprak-2011": {
+    "type": "etude",
+    "titre": "The effect of position on the percentage of body mass supported during traditional and modified push-up variants",
+    "auteur": "Suprak et coll., J Strength Cond Res",
+    "annee": 2011,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20179649/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-huit hommes très entraînés, positions tenues."
+  },
+  "kotarsky-2018": {
+    "type": "etude",
+    "titre": "Effect of Progressive Calisthenic Push-up Training on Muscle Strength and Thickness",
+    "auteur": "Kotarsky et coll., J Strength Cond Res",
+    "annee": 2018,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29466268/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-trois hommes de 23 ans environ, modérément entraînés."
+  },
+  "callaghan-1998": {
+    "type": "etude",
+    "titre": "The relationship between lumbar spine load and muscle activity during extensor exercises",
+    "auteur": "Callaghan et coll., Phys Ther",
+    "annee": 1998,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9442191/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Treize jeunes hommes, charge estimée par un modèle."
+  },
+  "boren-2011": {
+    "type": "etude",
+    "titre": "Electromyographic analysis of gluteus medius and gluteus maximus during rehabilitation exercises",
+    "auteur": "Boren et coll., Int J Sports Phys Ther",
+    "annee": 2011,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3201064/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-quatre adultes en bonne santé, dix-huit exercices."
+  },
+  "wang-2013": {
+    "type": "etude",
+    "titre": "The biomechanical demands of standing yoga poses in seniors: The Yoga empowers seniors study (YESS)",
+    "auteur": "Wang et coll., BMC Complement Altern Med",
+    "annee": 2013,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3557154/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Vingt personnes de 71 ans en moyenne, après 32 semaines de cours."
+  },
+  "liu-2021": {
+    "type": "etude",
+    "titre": "Training Benefits and Injury Risks of Standing Yoga Applied in Musculoskeletal Problems: Lower Limb Biomechanical Analysis",
+    "auteur": "Liu et coll., Int J Environ Res Public Health",
+    "annee": 2021,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8391656/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Onze professeurs de yoga, cinq postures."
+  },
+  "lesinski-2015": {
+    "type": "etude",
+    "titre": "Effects of Balance Training on Balance Performance in Healthy Older Adults: A Systematic Review and Meta-analysis",
+    "auteur": "Lesinski et coll., Sports Med",
+    "annee": 2015,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4656699/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-trois essais, 65 ans et plus."
+  },
+  "araujo-2022": {
+    "type": "etude",
+    "titre": "Successful 10-second one-legged stance performance predicts survival in middle-aged and older individuals",
+    "auteur": "Araujo et coll., Br J Sports Med",
+    "annee": 2022,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35728834/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "1 702 personnes de 51 à 75 ans, suivies sept ans."
+  },
+  "laborde-2022": {
+    "type": "etude",
+    "titre": "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis",
+    "auteur": "Laborde et coll., Neurosci Biobehav Rev",
+    "annee": 2022,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35623448/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "223 études."
+  },
+  "garg-2024": {
+    "type": "etude",
+    "titre": "Effect of breathing exercises on blood pressure and heart rate: A systematic review and meta-analysis",
+    "auteur": "Garg et coll., Int J Cardiol Cardiovasc Risk Prev",
+    "annee": 2024,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10765252/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Quinze essais, non dépourvus de biais selon les auteurs."
+  },
+  "rdp-coherence": {
+    "type": "institution",
+    "titre": "Cohérence cardiaque : quels bénéfices prouvés ?",
+    "auteur": "La Revue du Praticien, d’après l’Inserm et le réseau Sentinelles",
+    "langue": "fr",
+    "url": "https://www.larevuedupraticien.fr/exercice/coherence-cardiaque-quels-benefices-prouves",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "yt-planche-chco": {
+    "type": "video",
+    "titre": "Core Exercise: Plank",
+    "auteur": "Children's Hospital Colorado",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=pvIjsG5Svck",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-gainage-mm": {
+    "type": "video",
+    "titre": "La vérité sur GAINAGE ( et c'est pas joli ! conseil kiné )",
+    "auteur": "Major Mouvement",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=TlGnFPWrwes",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-psoas-hss": {
+    "type": "video",
+    "titre": "Back Exercises to Strengthen and Stretch (Half-Kneeling Hip Flexor Stretch) | HSS",
+    "auteur": "Hospital for Special Surgery",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=mzPvzMivukw",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-saut-hss": {
+    "type": "video",
+    "titre": "ACL Injury Prevention: Jumping and Landing Technique",
+    "auteur": "Hospital for Special Surgery",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=lCxMeAhj8A0",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-crunch-puregym": {
+    "type": "video",
+    "titre": "AB EXERCISE - How to do an abdominal crunch (ab crunch)",
+    "auteur": "PureGym",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=NnVhqMQRvmM",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-crunch-mm": {
+    "type": "video",
+    "titre": "Arrête le CRUNCH ! Comment faire des abdos autrement ? Conseil kiné",
+    "auteur": "Major Mouvement",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=34OQgnCxPqw",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-chien-adriene": {
+    "type": "video",
+    "titre": "Downward Dog - Downward Facing Dog Yoga Pose",
+    "auteur": "Yoga With Adriene",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=j97SSGsnCAQ",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-chien-doctissimo": {
+    "type": "video",
+    "titre": "Yoga : Posture du chien tête en bas (Adho Mukha Svanasana)",
+    "auteur": "Doctissimo",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=H46cwAAIbUk",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-pont-hinge": {
+    "type": "video",
+    "titre": "How to Do a Glute Bridge Exercise: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=PhTDzR0TpZs",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-pont-vitaliplay": {
+    "type": "video",
+    "titre": "Le meilleur exercice pour renforcer ses fessiers après 50 ans: le pont fessier [conseils kiné]",
+    "auteur": "Vitaliplay",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=m7qQiAUcWaE",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-pompe-e3": {
+    "type": "video",
+    "titre": "How To Perform PERFECT Push Ups (Everything You Need To Know)",
+    "auteur": "E3 Rehab",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=GX87fbBd78A",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-pompe-genoux": {
+    "type": "video",
+    "titre": "BPS – TUTO \"Comment faire correctement\" – LES POMPES SUR LES GENOUX",
+    "auteur": "EPS La Tour - Bouger Plaisir Santé",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=OQEzcv-lk_o",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-oiseau-choosept": {
+    "type": "video",
+    "titre": "Physical Therapy - Bird Dog Exercise",
+    "auteur": "ChoosePT",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=ww-6lRXvI9Y",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-big3-mm": {
+    "type": "video",
+    "titre": "Les seuls exercices de gainage que tu dois faire TOUS LES JOURS : MC GILL BIG 3",
+    "auteur": "Major Mouvement",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=x9X8D4is59Y",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-lateral-cu": {
+    "type": "video",
+    "titre": "Modified Side Plank CU Orthopedics",
+    "auteur": "CU Anschutz Orthopedics",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=Nj_DsGte5Kw",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-arbre-doctissimo": {
+    "type": "video",
+    "titre": "Yoga : Posture de l’Arbre - Vrikshasana",
+    "auteur": "Doctissimo",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=t8KXifZclxM",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-coherence-ohare": {
+    "type": "video",
+    "titre": "Exercice de Cohérence Cardiaque par David O'Hare",
+    "auteur": "Cohérence Cardiaque Info - David O'Hare",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=l5AY1qNpGCo",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "escamilla-2025": {
+    "type": "etude",
+    "titre": "Effects of Step Length and Stride Variation During Forward Lunges on Lower-Extremity Muscle Activity",
+    "auteur": "Escamilla et coll., J Funct Morphol Kinesiol",
+    "annee": 2025,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11843896/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt adultes, avec des charges lourdes."
+  },
+  "escamilla-2008": {
+    "type": "etude",
+    "titre": "Patellofemoral joint force and stress between a short- and long-step forward lunge",
+    "auteur": "Escamilla et coll., J Orthop Sports Phys Ther",
+    "annee": 2008,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18978453/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Dix-huit adultes, avec des charges lourdes, forces estimées par un modèle."
+  },
+  "escamilla-2008-cote": {
+    "type": "etude",
+    "titre": "Patellofemoral compressive force and stress during the forward and side lunges with and without a stride",
+    "auteur": "Escamilla et coll., Clin Biomech",
+    "annee": 2008,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18632195/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Dix-huit adultes, avec des charges lourdes, forces estimées par un modèle."
+  },
+  "comfort-2015": {
+    "type": "etude",
+    "titre": "Joint Kinetics and Kinematics During Common Lower Limb Rehabilitation Exercises",
+    "auteur": "Comfort et coll., J Athl Train",
+    "annee": 2015,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4641539/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Neuf hommes de 22 ans."
+  },
+  "lahti-2019": {
+    "type": "etude",
+    "titre": "Effects of barbell back squat stance width on sagittal and frontal hip and knee kinetics",
+    "auteur": "Lahti et coll., Scand J Med Sci Sports",
+    "annee": 2019,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30230052/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Quatorze joueurs de rugby, avec une barre."
+  },
+  "hopkins-2024": {
+    "type": "etude",
+    "titre": "Greater squat stance width alters three-dimensional hip moment demands",
+    "auteur": "Hopkins et coll., J Biomech",
+    "annee": 2024,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39486379/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-quatre adultes, avec une barre."
+  },
+  "delmore-2014": {
+    "type": "etude",
+    "titre": "Adductor longus activation during common hip exercises",
+    "auteur": "Delmore et coll., J Sport Rehabil",
+    "annee": 2014,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23945760/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-quatre étudiants. Un seul des adducteurs est mesuré."
+  },
+  "edwards-2023": {
+    "type": "etude",
+    "titre": "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials",
+    "auteur": "Edwards et coll., Br J Sports Med",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37491419/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "270 essais, 15 827 personnes. Parmi les tenues, la posture la mieux classée est la chaise contre un mur."
+  },
+  "vigotsky-2015": {
+    "type": "etude",
+    "titre": "Effects of load on good morning kinematics and EMG activity",
+    "auteur": "Vigotsky et coll., PeerJ",
+    "annee": 2015,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4304869/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Quinze hommes entraînés, avec une barre."
+  },
+  "saraceni-2020": {
+    "type": "etude",
+    "titre": "To Flex or Not to Flex? Is There a Relationship Between Lumbar Spine Flexion During Lifting and Low Back Pain? A Systematic Review With Meta-analysis",
+    "auteur": "Saraceni et coll., J Orthop Sports Phys Ther",
+    "annee": 2020,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31775556/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Onze études, de faible qualité selon les auteurs."
+  },
+  "distefano-2009": {
+    "type": "etude",
+    "titre": "Gluteal muscle activation during common therapeutic exercises",
+    "auteur": "Distefano et coll., J Orthop Sports Phys Ther",
+    "annee": 2009,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19574661/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt et un adultes actifs, douze exercices. Les écarts d’une personne à l’autre sont grands."
+  },
+  "selkowitz-2013": {
+    "type": "etude",
+    "titre": "Which exercises target the gluteal muscles while minimizing activation of the tensor fascia lata? Electromyographic assessment using fine-wire electrodes",
+    "auteur": "Selkowitz et coll., J Orthop Sports Phys Ther",
+    "annee": 2013,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23160432/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Onze exercices, électrodes piquées dans le muscle."
+  },
+  "haroy-2019": {
+    "type": "etude",
+    "titre": "The Adductor Strengthening Programme prevents groin problems among male football players: a cluster-randomised controlled trial",
+    "auteur": "Harøy et coll., Br J Sports Med",
+    "annee": 2019,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29891614/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "35 équipes, 652 joueurs."
+  },
+  "queiroz-2010": {
+    "type": "etude",
+    "titre": "Muscle activation during four Pilates core stability exercises in quadruped position",
+    "auteur": "Queiroz et coll., Arch Phys Med Rehabil",
+    "annee": 2010,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20103401/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Dix-neuf pratiquants de pilates."
+  },
+  "visser-2025": {
+    "type": "etude",
+    "titre": "Normative values for calf muscle strength-endurance in the general population assessed with the Calf Raise Application: A large international cross-sectional study",
+    "auteur": "Visser et coll., Braz J Phys Ther",
+    "annee": 2025,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11923623/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Population de plusieurs pays, dont 88 % pratiquent une activité physique."
+  },
+  "hebert-2017": {
+    "type": "etude",
+    "titre": "Updated reliability and normative values for the standing heel-rise test in healthy adults",
+    "auteur": "Hébert-Losier et coll., Physiotherapy",
+    "annee": 2017,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28886865/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "566 personnes de 20 à 81 ans."
+  },
+  "crossley-2011": {
+    "type": "etude",
+    "titre": "Performance on the single-leg squat task indicates hip abductor muscle function",
+    "auteur": "Crossley et coll., Am J Sports Med",
+    "annee": 2011,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21335344/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Trente-quatre jeunes adultes sans douleur."
+  },
+  "aaos-hanche": {
+    "type": "institution",
+    "titre": "Hip Conditioning Program",
+    "auteur": "American Academy of Orthopaedic Surgeons, chirurgiens orthopédistes",
+    "langue": "en",
+    "url": "https://www.orthoinfo.org/bodypart/hip-thigh/hip-conditioning-program/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "aaos-genou": {
+    "type": "institution",
+    "titre": "Knee Conditioning Program",
+    "auteur": "American Academy of Orthopaedic Surgeons, chirurgiens orthopédistes",
+    "langue": "en",
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/knee-conditioning-program/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "ace-fente-cote": {
+    "type": "pratique",
+    "titre": "Side Lunge",
+    "auteur": "American Council on Exercise",
+    "langue": "en",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/50/side-lunge/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "yt-fente-puregym": {
+    "type": "video",
+    "titre": "How To Reverse Lunge",
+    "auteur": "PureGym",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=xrPteyQLGAo",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-fente-vitaliplay": {
+    "type": "video",
+    "titre": "Comment bien faire une fente",
+    "auteur": "Vitaliplay",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=fn-0MDDI-84",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-fente-cote-chco": {
+    "type": "video",
+    "titre": "Exercises with an Athletic Trainer: Lateral Lunge",
+    "auteur": "Children's Hospital Colorado",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=4NlJdSzHeUg",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-sumo-hinge": {
+    "type": "video",
+    "titre": "How to Do Sumo Squats: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=u2oXPmPH0hA",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-cosaque-ff": {
+    "type": "video",
+    "titre": "How to Cossack Squat Mobility Exercise: Tutorial & Progressions",
+    "auteur": "FitnessFAQs",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=tpczTeSkHz0",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-chaise-adriene": {
+    "type": "video",
+    "titre": "Chair Pose | Utkatasana",
+    "auteur": "Yoga With Adriene",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=ySafTekJ3Ls",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-charniere-hinge": {
+    "type": "video",
+    "titre": "How to Do a Hip Hinge: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=2W_gXhut5S8",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-charniere-une-physio": {
+    "type": "video",
+    "titre": "How to do a Supported Single Leg Deadlift | Tim Keeley | Physio REHAB",
+    "auteur": "Physio REHAB",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=c8xZbwTx4XM",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-coquillage-baptist": {
+    "type": "video",
+    "titre": "Side Lying Clam Shell",
+    "auteur": "Baptist Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=DAAjOdwZdks",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-jambe-cote-nhs": {
+    "type": "video",
+    "titre": "Pelvic health education Side lying leg lift",
+    "auteur": "Sheffield Teaching Hospitals NHS Foundation Trust",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=pNismoYr1Fg",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-interieur-baptist": {
+    "type": "video",
+    "titre": "Side Lying Hip Adduction",
+    "auteur": "Baptist Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=lhwT35sshrI",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-talon-hinge": {
+    "type": "video",
+    "titre": "How to Do Donkey Kicks: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=0eIRm840mBQ",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-mollets-15": {
+    "type": "video",
+    "titre": "Extension Mollet : Execution, technique, conseils et progression",
+    "auteur": "15-Minute Challenge",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=jevKoGaDpLQ",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-pistol-squatu": {
+    "type": "video",
+    "titre": "How to Get Your First PISTOL SQUAT (Step-by-Step Progression)",
+    "auteur": "Squat University",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=vq5-vdgJc0I",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-patineur-physio": {
+    "type": "video",
+    "titre": "How To Do the Skater Squat | Tim Keeley | Physio REHAB",
+    "auteur": "Physio REHAB",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=sShokB1TxjQ",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "kim-2016": {
+    "type": "etude",
+    "titre": "Electromyographic Changes in Trunk Muscles During Graded Lumbar Stabilization Exercises",
+    "auteur": "Kim et coll., PM&R",
+    "annee": 2016,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27317910/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Dix hommes sans mal de dos."
+  },
+  "kim-2021": {
+    "type": "etude",
+    "titre": "Comparative analysis of core muscle activation according to the use of props and the different knee angle during the modified Pilates Hundred",
+    "auteur": "Kim et coll., J Bodyw Mov Ther",
+    "annee": 2021,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34391282/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-huit hommes d’une vingtaine d’années."
+  },
+  "escamilla-2006": {
+    "type": "etude",
+    "titre": "Electromyographic analysis of traditional and nontraditional abdominal exercises: implications for rehabilitation and training",
+    "auteur": "Escamilla et coll., Phys Ther",
+    "annee": 2006,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16649890/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt et un adultes. Le crunch inversé y est fait sur un banc incliné à 30 degrés."
+  },
+  "shields-1997": {
+    "type": "etude",
+    "titre": "An electromyographic comparison of abdominal muscle synergies during curl and double straight leg lowering exercises with control of the pelvic position",
+    "auteur": "Shields et Heiss, Spine",
+    "annee": 1997,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9280023/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Quinze hommes."
+  },
+  "zannotti-2002": {
+    "type": "etude",
+    "titre": "Kinematics of the double-leg-lowering test for abdominal muscle strength",
+    "auteur": "Zannotti et coll., J Orthop Sports Phys Ther",
+    "annee": 2002,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12322809/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Dix-sept adultes."
+  },
+  "juker-1998": {
+    "type": "etude",
+    "titre": "Quantitative intramuscular myoelectric activity of lumbar portions of psoas and the abdominal wall during a wide variety of tasks",
+    "auteur": "Juker et coll., Med Sci Sports Exerc",
+    "annee": 1998,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9502361/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Huit personnes, électrodes piquées dans le muscle."
+  },
+  "benjamin-2023": {
+    "type": "etude",
+    "titre": "Conservative interventions may have little effect on reducing diastasis of the rectus abdominis in postnatal women",
+    "auteur": "Benjamin et coll., Physiotherapy",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36934466/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Seize essais, 698 femmes."
+  },
+  "kang-2019": {
+    "type": "etude",
+    "titre": "Serratus Anterior and Upper Trapezius Electromyographic Analysis of the Push-Up Plus Exercise: A Systematic Review and Meta-Analysis",
+    "auteur": "Kang et coll., J Athl Train",
+    "annee": 2019,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863690/",
+    "lu": "resume",
+    "vu": "2026-12-28"
+  },
+  "mckenzie-2022": {
+    "type": "etude",
+    "titre": "Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ?",
+    "auteur": "McKenzie et coll., Int J Environ Res Public Health",
+    "annee": 2022,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9603242/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Treize hommes expérimentés. Les mains y sont sur un banc, pas au sol."
+  },
+  "coratella-2020": {
+    "type": "etude",
+    "titre": "An Electromyographic Analysis of Lateral Raise Variations and Frontal Raise in Competitive Bodybuilders",
+    "auteur": "Coratella et coll., Int J Environ Res Public Health",
+    "annee": 2020,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Dix culturistes de compétition."
+  },
+  "escamilla-2009": {
+    "type": "etude",
+    "titre": "Shoulder muscle activity and function in common shoulder rehabilitation exercises",
+    "auteur": "Escamilla et coll., Sports Med",
+    "annee": 2009,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19769415/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Revue des études existantes."
+  },
+  "fenwick-2009": {
+    "type": "etude",
+    "titre": "Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness",
+    "auteur": "Fenwick et coll., J Strength Cond Res",
+    "annee": 2009,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19620925/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Hommes en bonne santé, charge estimée par un modèle."
+  },
+  "lopes-2019": {
+    "type": "etude",
+    "titre": "Effects of training with elastic resistance versus conventional resistance on muscular strength: A systematic review and meta-analysis",
+    "auteur": "Lopes et coll., SAGE Open Med",
+    "annee": 2019,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6383082/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Huit études."
+  },
+  "lopez-2021": {
+    "type": "etude",
+    "titre": "Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis",
+    "auteur": "Lopez et coll., Med Sci Sports Exerc",
+    "annee": 2021,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8126497/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "28 études, 747 adultes, séries menées jusqu’à l’échec."
+  },
+  "cools-2007": {
+    "type": "etude",
+    "titre": "Rehabilitation of scapular muscle balance: which exercises to prescribe?",
+    "auteur": "Cools et coll., Am J Sports Med",
+    "annee": 2007,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17606671/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Quarante-cinq adultes en bonne santé, douze exercices."
+  },
+  "ekstrom-2003": {
+    "type": "etude",
+    "titre": "Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles",
+    "auteur": "Ekstrom et coll., J Orthop Sports Phys Ther",
+    "annee": 2003,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12774999/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Trente adultes en bonne santé, dix exercices."
+  },
+  "calatayud-2020": {
+    "type": "etude",
+    "titre": "Effectiveness of a Group-Based Progressive Strength Training in Primary Care to Improve the Recurrence of Low Back Pain Exacerbations and Function: A Randomised Trial",
+    "auteur": "Calatayud et coll., Int J Environ Res Public Health",
+    "annee": 2020,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7696327/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "85 personnes, trois séances par semaine pendant huit semaines."
+  },
+  "dewan-2023": {
+    "type": "etude",
+    "titre": "Electromyographic analysis of trunk and hip muscles during Yoga poses prescribed for treating chronic low back pain",
+    "auteur": "Dewan et coll., J Bodyw Mov Ther",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37949547/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-deux pratiquants de yoga, seize postures."
+  },
+  "koo-2022": {
+    "type": "etude",
+    "titre": "Immediate Effects of the Reverse Plank Exercise on Muscle Thickness and Postural Angle in Individuals with the Forward Shoulder Posture",
+    "auteur": "Koo et coll., J Funct Morphol Kinesiol",
+    "annee": 2022,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9624361/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Mesures faites juste après l’exercice, sans suivi."
+  },
+  "nance-2017": {
+    "type": "etude",
+    "titre": "Dorsal Wrist Pain in the Extended Wrist-Loading Position: An MRI Study",
+    "auteur": "Nance et coll., J Wrist Surg",
+    "annee": 2017,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5658215/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Patients d’une consultation spécialisée."
+  },
+  "sian-2021": {
+    "type": "etude",
+    "titre": "Short-Term, Equipment-Free High Intensity Interval Training Elicits Significant Improvements in Cardiorespiratory Fitness Irrespective of Supervision in Early Adulthood",
+    "auteur": "Sian et coll., Front Sports Act Living",
+    "annee": 2021,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349982/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Trente jeunes adultes : sauts en étoile, squats et course sur place, cinq efforts d’une minute, douze séances."
+  },
+  "scoubeau-2023": {
+    "type": "etude",
+    "titre": "Body composition, cardiorespiratory fitness, and neuromuscular adaptations induced by a home-based whole-body high intensity interval training",
+    "auteur": "Scoubeau et coll., J Exerc Sci Fit",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10034507/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-huit jeunes adultes, huit semaines, sans tirage au sort signalé dans le résumé."
+  },
+  "menz-2019": {
+    "type": "etude",
+    "titre": "Functional Vs. Running Low-Volume High-Intensity Interval Training: Effects on VO2max and Muscular Endurance",
+    "auteur": "Menz et coll., J Sports Sci Med",
+    "annee": 2019,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6683610/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Quinze adultes déjà entraînés."
+  },
+  "stamatakis-2022": {
+    "type": "etude",
+    "titre": "Association of wearable device-measured vigorous intermittent lifestyle physical activity with mortality",
+    "auteur": "Stamatakis et coll., Nat Med",
+    "annee": 2022,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9800274/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "25 241 personnes sans sport, 62 ans en moyenne, suivies sept ans. Une association ne prouve pas la cause."
+  },
+  "rodriguez-2026": {
+    "type": "etude",
+    "titre": "Effect of exercise snacks on fitness and cardiometabolic health in physically inactive individuals: systematic review and meta-analysis",
+    "auteur": "Rodríguez et coll., Br J Sports Med",
+    "annee": 2026,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41057224/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Onze essais, 414 personnes inactives."
+  },
+  "cheema-2015": {
+    "type": "etude",
+    "titre": "The feasibility and effectiveness of high-intensity boxing training versus moderate-intensity brisk walking in adults with abdominal obesity: a pilot study",
+    "auteur": "Cheema et coll., BMC Sports Sci Med Rehabil",
+    "annee": 2015,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4429464/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Douze personnes seulement, douze semaines."
+  },
+  "morales-2026": {
+    "type": "etude",
+    "titre": "Six Weeks of Boxing Training Lowers Blood Pressure and Improves Vascular Function in Young Men and Women with Elevated Blood Pressure or Stage 1 Hypertension",
+    "auteur": "Morales-Acuna et coll., Sports",
+    "annee": 2026,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12846006/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-quatre jeunes adultes, trois séances par semaine de dix reprises de trois minutes."
+  },
+  "zhao-2014": {
+    "type": "etude",
+    "titre": "Efficiency of jumping exercise in improving bone mineral density among premenopausal women: a meta-analysis",
+    "auteur": "Zhao et coll., Sports Med",
+    "annee": 2014,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24981245/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Six études."
+  },
+  "aaos-epaule": {
+    "type": "institution",
+    "titre": "Rotator Cuff and Shoulder Conditioning Program",
+    "auteur": "American Academy of Orthopaedic Surgeons, chirurgiens orthopédistes",
+    "langue": "en",
+    "url": "https://www.orthoinfo.org/bodypart/shoulder/rotator-cuff-and-shoulder-conditioning-program/",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Programme de rééducation, à suivre avec un médecin."
+  },
+  "nhs-echauffement": {
+    "type": "institution",
+    "titre": "How to warm up before exercising",
+    "auteur": "NHS, service de santé britannique",
+    "langue": "en",
+    "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nasm-insecte": {
+    "type": "pratique",
+    "titre": "Dead Bug",
+    "auteur": "National Academy of Sports Medicine",
+    "langue": "en",
+    "url": "https://www.nasm.org/resource-center/exercise-library/dead-bug",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nasm-rotation": {
+    "type": "pratique",
+    "titre": "Russian Twist",
+    "auteur": "National Academy of Sports Medicine",
+    "langue": "en",
+    "url": "https://www.nasm.org/resource-center/exercise-library/russian-twist",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "La version décrite se fait souvent avec un poids."
+  },
+  "nasm-pompe-v": {
+    "type": "pratique",
+    "titre": "Pike Push-Up",
+    "auteur": "National Academy of Sports Medicine",
+    "langue": "en",
+    "url": "https://www.nasm.org/resource-center/exercise-library/pike-push-up",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nasm-montante": {
+    "type": "pratique",
+    "titre": "Plank Walkup",
+    "auteur": "National Academy of Sports Medicine",
+    "langue": "en",
+    "url": "https://www.nasm.org/resource-center/exercise-library/plank-walkup",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nasm-dips": {
+    "type": "pratique",
+    "titre": "Bench Dips",
+    "auteur": "National Academy of Sports Medicine",
+    "langue": "en",
+    "url": "https://www.nasm.org/resource-center/exercise-library/bench-dips",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Mains sur un banc. La page se trompe de muscles, seules ses erreurs courantes sont reprises."
+  },
+  "nasm-etoile": {
+    "type": "pratique",
+    "titre": "Jumping Jacks",
+    "auteur": "National Academy of Sports Medicine",
+    "langue": "en",
+    "url": "https://www.nasm.org/resource-center/exercise-library/jumping-jacks",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nasm-burpee": {
+    "type": "pratique",
+    "titre": "Squat Thrust Burpees",
+    "auteur": "National Academy of Sports Medicine",
+    "langue": "en",
+    "url": "https://www.nasm.org/resource-center/exercise-library/squat-thrust-burpees",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "peloton-cent": {
+    "type": "pratique",
+    "titre": "Pilates Hundred: How to Do It, Benefits, and Variations",
+    "auteur": "Peloton, avec la professeure Kristen McGee",
+    "langue": "en",
+    "url": "https://www.onepeloton.com/blog/pilates-hundred",
+    "lu": "page",
+    "vu": "2026-12-28",
+    "note": "Page d’une marque de fitness."
+  },
+  "yt-insecte-hinge": {
+    "type": "video",
+    "titre": "How to Do a Dead Bug: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=GbSC02oU3To",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-cent-howcast": {
+    "type": "video",
+    "titre": "How to Do The Hundred | Pilates Workout",
+    "auteur": "Howcast",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=UaqpuUzs1i8",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-creux-ff": {
+    "type": "video",
+    "titre": "The BEST HOLLOW BODY Progressions - Beginner to Advanced",
+    "auteur": "FitnessFAQs",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=uZqTUwq96iU",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-jambe-pilatesology": {
+    "type": "video",
+    "titre": "Pilates Single Leg Stretch with Alisa Wyatt",
+    "auteur": "PILATESOLOGY",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=-5-NRRq6q1M",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-ciseaux-sic": {
+    "type": "video",
+    "titre": "Pilates Body - Scissors Exercise",
+    "auteur": "www.sportsinjuryclinic.net",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=j-EfFdBsTB4",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-double-howcast": {
+    "type": "video",
+    "titre": "How to Do a Double Leg Stretch | Pilates Workout",
+    "auteur": "Howcast",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=N-jZas9tMSU",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-velo-hinge": {
+    "type": "video",
+    "titre": "How to Do Bicycle Crunches: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=HWX93vAoLvw",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-rotation-runna": {
+    "type": "video",
+    "titre": "Russian Twist Tutorial - Proper Form and Technique",
+    "auteur": "Runna",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=IJDOoVyVjhc",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-inverse-puregym": {
+    "type": "video",
+    "titre": "How To Do A Reverse Crunch",
+    "auteur": "PureGym",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=XY8KzdDcMFg",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-abaisse-mobility": {
+    "type": "video",
+    "titre": "Perfect Lying Leg Raises Form to Strengthen Your Core & Avoid Back Pain",
+    "auteur": "Mobility Doc",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=3oIpxsn6FxQ",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-grimpeur-wellgood": {
+    "type": "video",
+    "titre": "How to Do Mountain Climbers | The Right Way | Well+Good",
+    "auteur": "Well+Good",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=cnyTQDSE884",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-pike-nasm": {
+    "type": "video",
+    "titre": "How to do a Pike Push-Up",
+    "auteur": "National Academy of Sports Medicine (NASM)",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=XckEEwa1BPI",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-inversee-hinge": {
+    "type": "video",
+    "titre": "How to Do a Reverse Plank: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=PgezBeNqke0",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-elevation-jonah": {
+    "type": "video",
+    "titre": "Physio Teaches Best Technique for Lateral Raises (Shoulder Exercise Technique)",
+    "auteur": "A Physio Named Jonah",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=t2STWRkoGi0",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-presse-pd": {
+    "type": "video",
+    "titre": "How to: Standing DB Shoulder Press for Physique Development",
+    "auteur": "Physique Development",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=OOe_HrNnQWw",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-biceps-nuffield": {
+    "type": "video",
+    "titre": "Dumbbell Bicep Curl | Nuffield Health",
+    "auteur": "Nuffield Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=cBSD6mQIPQk",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-triceps-livestrong": {
+    "type": "video",
+    "titre": "How to Do Triceps Kick Backs",
+    "auteur": "LIVESTRONG",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=ZO81bExngMI",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-rowing-puregym": {
+    "type": "video",
+    "titre": "How To Do A Dumbbell Bent Over Row",
+    "auteur": "PureGym",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=6gvmcqr226U",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-tirage-vive": {
+    "type": "video",
+    "titre": "Seated Rows with Resistance Bands",
+    "auteur": "Vive Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=ovn27-bSHj4",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-ecarte-hinge": {
+    "type": "video",
+    "titre": "How to Do Band Pull Aparts: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=bYsgk9SrJ48",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-superman-chco": {
+    "type": "video",
+    "titre": "Core Exercise: Superman",
+    "auteur": "Children's Hospital Colorado",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=J9zXkxUAfUA",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-nage-howcast": {
+    "type": "video",
+    "titre": "How to Do Swimming | Pilates Workout",
+    "auteur": "Howcast",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=bY6ZyiO_7ek",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-ange-sussex": {
+    "type": "video",
+    "titre": "Prone Snow Angels Exercise",
+    "auteur": "Sussex Back Pain Clinic, Osteopath Hove",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=Jcn6eOUVWIA",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-inversee-anytime": {
+    "type": "video",
+    "titre": "PA Archives | Pilates Exercise: Leg Pull Back",
+    "auteur": "Pilates Anytime",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=f_gzE5tOPQw",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-cobra-calixpert": {
+    "type": "video",
+    "titre": "How To Do Cobra Push Ups",
+    "auteur": "Calixpert",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=SVouNS6Q33M",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-dauphin-winks": {
+    "type": "video",
+    "titre": "How To: Dolphin Push Ups",
+    "auteur": "Dani Winks Flexibility",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=LUwWY-1UGjM",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-hindoue-os": {
+    "type": "video",
+    "titre": "How to do the Hindu Pushup - and Why!",
+    "auteur": "Original Strength",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=CdH5dT12axE",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-crabe-openfit": {
+    "type": "video",
+    "titre": "How to Do a Crab Toe Touch With Val Gutu",
+    "auteur": "Openfit on BODi",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=Wq71CEFggg8",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-tirage-rwnd": {
+    "type": "video",
+    "titre": "Lat Pulldown with Resistance Band",
+    "auteur": "Neil & Linds - RWND Fit",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=8zv8Pray4-w",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-marche-wah": {
+    "type": "video",
+    "titre": "Walking Exercise with the SUPER Coaches! | Walk at Home",
+    "auteur": "Walk at Home",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=AdqrTg_hpEQ",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-talons-ghu": {
+    "type": "video",
+    "titre": "How to Butt-Kick with Proper Form",
+    "auteur": "Get Healthy U - with Chris Freytag",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=oMW59TKZvaI",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-pas-weshape": {
+    "type": "video",
+    "titre": "Beginner Low Impact Jumping Jacks",
+    "auteur": "WeShape",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=88By_8Rd7mM",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-etoile-nasm": {
+    "type": "video",
+    "titre": "How to do a Jumping Jack | Proper Form & Technique | NASM",
+    "auteur": "National Academy of Sports Medicine (NASM)",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=uLVt6u15L98",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-boxe-fightcamp": {
+    "type": "video",
+    "titre": "How to Punch: Jab & Cross Beginner Boxing Tutorial",
+    "auteur": "FightCamp",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=YsFK1MMDQgk",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-esquive-howcast": {
+    "type": "video",
+    "titre": "How to Duck & Slip | Boxing Lessons",
+    "auteur": "Howcast",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=VoGLTVBH1Qk",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-velo-debout": {
+    "type": "video",
+    "titre": "How to Do a Standing Bicycle Crunch",
+    "auteur": "LIVESTRONG",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=1BT7az9xvIU",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-burpee-nuffield": {
+    "type": "video",
+    "titre": "How To Burpee | Nuffield Health",
+    "auteur": "Nuffield Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=NCqbpkoiyXE",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "fradkin-2010": {
+    "type": "etude",
+    "titre": "Effects of warming-up on physical performance: a systematic review with meta-analysis",
+    "auteur": "Fradkin et coll., J Strength Cond Res",
+    "annee": 2010,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19996770/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "32 études."
+  },
+  "wilson-2025": {
+    "type": "etude",
+    "titre": "The effect of muscle warm-up on voluntary and evoked force-time parameters: A systematic review and meta-analysis with meta-regression",
+    "auteur": "Wilson et coll., J Sport Health Sci",
+    "annee": 2025,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12357318/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "33 études, 921 personnes."
+  },
+  "behm-2023": {
+    "type": "etude",
+    "titre": "Acute Effects of Various Stretching Techniques on Range of Motion: A Systematic Review with Meta-Analysis",
+    "auteur": "Behm et coll., Sports Med Open",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10645614/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "47 études."
+  },
+  "head-2026": {
+    "type": "etude",
+    "titre": "Comparison of Controlled Articular Rotations and Static Stretching on Hip Internal Rotation Range of Motion",
+    "auteur": "Head et coll., Int J Exerc Sci",
+    "annee": 2026,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13405672/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-huit jeunes adultes à la hanche raide, mesurés jusqu’à quinze minutes après."
+  },
+  "kim-2026": {
+    "type": "etude",
+    "titre": "The Effects of Thoracic Flexibility Exercise on Pain, Range of Motion, Spinal Alignment, Proprioception, and Neck Disability Index in Neck Pain Patients with Forward Head Posture: A Randomized Controlled Trial",
+    "auteur": "Kim et coll., Medicina",
+    "annee": 2026,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13609262/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-quatre personnes, quatre semaines ; comparé à des exercices de stabilité du cou, sans groupe au repos."
+  },
+  "logan-2026": {
+    "type": "etude",
+    "titre": "Musculoskeletal Stretching and Arterial Stiffness: Systematic Review and Meta-analysis of Acute and Longitudinal Interventions",
+    "auteur": "Logan et coll., Sports Med",
+    "annee": 2026,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13672256/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Douze études."
+  },
+  "alizadeh-2023": {
+    "type": "etude",
+    "titre": "Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis",
+    "auteur": "Alizadeh et coll., Sports Med",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9935664/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "L’effet n’est pas démontré quand la seule charge est le poids du corps."
+  },
+  "sairyo-2013": {
+    "type": "etude",
+    "titre": "Jack-knife stretching promotes flexibility of tight hamstrings after 4 weeks: a pilot study",
+    "auteur": "Sairyo et coll., Eur J Orthop Surg Traumatol",
+    "annee": 2013,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23412177/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Huit adultes, sans groupe témoin. L’étirement se fait accroupi, mains aux chevilles, en tendant les genoux."
+  },
+  "sinaki-2013": {
+    "type": "etude",
+    "titre": "Yoga spinal flexion positions and vertebral compression fracture in osteopenia or osteoporosis of spine: case series",
+    "auteur": "Sinaki, Pain Pract",
+    "annee": 2013,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22448849/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Trois cas."
+  },
+  "sfeir-2018": {
+    "type": "etude",
+    "titre": "Vertebral compression fractures associated with yoga: a case series",
+    "auteur": "Sfeir et coll., Eur J Phys Rehabil Med",
+    "annee": 2018,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29687967/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Neuf cas, 66 ans d’âge médian."
+  },
+  "abdollah-2018": {
+    "type": "etude",
+    "titre": "MRI evaluation of the effects of extension exercises on the disc fluid content and location of the centroid of the fluid distribution",
+    "auteur": "Abdollah et coll., Musculoskelet Sci Pract",
+    "annee": 2018,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29180112/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Vingt-deux personnes avec un mal de dos."
+  },
+  "katzman-2017": {
+    "type": "etude",
+    "titre": "Targeted spine strengthening exercise and posture training program to reduce hyperkyphosis in older adults: results from the study of hyperkyphosis, exercise, and function (SHEAF) randomized controlled trial",
+    "auteur": "Katzman et coll., Osteoporos Int",
+    "annee": 2017,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5873977/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "99 personnes de 70 ans environ, six mois."
+  },
+  "tunwattanapong-2016": {
+    "type": "etude",
+    "titre": "The effectiveness of a neck and shoulder stretching exercise program among office workers with neck pain: a randomized controlled trial",
+    "auteur": "Tunwattanapong et coll., Clin Rehabil",
+    "annee": 2016,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25780258/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "96 employés de bureau, quatre semaines."
+  },
+  "louw-2017": {
+    "type": "etude",
+    "titre": "Effectiveness of exercise in office workers with neck pain: A systematic review and meta-analysis",
+    "auteur": "Louw et coll., S Afr J Physiother",
+    "annee": 2017,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6093121/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Huit essais."
+  },
+  "birdee-2023": {
+    "type": "etude",
+    "titre": "Slow breathing for reducing stress: The effect of extending exhale",
+    "auteur": "Birdee et coll., Complement Ther Med",
+    "annee": 2023,
+    "langue": "en",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10395759/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Cent adultes, douze semaines."
+  },
+  "zhu-2012": {
+    "type": "etude",
+    "titre": "Yoga is found hazardous to the meniscus for Chinese women",
+    "auteur": "Zhu et coll., Chin J Traumatol",
+    "annee": 2012,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22663908/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "819 femmes de 20 à 49 ans. Une association ne prouve pas la cause."
+  },
+  "nhs-etirement": {
+    "type": "institution",
+    "titre": "How to stretch after exercising",
+    "auteur": "NHS, service de santé britannique",
+    "langue": "en",
+    "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nhs-souplesse": {
+    "type": "institution",
+    "titre": "Flexibility exercises",
+    "auteur": "NHS, service de santé britannique",
+    "langue": "en",
+    "url": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nhs-assis": {
+    "type": "institution",
+    "titre": "Sitting exercises",
+    "auteur": "NHS, service de santé britannique",
+    "langue": "en",
+    "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "arthrite-dos": {
+    "type": "institution",
+    "titre": "Exercises for the back",
+    "auteur": "Arthritis UK, association britannique",
+    "langue": "en",
+    "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/exercises-for-healthy-joints/exercises-for-the-back/",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "aol-pigeon": {
+    "type": "pratique",
+    "titre": "Pigeon Pose",
+    "auteur": "Art of Living, école de yoga",
+    "langue": "en",
+    "url": "https://www.artofliving.org/us-en/blog/yoga/poses/pigeon-pose",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "aol-papillon": {
+    "type": "pratique",
+    "titre": "Butterfly Pose",
+    "auteur": "Art of Living, école de yoga",
+    "langue": "en",
+    "url": "https://www.artofliving.org/us-en/blog/yoga/poses/butterfly-pose",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nasm-enfant": {
+    "type": "pratique",
+    "titre": "Child’s Pose",
+    "auteur": "National Academy of Sports Medicine",
+    "langue": "en",
+    "url": "https://www.nasm.org/resource-center/exercise-library/childs-pose",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nasm-cobra": {
+    "type": "pratique",
+    "titre": "Floor Prone Cobra",
+    "auteur": "National Academy of Sports Medicine",
+    "langue": "en",
+    "url": "https://www.nasm.org/resource-center/exercise-library/floor-prone-cobra",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "nasm-papillon": {
+    "type": "pratique",
+    "titre": "Static Butterfly Stretch",
+    "auteur": "National Academy of Sports Medicine",
+    "langue": "en",
+    "url": "https://www.nasm.org/resource-center/exercise-library/static-butterfly-stretch",
+    "lu": "page",
+    "vu": "2026-12-28"
+  },
+  "yt-enroule-filce": {
+    "type": "video",
+    "titre": "Pilates Roll Down From Standing / Beginners Pilates / Spinal Flexion",
+    "auteur": "Lucy Filce ~ Specialist Pilates & Rehabilitation",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=tUDhqhLMXsU",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-epaule-tangelo": {
+    "type": "video",
+    "titre": "Controlled Articular Rotations (CARs) - Shoulder",
+    "auteur": "Tangelo - Seattle Chiropractor + Rehab",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=CLWFwun1BfQ",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-marche-mains-cb": {
+    "type": "video",
+    "titre": "Inch Worm Exercise",
+    "auteur": "Coury & Buehler Physical Therapy",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=SCJ9qcNPEOQ",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-chat-hinge": {
+    "type": "video",
+    "titre": "How to Do a Cat Cow Stretch: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=1Y0YjXS9sKI",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-hanche-physiofitness": {
+    "type": "video",
+    "titre": "Quadruped Hip CAR's",
+    "auteur": "Physiofitness Physical Therapy",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=9hmX3xwrUh0",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-aiguille-hinge": {
+    "type": "video",
+    "titre": "How to Do a Thread the Needle Stretch: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=SkQhKf74nZk",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-bascule-hinge": {
+    "type": "video",
+    "titre": "How to Do Pelvic Tilts: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=N3OQinBE5Ac",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-9090-simone": {
+    "type": "video",
+    "titre": "90/90 Hip Switch (Improve Hip Health & Mobility)",
+    "auteur": "Simone Sports Performance",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=qq_Z7sAmVrA",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-fente-rotation-squatu": {
+    "type": "video",
+    "titre": "The World's Greatest Stretch (Mobility Exercise) by Squat University",
+    "auteur": "Squat University",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=-CiWQ2IvY34",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-enfant-hinge": {
+    "type": "video",
+    "titre": "How to Do a Child's Pose: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=LZgABs0IggM",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-chiot-mm": {
+    "type": "video",
+    "titre": "Extended Puppy Pose - Yoga Pose Tutorial by Muscle and Motion",
+    "auteur": "Muscle & Motion",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=tR2UYHTTv5U",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-demi-ecart-rise": {
+    "type": "video",
+    "titre": "Half Split (Ardha Hanumansana) For Hamstring Stretch with Dr. Jenn of Root To Rise PT",
+    "auteur": "Jenn Gelfand ~ Root To Rise PT",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=gTjRgU8M_B0",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-pince-dannyb": {
+    "type": "video",
+    "titre": "Seated Forward Fold - Beginner Hamstring Stretch (Video Tutorial)",
+    "auteur": "THECoachDannyB",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=oJX8EKF3TqM",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-papillon-hinge": {
+    "type": "video",
+    "titre": "How to Do a Butterfly Stretch: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=MHwUChXNy-Y",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-quatre-ccgi": {
+    "type": "video",
+    "titre": "Figure 4 stretching",
+    "auteur": "Canadian Chiropractic Guideline Initiative (CCGI)",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=Xb5gHdYtHnk",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-pigeon-hinge": {
+    "type": "video",
+    "titre": "How to Do a Pigeon Pose: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=lqCqETr7Q0g",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-cobra-adriene": {
+    "type": "video",
+    "titre": "Cobra Pose - Yoga With Adriene",
+    "auteur": "Yoga With Adriene",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=n6jrC6WeF84",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-torsion-vive": {
+    "type": "video",
+    "titre": "Supine Spinal Twist for Spine Mobility",
+    "auteur": "Vive Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=mNdJti7ZwKI",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-torsion-abi": {
+    "type": "video",
+    "titre": "Yoga: How To Do Seated Spinal Twist",
+    "auteur": "Yoga 15 with Abi",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=ciGK6HyYqV4",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-sirene-howcast": {
+    "type": "video",
+    "titre": "How to Do the Mermaid | Pilates Workout",
+    "auteur": "Howcast",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=h2qOGvu1a3U",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-accroupi-hinge": {
+    "type": "video",
+    "titre": "How to Do a Deep Squat According to Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=IHApHfNA2Ag",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-quadriceps-prehab": {
+    "type": "video",
+    "titre": "Sidelying Quad Stretch",
+    "auteur": "[P]rehab",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=SapC8SML6mc",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-nuque-emerge": {
+    "type": "video",
+    "titre": "Upper Trapezius Stretch",
+    "auteur": "EmergeOrtho-Triangle Region",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=z4jptepVuq4",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-genoux-baptist": {
+    "type": "video",
+    "titre": "Double Knee to Chest",
+    "auteur": "Baptist Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=LugNxxfIdvo",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-bebe-hinge": {
+    "type": "video",
+    "titre": "How to Do the Happy Baby Pose: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=DsuQQMzFU-4",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "yt-souffle-fortier": {
+    "type": "video",
+    "titre": "Cohérence cardiaque : exercice de respiration anti-stress (5 min)",
+    "auteur": "Denis Fortier",
+    "langue": "fr",
+    "url": "https://www.youtube.com/watch?v=cHuUs483S4Q",
+    "lu": "titre",
+    "vu": "2026-12-28"
+  },
+  "toren-2001": {
+    "type": "etude",
+    "titre": "Muscle activity and range of motion during active trunk rotation in a sitting posture",
+    "auteur": "Torén, Appl Ergon",
+    "annee": 2001,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11703044/",
+    "lu": "resume",
+    "vu": "2026-12-28",
+    "note": "Conducteurs de tracteur et employés de bureau."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "noms": ["Butt kicks", "Anfersen", "ヒールキック", "后踢腿"],
+  "anatomie": [
+    "Les ischio-jambiers plient le genou, les mollets portent, le haut du dos tire les coudes. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Les genoux restent l'un près de l'autre, pointés vers le sol. [nous]",
+    "Le bassin ne bascule pas. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos se cambre.", "corriger": "Monter le talon moins haut, ventre serré. [nous]" }
+  ],
+  "risques": [
+    "Peu d'impact tant qu'un pied reste au sol. [nous]"
+  ],
+  "prudence": [
+    "Douleur à l'avant du genou quand il plie : marcher sur place. [nous]"
+  ],
+  "videos": ["yt-talons-ghu"]
+}

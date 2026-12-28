@@ -1,0 +1,23 @@
+{
+  "noms": ["Supine hamstring stretch", "Supta padangusthasana", "仰卧腘绳肌拉伸"],
+  "anatomie": [
+    "L'arrière de la cuisse s'étire, le dos entier posé au sol. [nous]",
+    "Dès une première séance d'étirement, ces muscles gagnent plus de souplesse que le dos. [ingram-2025]"
+  ],
+  "technique": [
+    "L'autre jambe reste pliée, pied au sol. [nhs-etirement]",
+    "Tenir la cuisse ou le mollet, sous le genou, jamais derrière l'articulation. [nhs-etirement] [nous]",
+    "Le service de santé britannique conseille de tenir 15 à 20 secondes. [nhs-etirement]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin se décolle.", "corriger": "Éloigner un peu la jambe. [nous]" },
+    { "quoi": "La nuque se crispe.", "corriger": "Un coussin sous la tête, une sangle ou une serviette autour du pied. [nous]" }
+  ],
+  "risques": [
+    "Le nerf sciatique, si l'on tire la pointe du pied. [nous]"
+  ],
+  "prudence": [
+    "Sciatique : l'étirement des ischio-jambiers peut l'aggraver. Garder le genou plié. [arthrite-dos] [nous]"
+  ],
+  "videos": []
+}

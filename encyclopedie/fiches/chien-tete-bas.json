@@ -1,0 +1,28 @@
+{
+  "noms": ["Adho mukha svanasana", "Downward-facing dog", "Herabschauender Hund", "ダウンドッグ", "下犬式"],
+  "anatomie": [
+    "Le corps forme un V renversé : l'arrière des cuisses, les mollets et le grand dorsal s'étirent, les bras et les épaules portent. [nous]",
+    "L'oblique externe y travaille assez pour se renforcer. [ni-2014] Les mollets et l'arrière des cuisses, eux, sont peu actifs : ils s'étirent. [kelley-2018]",
+    "Les études sur les postures de yoga sont petites et, pour la plupart, de qualité faible. [kadam-2026]"
+  ],
+  "technique": [
+    "Les mains sont à la largeur des épaules, les pieds à celle des hanches, parallèles. [aol-chien]",
+    "Les genoux restent pliés tant que le dos s'arrondit. [nous]",
+    "Le poids va dans toute la main, surtout la base de l'index et du pouce, pas dans le talon de la main. [nous]",
+    "Commencer par 30 secondes. [aol-chien]",
+    "Pour sortir, plier les genoux, les poser, et attendre un instant avant de relever la tête. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'arrondit et le poids tombe dans les mains.", "corriger": "Plier les genoux et envoyer les fesses vers le haut et l'arrière. [nous]" },
+    { "quoi": "Les épaules remontent vers les oreilles.", "corriger": "Écarter un peu les mains et tourner les bras vers l'extérieur. [nous]" },
+    { "quoi": "On force les talons vers le sol.", "corriger": "Les laisser descendre d'eux-mêmes : certains ne le toucheront jamais. [nous]" }
+  ],
+  "risques": [
+    "Chez les personnes qui pratiquent le yoga, les blessures les plus courantes sont des entorses et des élongations, le plus souvent bénignes et passagères. [cramer-2018]"
+  ],
+  "prudence": [
+    "Hypertension, canal carpien, décollement de la rétine, épaule blessée : une école de yoga la déconseille. [aol-chien] À la place : mains contre un mur, bras tendus, buste à l'horizontale. [nous]",
+    "Vertiges en changeant de position : choisir un étirement assis. [nous]"
+  ],
+  "videos": ["yt-chien-adriene", "yt-chien-doctissimo"]
+}

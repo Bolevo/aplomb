@@ -1,0 +1,21 @@
+{
+  "noms": ["Lower trunk rotation", "Knee rolls", "Windshield wipers"],
+  "anatomie": [
+    "Pieds écartés, une hanche tourne en dedans et l'autre en dehors ; le bas du dos suit un peu. [nous]"
+  ],
+  "technique": [
+    "Les épaules restent au sol. [arthrite-dos]",
+    "Laisser descendre, sans pousser ; on peut rester dix secondes d'un côté. [arthrite-dos] [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "L'épaule opposée se décolle.", "corriger": "Descendre moins loin. [arthrite-dos] [nous]" }
+  ],
+  "risques": [
+    "Aucune charge. [nous]"
+  ],
+  "prudence": [
+    "Prothèse de hanche récente : demander l'avis de l'équipe qui a opéré. [nous]",
+    "Douleur dans la fesse ou la jambe en tournant : petite amplitude. [nous]"
+  ],
+  "videos": []
+}

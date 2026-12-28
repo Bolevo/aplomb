@@ -1,0 +1,26 @@
+{
+  "noms": ["Reverse lunge", "Ausfallschritt rückwärts", "バックランジ", "后弓步"],
+  "anatomie": [
+    "La jambe avant porte presque tout : son quadriceps et son grand fessier remontent le corps, son moyen fessier garde le bassin de niveau. [nous]",
+    "Un grand pas fait travailler davantage le fessier, les adducteurs et l'arrière de la cuisse qu'un petit. [escamilla-2025]",
+    "Reculer le pied demande un peu moins à la hanche que l'avancer, et moins au genou et à la cheville qu'un squat sur une jambe : c'est la plus douce des trois. [comfort-2015]"
+  ],
+  "technique": [
+    "Le pas est assez long pour que le tibia avant reste à peu près vertical. [nous]",
+    "Les pieds restent à la largeur du bassin, comme sur deux rails, pas sur un fil. [nous]",
+    "On remonte en poussant dans le talon avant, sans se lancer du pied arrière. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le genou avant part vers l'intérieur.", "corriger": "Le guider dans l'axe du deuxième orteil, et descendre moins. [nous]" },
+    { "quoi": "On perd l'équilibre.", "corriger": "Écarter les pieds, ou toucher un mur. [nous]" },
+    { "quoi": "Le talon avant se décolle.", "corriger": "Reculer le pied arrière davantage. [nous]" }
+  ],
+  "risques": [
+    "Le genou avant : la pression derrière la rotule monte avec la flexion, et plus encore avec un pas court. [escamilla-2008]"
+  ],
+  "prudence": [
+    "Douleur autour de la rotule : un grand pas, pied déjà en place plutôt que lancé, et une descente partielle. [escamilla-2008]",
+    "Genou arrière qui craint le sol : un tapis plié dessous, ou s'arrêter avant de le toucher. [nous]"
+  ],
+  "videos": ["yt-fente-puregym", "yt-fente-vitaliplay"]
+}

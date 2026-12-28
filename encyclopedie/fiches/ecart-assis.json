@@ -1,0 +1,22 @@
+{
+  "noms": ["Seated straddle", "Upavistha konasana", "Grätsche", "開脚前屈"],
+  "anatomie": [
+    "Les adducteurs et l'arrière des cuisses s'étirent ensemble. [nous]",
+    "Dans une revue, une seule séance d'étirement n'a pas changé l'amplitude des adducteurs. [behm-2023] Il faut compter en semaines. [nous]"
+  ],
+  "technique": [
+    "Les rotules regardent le plafond. [nous]",
+    "Avancer le nombril, pas le front. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin roule en arrière.", "corriger": "S'asseoir plus haut et écarter moins. [nous]" }
+  ],
+  "risques": [
+    "L'intérieur du genou et l'insertion des adducteurs, si l'on force l'écart. [nous]"
+  ],
+  "prudence": [
+    "Douleur à l'aine ou au pubis : papillon doux ou repos. [nous]",
+    "Sciatique : genoux pliés. [arthrite-dos] [nous]"
+  ],
+  "videos": []
+}

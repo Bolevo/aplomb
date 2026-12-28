@@ -1,0 +1,22 @@
+{
+  "noms": ["Standing breath with arm raise", "Urdhva hastasana"],
+  "anatomie": [
+    "Les bras montent, les côtes s'écartent et l'air entre plus facilement ; ils descendent, l'air sort. [nous]",
+    "Le but est de caler le geste sur le souffle, pour toute la séance. [nous]"
+  ],
+  "technique": [
+    "L'inspiration dure autant que la montée, ni plus ni moins. [nous]",
+    "Les bras passent un peu devant le corps. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les épaules montent vers les oreilles.", "corriger": "S'arrêter à la hauteur où elles restent basses. [nous]" },
+    { "quoi": "Le bas du dos se creuse.", "corriger": "Garder les côtes du bas rentrées. [nous]" }
+  ],
+  "risques": [
+    "Aucun, sinon la tête qui tourne si l'on force le souffle. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse : lever les bras jusqu'à l'horizontale. [nous]"
+  ],
+  "videos": []
+}

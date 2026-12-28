@@ -1,0 +1,24 @@
+{
+  "noms": ["Planche latérale", "Side plank", "Side bridge", "Seitstütz", "Vasisthasana", "サイドプランク", "侧平板支撑"],
+  "anatomie": [
+    "Les obliques, le carré des lombes et le moyen fessier empêchent le bassin de tomber. [aaos-dos] [ekstrom-2007]",
+    "L'oblique externe travaille à 62 % de sa force maximale, contre 40 % dans la planche, et les muscles du bas du dos à 29 %, contre 5 %. [escamilla-2016]",
+    "De neuf exercices de rééducation sans charge, c'est celui qui fait assez travailler le moyen fessier et l'oblique externe pour les renforcer. [ekstrom-2007]"
+  ],
+  "technique": [
+    "Le coude est juste sous l'épaule, jamais derrière, et l'épaule reste loin de l'oreille. [aaos-dos]",
+    "La tête prolonge le dos. [aaos-dos]",
+    "Le conseil des chirurgiens orthopédistes américains : 15 secondes, cinq fois par côté. [aaos-dos]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin descend ou recule.", "corriger": "Pousser les hanches vers l'avant et vers le haut ; sinon, plier les genoux. [nous]" },
+    { "quoi": "On s'enfonce dans l'épaule.", "corriger": "Repousser le sol avec l'avant-bras. [nous]" }
+  ],
+  "risques": [
+    "L'épaule du dessous porte presque tout le buste : tenue jusqu'au bout, la planche latérale est arrêtée par sa fatigue chez 41 % des participants, par une douleur chez 17 %. [devorski-2022]"
+  ],
+  "prudence": [
+    "Épaule douloureuse : le faire debout, avant-bras contre un mur, ou choisir la planche. [nous]"
+  ],
+  "videos": ["yt-lateral-cu", "yt-big3-mm"]
+}

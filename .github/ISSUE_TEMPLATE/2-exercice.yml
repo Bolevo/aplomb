@@ -1,0 +1,40 @@
+name: Un exercice à corriger ou à ajouter
+description: Une position, un mouvement, une consigne, une difficulté mal notée, ou un exercice qui manque.
+title: "Exercice : "
+labels: ["exercice"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ce message sera **public** : n’y mettez rien de personnel, ni sur votre santé.
+  - type: input
+    id: nom
+    attributes:
+      label: Quel exercice ?
+      description: Son nom dans l’app, ou celui de l’exercice à ajouter. La [liste détaillée](https://bolevo.github.io/aplomb/encyclopedie.html) permet de copier un lien vers un exercice.
+    validations:
+      required: true
+  - type: dropdown
+    id: sorte
+    attributes:
+      label: De quoi s’agit-il ?
+      options:
+        - La position ou le mouvement montré
+        - Une consigne, écrite ou dite
+        - La difficulté, l’effort ou la durée
+        - Une précaution ou une source
+        - Un exercice à ajouter
+        - Autre chose
+    validations:
+      required: true
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Qu’est-ce qui devrait changer ?
+      description: Pour un exercice à ajouter, décrivez la position de départ et le mouvement.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Une page ou une vidéo qui le montre

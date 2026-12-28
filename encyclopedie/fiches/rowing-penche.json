@@ -1,0 +1,22 @@
+{
+  "noms": ["Bent-over row", "Vorgebeugtes Rudern", "ベントオーバーロウ", "俯身划船"],
+  "anatomie": [
+    "Le grand dorsal et les muscles entre les omoplates tirent, le biceps aide, les muscles du dos tiennent le buste. [nous]",
+    "De trois tirages comparés, c'est celui qui charge le plus le bas du dos. [fenwick-2009] Avec nos poids légers, cette charge reste modeste. [nous]"
+  ],
+  "technique": [
+    "Se pencher depuis les hanches, dos long, puis ne plus bouger le buste. [nous]",
+    "Les coudes frôlent les côtes ; serrer les omoplates en haut. [aaos-epaule] [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'arrondit.", "corriger": "Se redresser un peu et plier les genoux. [nous]" },
+    { "quoi": "Le buste se relève à chaque tirage.", "corriger": "Alléger. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, qui tient le buste penché. [fenwick-2009]"
+  ],
+  "prudence": [
+    "Mal de dos : tirage assis avec l'élastique, ou une main en appui sur une chaise. [nous]"
+  ],
+  "videos": ["yt-rowing-puregym"]
+}

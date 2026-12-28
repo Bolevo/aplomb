@@ -1,0 +1,23 @@
+{
+  "noms": ["Prone snow angel", "Reverse snow angel", "俯卧雪天使"],
+  "anatomie": [
+    "Le milieu et le bas du trapèze, les rhomboïdes et l'arrière de l'épaule portent les bras tout au long de l'arc. [nous]",
+    "Bras levés dans le prolongement du corps, à plat ventre, le bas du trapèze travaille à son maximum. [ekstrom-2003] Bras écartés ou le long du corps, il travaille sans que le haut du trapèze prenne le dessus. [cools-2007]"
+  ],
+  "technique": [
+    "Le front reste près du sol. [nous]",
+    "Les pouces vers le plafond au-dessus de la tête, les paumes vers le sol aux hanches. [ekstrom-2003] [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les épaules remontent vers les oreilles.", "corriger": "Les faire glisser vers les hanches, sans tendre le cou. [aaos-epaule]" },
+    { "quoi": "Les mains retombent.", "corriger": "Plier un peu les coudes. [nous]" }
+  ],
+  "risques": [
+    "Très peu de charge. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse bras levés : s'arrêter à la hauteur des épaules. [nous]",
+    "Nuque raide : une serviette pliée sous le front. [aaos-epaule]"
+  ],
+  "videos": ["yt-ange-sussex"]
+}

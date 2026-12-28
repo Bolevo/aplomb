@@ -1,0 +1,23 @@
+{
+  "noms": ["Seated band row", "Rudern mit Band", "チューブローイング"],
+  "anatomie": [
+    "Les muscles entre les omoplates et le grand dorsal tirent, dos soutenu par la position assise. [nous]",
+    "Un élastique rend aussi fort que des poids ou des machines. [lopes-2019]"
+  ],
+  "technique": [
+    "Les coudes restent près du corps et reculent tout droit. [aaos-epaule]",
+    "Serrer les omoplates à la fin. [aaos-epaule]",
+    "S'asseoir sur un coussin si le bas du dos s'arrondit. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le buste se balance en arrière.", "corriger": "Prendre un élastique plus souple. [nous]" },
+    { "quoi": "Les épaules montent.", "corriger": "Les baisser, puis tirer. [nous]" }
+  ],
+  "risques": [
+    "L'élastique qui glisse des pieds : le croiser ou l'enrouler une fois. [nous]"
+  ],
+  "prudence": [
+    "Sciatique, ou jambes tendues qui tirent dans le dos : plier les genoux. [nous]"
+  ],
+  "videos": ["yt-tirage-vive"]
+}

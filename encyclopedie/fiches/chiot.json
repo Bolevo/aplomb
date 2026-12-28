@@ -1,0 +1,22 @@
+{
+  "noms": ["Puppy pose", "Uttana shishosana", "小狗式"],
+  "anatomie": [
+    "Les bras passent au-dessus de la tête, buste suspendu : le grand dorsal, les pectoraux et l'avant du haut du dos s'étirent. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Les hanches restent au-dessus des genoux. [nous]",
+    "Poser le front, puis la poitrine descend d'elle-même. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "C'est le bas du dos qui se creuse.", "corriger": "Rentrer les côtes et reculer un peu le bassin. [nous]" }
+  ],
+  "risques": [
+    "L'épaule, en fin d'amplitude. [nous]"
+  ],
+  "prudence": [
+    "Épaule qui pince ou qui s'est déjà déboîtée : mains sur une table, buste penché. [nous]",
+    "Fourmillements dans les mains : rapprocher les coudes, ou arrêter. [nous]"
+  ],
+  "videos": ["yt-chiot-mm"]
+}

@@ -1,0 +1,8693 @@
+{
+"app.debut": {
+"texte": "Installez-vous sur le tapis. On commence.",
+"s": 3.41,
+"tete": 0.54,
+"f": "installez-vous-sur-le-tapis-on-comme-542d5f7.mp3",
+"autres": [
+{
+"s": 3.44,
+"tete": 0.54,
+"f": "installez-vous-sur-le-tapis-on-comme-56acdb1.mp3"
+},
+{
+"s": 3.43,
+"tete": 0.53,
+"f": "installez-vous-sur-le-tapis-on-comme-5df46af.mp3"
+}
+]
+},
+"app.cote": {
+"texte": "Même chose de l'autre côté.",
+"s": 1.64,
+"tete": 0.02,
+"f": "meme-chose-de-l-autre-cote-baccfc7.mp3",
+"autres": [
+{
+"s": 1.83,
+"tete": 0.02,
+"f": "meme-chose-de-l-autre-cote-80e6471.mp3"
+},
+{
+"s": 1.73,
+"tete": 0.02,
+"f": "meme-chose-de-l-autre-cote-9096eaf.mp3"
+}
+]
+},
+"app.cote.G": {
+"texte": "À gauche.",
+"s": 0.84,
+"tete": 0.02,
+"f": "a-gauche-acfba80.mp3",
+"autres": [
+{
+"s": 0.86,
+"tete": 0.02,
+"f": "a-gauche-bec9f23.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "a-gauche-4233570.mp3"
+}
+]
+},
+"app.cote.D": {
+"texte": "À droite.",
+"s": 0.83,
+"tete": 0.02,
+"f": "a-droite-69de50c.mp3",
+"autres": [
+{
+"s": 0.77,
+"tete": 0.02,
+"f": "a-droite-3c1c677.mp3"
+},
+{
+"s": 0.71,
+"tete": 0.02,
+"f": "a-droite-0a3589a.mp3"
+}
+]
+},
+"app.derniere": {
+"texte": "Une dernière.",
+"s": 1.04,
+"tete": 0.02,
+"f": "une-derniere-c617aa9.mp3",
+"autres": [
+{
+"s": 1.06,
+"tete": 0.02,
+"f": "une-derniere-d0a32e3.mp3"
+},
+{
+"s": 0.99,
+"tete": 0.02,
+"f": "une-derniere-018b57f.mp3"
+}
+]
+},
+"app.encore.10": {
+"texte": "Encore dix secondes.",
+"s": 1.41,
+"tete": 0.02,
+"f": "encore-dix-secondes-dfa400c.mp3",
+"autres": [
+{
+"s": 1.42,
+"tete": 0.02,
+"f": "encore-dix-secondes-6d7a5ed.mp3"
+},
+{
+"s": 1.41,
+"tete": 0.02,
+"f": "encore-dix-secondes-053ff0b.mp3"
+}
+]
+},
+"app.moitie": {
+"texte": "On est à la moitié.",
+"s": 1.27,
+"tete": 0.02,
+"f": "on-est-a-la-moitie-653db68.mp3",
+"autres": [
+{
+"s": 1.24,
+"tete": 0.02,
+"f": "on-est-a-la-moitie-c8e2ee9.mp3"
+},
+{
+"s": 1.17,
+"tete": 0.02,
+"f": "on-est-a-la-moitie-a39aa56.mp3"
+}
+]
+},
+"app.reprise": {
+"texte": "On reprend.",
+"s": 0.8,
+"tete": 0.02,
+"f": "on-reprend-5ef4811.mp3",
+"autres": [
+{
+"s": 0.77,
+"tete": 0.02,
+"f": "on-reprend-ba66199.mp3"
+},
+{
+"s": 0.8,
+"tete": 0.02,
+"f": "on-reprend-f60f133.mp3"
+}
+]
+},
+"app.retour": {
+"texte": "On ralentit. Respirez par le nez.",
+"s": 3.1,
+"tete": 0.02,
+"f": "on-ralentit-respirez-par-le-nez-2bf2c02.mp3",
+"autres": [
+{
+"s": 3.1,
+"tete": 0.02,
+"f": "on-ralentit-respirez-par-le-nez-33ed990.mp3"
+},
+{
+"s": 3.21,
+"tete": 0.02,
+"f": "on-ralentit-respirez-par-le-nez-6dc688a.mp3"
+}
+]
+},
+"app.fin": {
+"texte": "C'est terminé. Prenez votre temps pour vous relever.",
+"s": 4.29,
+"tete": 0.61,
+"f": "c-est-termine-prenez-votre-temps-pou-e310a35.mp3",
+"autres": [
+{
+"s": 4.29,
+"tete": 0.61,
+"f": "c-est-termine-prenez-votre-temps-pou-d537ca1.mp3"
+},
+{
+"s": 4.06,
+"tete": 0.61,
+"f": "c-est-termine-prenez-votre-temps-pou-3b49c8e.mp3"
+}
+]
+},
+"app.garder.poids": {
+"texte": "Gardez les poids.",
+"s": 1.11,
+"tete": 0.02,
+"f": "gardez-les-poids-d8b5767.mp3",
+"autres": [
+{
+"s": 1.08,
+"tete": 0.02,
+"f": "gardez-les-poids-97ca08f.mp3"
+}
+]
+},
+"app.poser.poids": {
+"texte": "Posez les poids.",
+"s": 1.01,
+"tete": 0.02,
+"f": "posez-les-poids-9d93980.mp3",
+"autres": [
+{
+"s": 0.96,
+"tete": 0.02,
+"f": "posez-les-poids-f37e7f5.mp3"
+},
+{
+"s": 1.02,
+"tete": 0.02,
+"f": "posez-les-poids-2b7bd5e.mp3"
+}
+]
+},
+"app.garder.elastique": {
+"texte": "Gardez l'élastique.",
+"s": 1.34,
+"tete": 0.02,
+"f": "gardez-l-elastique-212f177.mp3",
+"autres": [
+{
+"s": 1.34,
+"tete": 0.02,
+"f": "gardez-l-elastique-03cfe7e.mp3"
+},
+{
+"s": 1.35,
+"tete": 0.02,
+"f": "gardez-l-elastique-12ff8b2.mp3"
+}
+]
+},
+"app.poser.elastique": {
+"texte": "Laissez l'élastique de côté.",
+"s": 1.87,
+"tete": 0.02,
+"f": "laissez-l-elastique-de-cote-8b85101.mp3",
+"autres": [
+{
+"s": 1.83,
+"tete": 0.02,
+"f": "laissez-l-elastique-de-cote-2554032.mp3"
+},
+{
+"s": 1.99,
+"tete": 0.02,
+"f": "laissez-l-elastique-de-cote-563786a.mp3"
+}
+]
+},
+"app.garder.coussin": {
+"texte": "Gardez le coussin.",
+"s": 1.27,
+"tete": 0.02,
+"f": "gardez-le-coussin-e856849.mp3",
+"autres": [
+{
+"s": 1.26,
+"tete": 0.02,
+"f": "gardez-le-coussin-c17dfa6.mp3"
+},
+{
+"s": 1.28,
+"tete": 0.02,
+"f": "gardez-le-coussin-99b62db.mp3"
+}
+]
+},
+"app.poser.coussin": {
+"texte": "Laissez le coussin de côté.",
+"s": 1.68,
+"tete": 0.02,
+"f": "laissez-le-coussin-de-cote-b851f13.mp3",
+"autres": [
+{
+"s": 1.8,
+"tete": 0.02,
+"f": "laissez-le-coussin-de-cote-e129cd6.mp3"
+},
+{
+"s": 1.8,
+"tete": 0.02,
+"f": "laissez-le-coussin-de-cote-b3bd710.mp3"
+}
+]
+},
+"respiration-debout.nom": {
+"texte": "Grande respiration",
+"s": 1.38,
+"tete": 0.02,
+"f": "grande-respiration-7a52fc9.mp3"
+},
+"respiration-debout.position": {
+"texte": "Debout, pieds sous les hanches, bras relâchés.",
+"s": 4.0,
+"tete": 0.61,
+"f": "debout-pieds-sous-les-hanches-bras-r-bfc030c.mp3"
+},
+"respiration-debout.action": {
+"texte": "Inspirez en montant les bras par les côtés, soufflez en les redescendant.",
+"s": 5.37,
+"tete": 0.53,
+"f": "inspirez-en-montant-les-bras-par-les-8adbfa7.mp3"
+},
+"respiration-debout.conseil.0": {
+"texte": "Grandissez-vous sans lever les épaules.",
+"s": 2.87,
+"tete": 0.5,
+"f": "grandissez-vous-sans-lever-les-epaul-b167d54.mp3"
+},
+"respiration-debout.conseil.1": {
+"texte": "Soufflez longtemps, par la bouche.",
+"s": 2.42,
+"tete": 0.02,
+"f": "soufflez-longtemps-par-la-bouche-c0318c5.mp3"
+},
+"respiration-debout.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"respiration-debout.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"enroulement-debout.nom": {
+"texte": "Enroulé debout",
+"s": 1.02,
+"tete": 0.02,
+"f": "enroule-debout-2c4ee9a.mp3"
+},
+"enroulement-debout.position": {
+"texte": "Debout, genoux souples, bras relâchés.",
+"s": 3.77,
+"tete": 0.61,
+"f": "debout-genoux-souples-bras-relaches-85110d6.mp3"
+},
+"enroulement-debout.action": {
+"texte": "Soufflez et enroulez-vous vers le sol, vertèbre par vertèbre. Remontez de la même façon.",
+"s": 6.64,
+"tete": 0.39,
+"f": "soufflez-et-enroulez-vous-vers-le-so-ca527a6.mp3"
+},
+"enroulement-debout.conseil.0": {
+"texte": "Une vertèbre après l’autre.",
+"s": 1.73,
+"tete": 0.02,
+"f": "une-vertebre-apres-lautre-94aae6d.mp3"
+},
+"enroulement-debout.conseil.1": {
+"texte": "Laissez la tête lourde.",
+"s": 1.54,
+"tete": 0.02,
+"f": "laissez-la-tete-lourde-e25be55.mp3"
+},
+"enroulement-debout.conseil.2": {
+"texte": "La tête remonte en dernier.",
+"s": 1.72,
+"tete": 0.02,
+"f": "la-tete-remonte-en-dernier-cd208d3.mp3"
+},
+"enroulement-debout.phase.enrouler": {
+"texte": "Enroulez.",
+"s": 0.72,
+"tete": 0.02,
+"f": "enroulez-28dddaa.mp3",
+"autres": [
+{
+"s": 0.8,
+"tete": 0.02,
+"f": "enroulez-0fb1532.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "enroulez-98cc6ef.mp3"
+}
+]
+},
+"enroulement-debout.phase.relacher": {
+"texte": "Relâchez.",
+"s": 0.92,
+"tete": 0.02,
+"f": "relachez-c2c9f69.mp3"
+},
+"enroulement-debout.phase.derouler": {
+"texte": "Déroulez.",
+"s": 0.75,
+"tete": 0.02,
+"f": "deroulez-e79d5cc.mp3",
+"autres": [
+{
+"s": 0.79,
+"tete": 0.02,
+"f": "deroulez-964f686.mp3"
+},
+{
+"s": 0.86,
+"tete": 0.02,
+"f": "deroulez-9261b85.mp3"
+}
+]
+},
+"cercles-epaules.nom": {
+"texte": "Cercles d’épaules",
+"s": 1.2,
+"tete": 0.02,
+"f": "cercles-depaules-9106234.mp3"
+},
+"cercles-epaules.position": {
+"texte": "Debout, bras le long du corps, nuque longue.",
+"s": 3.87,
+"tete": 0.38,
+"f": "debout-bras-le-long-du-corps-nuque-l-8d03cdf.mp3"
+},
+"cercles-epaules.action": {
+"texte": "Dessinez de grands cercles, bras tendus : devant, en haut, puis derrière vous.",
+"s": 6.0,
+"tete": 0.42,
+"f": "dessinez-de-grands-cercles-bras-tend-fef44a7.mp3"
+},
+"cercles-epaules.conseil.0": {
+"texte": "Gardez les côtes basses.",
+"s": 1.69,
+"tete": 0.02,
+"f": "gardez-les-cotes-basses-9d4959a.mp3"
+},
+"cercles-epaules.conseil.1": {
+"texte": "Le mouvement reste fluide, sans à-coup.",
+"s": 3.11,
+"tete": 0.36,
+"f": "le-mouvement-reste-fluide-sans-a-cou-1242f1f.mp3"
+},
+"cercles-epaules.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"cercles-epaules.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"rotation-buste.nom": {
+"texte": "Rotation du buste",
+"s": 1.21,
+"tete": 0.02,
+"f": "rotation-du-buste-ad2ce98.mp3"
+},
+"rotation-buste.position": {
+"texte": "Debout, genoux souples, bras ouverts à hauteur d’épaules.",
+"s": 4.65,
+"tete": 0.61,
+"f": "debout-genoux-souples-bras-ouverts-a-cb7c521.mp3"
+},
+"rotation-buste.action": {
+"texte": "Tournez le buste d’un côté en soufflant, revenez de face, puis changez.",
+"s": 5.54,
+"tete": 0.5,
+"f": "tournez-le-buste-dun-cote-en-souffla-1822f29.mp3"
+},
+"rotation-buste.conseil.0": {
+"texte": "Tournez depuis les côtes, pas depuis les genoux.",
+"s": 4.18,
+"tete": 0.78,
+"f": "tournez-depuis-les-cotes-pas-depuis-7be6cc5.mp3"
+},
+"rotation-buste.conseil.1": {
+"texte": "Le regard suit la main arrière.",
+"s": 2.18,
+"tete": 0.02,
+"f": "le-regard-suit-la-main-arriere-15dec1e.mp3"
+},
+"rotation-buste.phase.tourner-d": {
+"texte": "Tournez.",
+"s": 0.62,
+"tete": 0.02,
+"f": "tournez-fda9547.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "tournez-a50aca6.mp3"
+},
+{
+"s": 0.6,
+"tete": 0.02,
+"f": "tournez-b2a5481.mp3"
+}
+]
+},
+"rotation-buste.phase.revenir-d": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"genoux-hauts.nom": {
+"texte": "Montées de genou",
+"s": 1.16,
+"tete": 0.02,
+"f": "montees-de-genou-f40f52f.mp3"
+},
+"genoux-hauts.position": {
+"texte": "Debout, nuque longue, pieds sous les hanches.",
+"s": 3.87,
+"tete": 0.55,
+"f": "debout-nuque-longue-pieds-sous-les-h-9c80d83.mp3"
+},
+"genoux-hauts.action": {
+"texte": "Montez un genou à hauteur de hanche, reposez, puis l’autre.",
+"s": 4.52,
+"tete": 0.35,
+"f": "montez-un-genou-a-hauteur-de-hanche-8047b5e.mp3"
+},
+"genoux-hauts.conseil.0": {
+"texte": "Grandissez-vous sur la jambe d’appui.",
+"s": 2.78,
+"tete": 0.61,
+"f": "grandissez-vous-sur-la-jambe-dappui-30adcc4.mp3"
+},
+"genoux-hauts.conseil.1": {
+"texte": "Contrôlez aussi la descente.",
+"s": 1.98,
+"tete": 0.02,
+"f": "controlez-aussi-la-descente-e8a44a9.mp3"
+},
+"chat-vache.nom": {
+"texte": "Chat et vache",
+"s": 1.49,
+"tete": 0.02,
+"f": "chat-et-vache-1257648.mp3"
+},
+"chat-vache.position": {
+"texte": "À quatre pattes, mains sous les épaules, genoux sous les hanches.",
+"s": 5.06,
+"tete": 0.46,
+"f": "a-quatre-pattes-mains-sous-les-epaul-eab9ce3.mp3"
+},
+"chat-vache.action": {
+"texte": "Inspirez en creusant le dos, soufflez en l’arrondissant.",
+"s": 4.04,
+"tete": 0.37,
+"f": "inspirez-en-creusant-le-dos-soufflez-f78b69d.mp3"
+},
+"chat-vache.conseil.0": {
+"texte": "Le mouvement part du bassin.",
+"s": 1.92,
+"tete": 0.02,
+"f": "le-mouvement-part-du-bassin-63b60f8.mp3"
+},
+"chat-vache.conseil.1": {
+"texte": "Repoussez le sol en arrondissant.",
+"s": 2.26,
+"tete": 0.02,
+"f": "repoussez-le-sol-en-arrondissant-1bdc635.mp3"
+},
+"chat-vache.phase.creuser": {
+"texte": "Creusez.",
+"s": 0.68,
+"tete": 0.02,
+"f": "creusez-df60a00.mp3"
+},
+"chat-vache.phase.arrondir": {
+"texte": "Arrondissez.",
+"s": 0.95,
+"tete": 0.02,
+"f": "arrondissez-94d7e84.mp3"
+},
+"fil-aiguille.nom": {
+"texte": "Le fil dans l’aiguille",
+"s": 1.52,
+"tete": 0.02,
+"f": "le-fil-dans-laiguille-f2d077d.mp3"
+},
+"fil-aiguille.position": {
+"texte": "À quatre pattes, une main décollée du sol.",
+"s": 3.52,
+"tete": 0.55,
+"f": "a-quatre-pattes-une-main-decollee-du-07b3003.mp3"
+},
+"fil-aiguille.action": {
+"texte": "Ouvrez le bras vers le ciel, puis glissez-le sous le buste en soufflant.",
+"s": 5.12,
+"tete": 0.5,
+"f": "ouvrez-le-bras-vers-le-ciel-puis-gli-c498328.mp3"
+},
+"fil-aiguille.conseil.0": {
+"texte": "Les hanches restent au-dessus des genoux.",
+"s": 3.08,
+"tete": 0.36,
+"f": "les-hanches-restent-au-dessus-des-ge-86d46b4.mp3"
+},
+"fil-aiguille.conseil.1": {
+"texte": "Le regard suit la main.",
+"s": 1.5,
+"tete": 0.02,
+"f": "le-regard-suit-la-main-a48fd5a.mp3"
+},
+"fil-aiguille.phase.ouvrir": {
+"texte": "Ouvrez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "ouvrez-fdfdc15.mp3"
+},
+"fil-aiguille.phase.refermer": {
+"texte": "Refermez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "refermez-2792fbc.mp3"
+},
+"bascule-bassin.nom": {
+"texte": "Bascule du bassin",
+"s": 1.38,
+"tete": 0.02,
+"f": "bascule-du-bassin-008e83c.mp3"
+},
+"bascule-bassin.position": {
+"texte": "Sur le dos, genoux pliés, pieds à plat.",
+"s": 3.77,
+"tete": 0.42,
+"f": "sur-le-dos-genoux-plies-pieds-a-plat-470094a.mp3"
+},
+"bascule-bassin.action": {
+"texte": "Soufflez en plaquant le bas du dos au tapis, inspirez en relâchant.",
+"s": 5.22,
+"tete": 0.47,
+"f": "soufflez-en-plaquant-le-bas-du-dos-a-1087d4f.mp3"
+},
+"bascule-bassin.conseil.0": {
+"texte": "Le nombril descend vers la colonne.",
+"s": 2.38,
+"tete": 0.02,
+"f": "le-nombril-descend-vers-la-colonne-599ea9b.mp3"
+},
+"bascule-bassin.conseil.1": {
+"texte": "Les fesses restent au sol.",
+"s": 1.85,
+"tete": 0.02,
+"f": "les-fesses-restent-au-sol-5d09eff.mp3"
+},
+"bascule-bassin.phase.basculer": {
+"texte": "Basculez.",
+"s": 0.84,
+"tete": 0.02,
+"f": "basculez-afdff89.mp3"
+},
+"bascule-bassin.phase.relacher": {
+"texte": "Relâchez.",
+"s": 0.92,
+"tete": 0.02,
+"f": "relachez-c2c9f69.mp3"
+},
+"fente-rotation.nom": {
+"texte": "Fente avec rotation",
+"s": 1.34,
+"tete": 0.02,
+"f": "fente-avec-rotation-3672147.mp3"
+},
+"fente-rotation.position": {
+"texte": "À quatre pattes, avancez un pied à côté de la main, l’autre jambe loin derrière.",
+"s": 6.41,
+"tete": 0.61,
+"f": "a-quatre-pattes-avancez-un-pied-a-co-616e7d2.mp3"
+},
+"fente-rotation.action": {
+"texte": "Descendez le coude vers le pied, puis ouvrez le bras vers le ciel.",
+"s": 4.79,
+"tete": 0.53,
+"f": "descendez-le-coude-vers-le-pied-puis-1fd6688.mp3"
+},
+"fente-rotation.conseil.0": {
+"texte": "Gardez la jambe arrière active.",
+"s": 2.2,
+"tete": 0.02,
+"f": "gardez-la-jambe-arriere-active-df9f716.mp3"
+},
+"fente-rotation.conseil.1": {
+"texte": "Ouvrez la poitrine vers la cuisse avant.",
+"s": 2.86,
+"tete": 0.54,
+"f": "ouvrez-la-poitrine-vers-la-cuisse-av-a4283b1.mp3"
+},
+"fente-rotation.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"fente-rotation.phase.ouvrir": {
+"texte": "Ouvrez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "ouvrez-fdfdc15.mp3"
+},
+"fente-rotation.phase.revenir": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"planche-genoux.nom": {
+"texte": "Planche sur les genoux",
+"s": 1.33,
+"tete": 0.02,
+"f": "planche-sur-les-genoux-45e1c6d.mp3"
+},
+"planche-genoux.position": {
+"texte": "Avant-bras, genoux et pieds au sol, coudes sous les épaules.",
+"s": 4.8,
+"tete": 0.54,
+"f": "avant-bras-genoux-et-pieds-au-sol-co-bb97c61.mp3"
+},
+"planche-genoux.action": {
+"texte": "Tenez le corps droit, de la tête aux genoux, et respirez.",
+"s": 4.57,
+"tete": 0.53,
+"f": "tenez-le-corps-droit-de-la-tete-aux-9902abc.mp3"
+},
+"planche-genoux.conseil.0": {
+"texte": "Rentrez légèrement le bassin.",
+"s": 1.85,
+"tete": 0.02,
+"f": "rentrez-legerement-le-bassin-99a19d1.mp3"
+},
+"planche-genoux.conseil.1": {
+"texte": "Repoussez le sol avec les avant-bras.",
+"s": 2.78,
+"tete": 0.53,
+"f": "repoussez-le-sol-avec-les-avant-bras-0971e52.mp3"
+},
+"planche-genoux.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"planche.nom": {
+"texte": "Planche",
+"s": 0.71,
+"tete": 0.02,
+"f": "planche-4e5d187.mp3"
+},
+"planche.position": {
+"texte": "Avant-bras au sol, coudes sous les épaules, jambes tendues.",
+"s": 4.87,
+"tete": 0.55,
+"f": "avant-bras-au-sol-coudes-sous-les-ep-1db6a2b.mp3"
+},
+"planche.action": {
+"texte": "Tenez le corps droit, de la tête aux talons, et respirez.",
+"s": 4.65,
+"tete": 0.61,
+"f": "tenez-le-corps-droit-de-la-tete-aux-6f7f6f4.mp3"
+},
+"planche.conseil.0": {
+"texte": "Serrez les fessiers.",
+"s": 1.42,
+"tete": 0.02,
+"f": "serrez-les-fessiers-e8efb8a.mp3"
+},
+"planche.conseil.1": {
+"texte": "Nuque longue, regard entre les mains.",
+"s": 3.09,
+"tete": 0.48,
+"f": "nuque-longue-regard-entre-les-mains-8814378.mp3"
+},
+"planche.conseil.2": {
+"texte": "Si le dos creuse, posez les genoux.",
+"s": 2.49,
+"tete": 0.02,
+"f": "si-le-dos-creuse-posez-les-genoux-dd6b06a.mp3"
+},
+"planche.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"planche-epaules.nom": {
+"texte": "Planche, main à l’épaule",
+"s": 1.81,
+"tete": 0.02,
+"f": "planche-main-a-lepaule-8d54a72.mp3"
+},
+"planche-epaules.position": {
+"texte": "En planche, bras tendus, pieds écartés.",
+"s": 3.67,
+"tete": 0.69,
+"f": "en-planche-bras-tendus-pieds-ecartes-5d4d842.mp3"
+},
+"planche-epaules.action": {
+"texte": "Touchez une épaule avec la main opposée, reposez, puis l’autre.",
+"s": 5.07,
+"tete": 0.61,
+"f": "touchez-une-epaule-avec-la-main-oppo-3ddd016.mp3"
+},
+"planche-epaules.conseil.0": {
+"texte": "Le bassin ne bascule pas.",
+"s": 1.75,
+"tete": 0.02,
+"f": "le-bassin-ne-bascule-pas-a5a34f3.mp3"
+},
+"planche-epaules.conseil.1": {
+"texte": "Allez lentement, c’est plus dur.",
+"s": 2.27,
+"tete": 0.02,
+"f": "allez-lentement-cest-plus-dur-ecc4b4c.mp3"
+},
+"insecte-talons.nom": {
+"texte": "Talon au sol",
+"s": 1.19,
+"tete": 0.02,
+"f": "talon-au-sol-940ba5f.mp3"
+},
+"insecte-talons.position": {
+"texte": "Sur le dos, jambes levées à angle droit, bras au sol.",
+"s": 4.6,
+"tete": 0.5,
+"f": "sur-le-dos-jambes-levees-a-angle-dro-a63adb3.mp3"
+},
+"insecte-talons.action": {
+"texte": "Descendez un talon jusqu’à effleurer le sol en soufflant, puis remontez.",
+"s": 5.03,
+"tete": 0.46,
+"f": "descendez-un-talon-jusqua-effleurer-2e960cc.mp3"
+},
+"insecte-talons.conseil.0": {
+"texte": "Le bas du dos reste collé au tapis.",
+"s": 2.31,
+"tete": 0.02,
+"f": "le-bas-du-dos-reste-colle-au-tapis-bc1a897.mp3"
+},
+"insecte-talons.conseil.1": {
+"texte": "Effleurez le sol sans poser.",
+"s": 2.29,
+"tete": 0.02,
+"f": "effleurez-le-sol-sans-poser-76007b8.mp3"
+},
+"insecte-talons.phase.descendre-d": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"insecte-talons.phase.remonter-d": {
+"texte": "Remontez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "remontez-87f404b.mp3",
+"autres": [
+{
+"s": 0.95,
+"tete": 0.02,
+"f": "remontez-a375503.mp3"
+},
+{
+"s": 0.9,
+"tete": 0.02,
+"f": "remontez-7ba5cb3.mp3"
+}
+]
+},
+"insecte.nom": {
+"texte": "Bras et jambe opposés",
+"s": 1.7,
+"tete": 0.02,
+"f": "bras-et-jambe-opposes-ce0dd5a.mp3"
+},
+"insecte.position": {
+"texte": "Sur le dos, bras vers le ciel, jambes levées à angle droit.",
+"s": 4.71,
+"tete": 0.53,
+"f": "sur-le-dos-bras-vers-le-ciel-jambes-321a66c.mp3"
+},
+"insecte.action": {
+"texte": "Allongez un bras et la jambe opposée en soufflant, sans les poser, revenez, puis changez.",
+"s": 7.21,
+"tete": 0.54,
+"f": "allongez-un-bras-et-la-jambe-opposee-d27b75e.mp3"
+},
+"insecte.conseil.0": {
+"texte": "Envoyez le talon loin devant.",
+"s": 2.06,
+"tete": 0.02,
+"f": "envoyez-le-talon-loin-devant-4f29de9.mp3"
+},
+"insecte.conseil.1": {
+"texte": "Le bas du dos ne décolle pas.",
+"s": 1.77,
+"tete": 0.02,
+"f": "le-bas-du-dos-ne-decolle-pas-7321f42.mp3"
+},
+"insecte.phase.tendre-d": {
+"texte": "Tendez.",
+"s": 0.5,
+"tete": 0.02,
+"f": "tendez-e607e39.mp3",
+"autres": [
+{
+"s": 0.56,
+"tete": 0.02,
+"f": "tendez-0bf56c3.mp3"
+},
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "tendez-57a42a5.mp3"
+}
+]
+},
+"insecte.phase.revenir-d": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"insecte.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"cent-genoux.nom": {
+"texte": "Le cent, jambes pliées",
+"s": 2.15,
+"tete": 0.02,
+"f": "le-cent-jambes-pliees-a6998ed.mp3"
+},
+"cent-genoux.position": {
+"texte": "Sur le dos, jambes levées à angle droit, tête et épaules décollées.",
+"s": 5.32,
+"tete": 0.47,
+"f": "sur-le-dos-jambes-levees-a-angle-dro-c7bb2c2.mp3"
+},
+"cent-genoux.action": {
+"texte": "Battez des bras, tout petits mouvements : inspirez sur cinq, soufflez sur cinq.",
+"s": 6.22,
+"tete": 0.61,
+"f": "battez-des-bras-tout-petits-mouvemen-41748d3.mp3"
+},
+"cent-genoux.conseil.0": {
+"texte": "Regard vers les cuisses.",
+"s": 1.54,
+"tete": 0.02,
+"f": "regard-vers-les-cuisses-6cdcf3a.mp3"
+},
+"cent-genoux.conseil.1": {
+"texte": "Le ventre se creuse à chaque souffle.",
+"s": 2.99,
+"tete": 0.54,
+"f": "le-ventre-se-creuse-a-chaque-souffle-7013540.mp3"
+},
+"cent-genoux.phase.inspirer": {
+"texte": "Inspirez.",
+"s": 0.84,
+"tete": 0.02,
+"f": "inspirez-2f88c34.mp3",
+"autres": [
+{
+"s": 0.81,
+"tete": 0.02,
+"f": "inspirez-0cfb0ff.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "inspirez-3beaa14.mp3"
+}
+]
+},
+"cent-genoux.phase.souffler": {
+"texte": "Soufflez.",
+"s": 0.77,
+"tete": 0.02,
+"f": "soufflez-adf8a90.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "soufflez-7140c00.mp3"
+},
+{
+"s": 0.78,
+"tete": 0.02,
+"f": "soufflez-f603293.mp3"
+}
+]
+},
+"cent.nom": {
+"texte": "Le cent",
+"s": 0.77,
+"tete": 0.02,
+"f": "le-cent-982a2df.mp3"
+},
+"cent.position": {
+"texte": "Sur le dos, jambes tendues, levées en diagonale, tête et épaules décollées.",
+"s": 6.04,
+"tete": 0.55,
+"f": "sur-le-dos-jambes-tendues-levees-en-f2bb6e9.mp3"
+},
+"cent.action": {
+"texte": "Battez des bras, tout petits mouvements : inspirez sur cinq, soufflez sur cinq.",
+"s": 6.22,
+"tete": 0.61,
+"f": "battez-des-bras-tout-petits-mouvemen-41748d3.mp3"
+},
+"cent.conseil.0": {
+"texte": "Montez les jambes si le dos se creuse.",
+"s": 2.91,
+"tete": 0.35,
+"f": "montez-les-jambes-si-le-dos-se-creus-ed1b534.mp3"
+},
+"cent.conseil.1": {
+"texte": "Nuque longue, regard vers les cuisses.",
+"s": 3.13,
+"tete": 0.45,
+"f": "nuque-longue-regard-vers-les-cuisses-ce54800.mp3"
+},
+"cent.phase.inspirer": {
+"texte": "Inspirez.",
+"s": 0.84,
+"tete": 0.02,
+"f": "inspirez-2f88c34.mp3",
+"autres": [
+{
+"s": 0.81,
+"tete": 0.02,
+"f": "inspirez-0cfb0ff.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "inspirez-3beaa14.mp3"
+}
+]
+},
+"cent.phase.souffler": {
+"texte": "Soufflez.",
+"s": 0.77,
+"tete": 0.02,
+"f": "soufflez-adf8a90.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "soufflez-7140c00.mp3"
+},
+{
+"s": 0.78,
+"tete": 0.02,
+"f": "soufflez-f603293.mp3"
+}
+]
+},
+"demi-enroulement.nom": {
+"texte": "Demi-enroulé",
+"s": 1.15,
+"tete": 0.02,
+"f": "demi-enroule-9da8e2c.mp3"
+},
+"demi-enroulement.position": {
+"texte": "Sur le dos, genoux pliés, pieds à plat, mains derrière la tête.",
+"s": 5.21,
+"tete": 0.55,
+"f": "sur-le-dos-genoux-plies-pieds-a-plat-9da7d21.mp3"
+},
+"demi-enroulement.action": {
+"texte": "Décollez la tête et les épaules en soufflant, tenez, puis redescendez.",
+"s": 5.51,
+"tete": 0.54,
+"f": "decollez-la-tete-et-les-epaules-en-s-a06df15.mp3"
+},
+"demi-enroulement.conseil.0": {
+"texte": "Les mains portent la tête, sans tirer.",
+"s": 3.19,
+"tete": 0.54,
+"f": "les-mains-portent-la-tete-sans-tirer-f06ae80.mp3"
+},
+"demi-enroulement.conseil.1": {
+"texte": "Rapprochez les côtes du bassin.",
+"s": 2.16,
+"tete": 0.02,
+"f": "rapprochez-les-cotes-du-bassin-7433785.mp3"
+},
+"demi-enroulement.phase.enrouler": {
+"texte": "Enroulez.",
+"s": 0.72,
+"tete": 0.02,
+"f": "enroulez-28dddaa.mp3",
+"autres": [
+{
+"s": 0.8,
+"tete": 0.02,
+"f": "enroulez-0fb1532.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "enroulez-98cc6ef.mp3"
+}
+]
+},
+"demi-enroulement.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"demi-enroulement.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"enroulement-complet.nom": {
+"texte": "Enroulé complet",
+"s": 1.15,
+"tete": 0.02,
+"f": "enroule-complet-36f5304.mp3"
+},
+"enroulement-complet.position": {
+"texte": "Sur le dos, jambes longues, bras tendus derrière la tête.",
+"s": 4.69,
+"tete": 0.3,
+"f": "sur-le-dos-jambes-longues-bras-tendu-fb26205.mp3"
+},
+"enroulement-complet.action": {
+"texte": "Montez en position assise, vertèbre par vertèbre, puis redescendez aussi lentement.",
+"s": 6.64,
+"tete": 0.41,
+"f": "montez-en-position-assise-vertebre-p-96a7998.mp3"
+},
+"enroulement-complet.conseil.0": {
+"texte": "Montez sans élan.",
+"s": 1.2,
+"tete": 0.02,
+"f": "montez-sans-elan-e8a3d9a.mp3"
+},
+"enroulement-complet.conseil.1": {
+"texte": "Les talons restent au sol.",
+"s": 1.84,
+"tete": 0.02,
+"f": "les-talons-restent-au-sol-27c3ba7.mp3"
+},
+"enroulement-complet.conseil.2": {
+"texte": "Pliez les genoux si besoin.",
+"s": 1.9,
+"tete": 0.02,
+"f": "pliez-les-genoux-si-besoin-f82cf20.mp3"
+},
+"enroulement-complet.phase.enrouler": {
+"texte": "Enroulez.",
+"s": 0.72,
+"tete": 0.02,
+"f": "enroulez-28dddaa.mp3",
+"autres": [
+{
+"s": 0.8,
+"tete": 0.02,
+"f": "enroulez-0fb1532.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "enroulez-98cc6ef.mp3"
+}
+]
+},
+"enroulement-complet.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"enroulement-complet.phase.derouler": {
+"texte": "Déroulez.",
+"s": 0.75,
+"tete": 0.02,
+"f": "deroulez-e79d5cc.mp3",
+"autres": [
+{
+"s": 0.79,
+"tete": 0.02,
+"f": "deroulez-964f686.mp3"
+},
+{
+"s": 0.86,
+"tete": 0.02,
+"f": "deroulez-9261b85.mp3"
+}
+]
+},
+"jambe-simple.nom": {
+"texte": "Une jambe tendue",
+"s": 1.18,
+"tete": 0.02,
+"f": "une-jambe-tendue-c385bf6.mp3"
+},
+"jambe-simple.position": {
+"texte": "Sur le dos, épaules décollées, un genou vers la poitrine.",
+"s": 4.76,
+"tete": 0.54,
+"f": "sur-le-dos-epaules-decollees-un-geno-b6613f1.mp3"
+},
+"jambe-simple.action": {
+"texte": "Changez de jambe à chaque souffle, l’autre s’allonge loin devant, sans se poser.",
+"s": 6.04,
+"tete": 0.36,
+"f": "changez-de-jambe-a-chaque-souffle-la-98f2fcd.mp3"
+},
+"jambe-simple.conseil.0": {
+"texte": "Le buste ne bouge pas.",
+"s": 1.54,
+"tete": 0.02,
+"f": "le-buste-ne-bouge-pas-fb70c71.mp3"
+},
+"jambe-simple.conseil.1": {
+"texte": "Étirez loin la jambe tendue.",
+"s": 1.99,
+"tete": 0.02,
+"f": "etirez-loin-la-jambe-tendue-81de208.mp3"
+},
+"jambe-simple.phase.changer-d": {
+"texte": "Changez.",
+"s": 0.75,
+"tete": 0.02,
+"f": "changez-a6586e8.mp3"
+},
+"criss-cross.nom": {
+"texte": "Coude vers le genou",
+"s": 1.35,
+"tete": 0.02,
+"f": "coude-vers-le-genou-32d7306.mp3"
+},
+"criss-cross.position": {
+"texte": "Sur le dos, mains derrière la tête, jambes levées à angle droit.",
+"s": 5.09,
+"tete": 0.55,
+"f": "sur-le-dos-mains-derriere-la-tete-ja-c584c34.mp3"
+},
+"criss-cross.action": {
+"texte": "Tournez le buste vers un genou en soufflant, puis vers l’autre.",
+"s": 4.96,
+"tete": 0.69,
+"f": "tournez-le-buste-vers-un-genou-en-so-ce3e802.mp3"
+},
+"criss-cross.conseil.0": {
+"texte": "Tournez les côtes, pas seulement le coude.",
+"s": 3.57,
+"tete": 0.61,
+"f": "tournez-les-cotes-pas-seulement-le-c-9a80663.mp3"
+},
+"criss-cross.conseil.1": {
+"texte": "Lentement, sans tirer sur la nuque.",
+"s": 2.49,
+"tete": 0.02,
+"f": "lentement-sans-tirer-sur-la-nuque-269f427.mp3"
+},
+"criss-cross.phase.tourner-d": {
+"texte": "Tournez.",
+"s": 0.62,
+"tete": 0.02,
+"f": "tournez-fda9547.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "tournez-a50aca6.mp3"
+},
+{
+"s": 0.6,
+"tete": 0.02,
+"f": "tournez-b2a5481.mp3"
+}
+]
+},
+"rotation-assise.nom": {
+"texte": "Rotation assise",
+"s": 1.39,
+"tete": 0.02,
+"f": "rotation-assise-b45fa9a.mp3"
+},
+"rotation-assise.position": {
+"texte": "Asseyez-vous, genoux pliés, pieds au sol, buste incliné en arrière, dos long.",
+"s": 6.71,
+"tete": 0.78,
+"f": "asseyez-vous-genoux-plies-pieds-au-s-b4ef5b7.mp3"
+},
+"rotation-assise.action": {
+"texte": "Tournez le buste d’un côté en soufflant, revenez, puis changez.",
+"s": 4.86,
+"tete": 0.4,
+"f": "tournez-le-buste-dun-cote-en-souffla-a49f4b3.mp3"
+},
+"rotation-assise.conseil.0": {
+"texte": "Tournez depuis les côtes.",
+"s": 1.6,
+"tete": 0.02,
+"f": "tournez-depuis-les-cotes-761c3d3.mp3"
+},
+"rotation-assise.conseil.1": {
+"texte": "Les genoux restent immobiles.",
+"s": 1.83,
+"tete": 0.02,
+"f": "les-genoux-restent-immobiles-e9ccf9e.mp3"
+},
+"rotation-assise.phase.tourner-d": {
+"texte": "Tournez.",
+"s": 0.62,
+"tete": 0.02,
+"f": "tournez-fda9547.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "tournez-a50aca6.mp3"
+},
+{
+"s": 0.6,
+"tete": 0.02,
+"f": "tournez-b2a5481.mp3"
+}
+]
+},
+"rotation-assise.phase.revenir-d": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"rotation-assise.avec.poids": {
+"texte": "Prenez un seul poids, à deux mains, devant la poitrine.",
+"s": 4.5,
+"tete": 0.61,
+"f": "prenez-un-seul-poids-a-deux-mains-de-3d4f679.mp3"
+},
+"releve-bassin.nom": {
+"texte": "Bassin enroulé",
+"s": 1.32,
+"tete": 0.02,
+"f": "bassin-enroule-805f7de.mp3"
+},
+"releve-bassin.position": {
+"texte": "Sur le dos, jambes levées à angle droit, bras au sol.",
+"s": 4.6,
+"tete": 0.5,
+"f": "sur-le-dos-jambes-levees-a-angle-dro-a63adb3.mp3"
+},
+"releve-bassin.action": {
+"texte": "Soufflez en décollant le bassin, inspirez en le reposant doucement.",
+"s": 5.44,
+"tete": 0.69,
+"f": "soufflez-en-decollant-le-bassin-insp-4d70660.mp3"
+},
+"releve-bassin.conseil.0": {
+"texte": "Décollez le bassin sans élan.",
+"s": 2.03,
+"tete": 0.02,
+"f": "decollez-le-bassin-sans-elan-ffb34ad.mp3"
+},
+"releve-bassin.conseil.1": {
+"texte": "Freinez la descente.",
+"s": 1.38,
+"tete": 0.02,
+"f": "freinez-la-descente-a7a3cd8.mp3"
+},
+"releve-bassin.phase.enrouler": {
+"texte": "Enroulez.",
+"s": 0.72,
+"tete": 0.02,
+"f": "enroulez-28dddaa.mp3",
+"autres": [
+{
+"s": 0.8,
+"tete": 0.02,
+"f": "enroulez-0fb1532.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "enroulez-98cc6ef.mp3"
+}
+]
+},
+"releve-bassin.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"lateral-genoux.nom": {
+"texte": "Gainage latéral, genoux",
+"s": 2.15,
+"tete": 0.02,
+"f": "gainage-lateral-genoux-5c8b28e.mp3"
+},
+"lateral-genoux.position": {
+"texte": "Sur le côté, coude sous l’épaule, genoux pliés.",
+"s": 3.79,
+"tete": 0.46,
+"f": "sur-le-cote-coude-sous-lepaule-genou-d709bf4.mp3"
+},
+"lateral-genoux.action": {
+"texte": "Montez le bassin et tenez, en respirant.",
+"s": 3.55,
+"tete": 0.54,
+"f": "montez-le-bassin-et-tenez-en-respira-4a7e516.mp3"
+},
+"lateral-genoux.conseil.0": {
+"texte": "Poussez les hanches vers l’avant.",
+"s": 2.35,
+"tete": 0.02,
+"f": "poussez-les-hanches-vers-lavant-8033ee1.mp3"
+},
+"lateral-genoux.conseil.1": {
+"texte": "Éloignez l’épaule de l’oreille.",
+"s": 2.05,
+"tete": 0.02,
+"f": "eloignez-lepaule-de-loreille-9bfd8b5.mp3"
+},
+"lateral-genoux.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"lateral.nom": {
+"texte": "Gainage latéral",
+"s": 1.14,
+"tete": 0.02,
+"f": "gainage-lateral-4ec8c75.mp3"
+},
+"lateral.position": {
+"texte": "Sur le côté, coude sous l’épaule, jambes tendues.",
+"s": 4.59,
+"tete": 0.54,
+"f": "sur-le-cote-coude-sous-lepaule-jambe-80df0aa.mp3"
+},
+"lateral.action": {
+"texte": "Montez le bassin, un bras vers le ciel, et tenez.",
+"s": 4.39,
+"tete": 0.53,
+"f": "montez-le-bassin-un-bras-vers-le-cie-84becc3.mp3"
+},
+"lateral.conseil.0": {
+"texte": "Du talon à la tête, une seule ligne.",
+"s": 3.08,
+"tete": 0.54,
+"f": "du-talon-a-la-tete-une-seule-ligne-fc306a9.mp3"
+},
+"lateral.conseil.1": {
+"texte": "Repoussez le sol avec l’avant-bras.",
+"s": 2.17,
+"tete": 0.02,
+"f": "repoussez-le-sol-avec-lavant-bras-85b2ab8.mp3"
+},
+"lateral.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"oiseau-chien.nom": {
+"texte": "Oiseau-chien",
+"s": 0.85,
+"tete": 0.02,
+"f": "oiseau-chien-e15bc44.mp3"
+},
+"oiseau-chien.position": {
+"texte": "À quatre pattes, dos plat.",
+"s": 1.85,
+"tete": 0.02,
+"f": "a-quatre-pattes-dos-plat-27f3133.mp3"
+},
+"oiseau-chien.action": {
+"texte": "Allongez une jambe et le bras opposé, tenez, puis changez.",
+"s": 4.72,
+"tete": 0.61,
+"f": "allongez-une-jambe-et-le-bras-oppose-1f2ecbf.mp3"
+},
+"oiseau-chien.conseil.0": {
+"texte": "Allongez-vous plutôt que de monter.",
+"s": 2.49,
+"tete": 0.02,
+"f": "allongez-vous-plutot-que-de-monter-9e1009a.mp3"
+},
+"oiseau-chien.conseil.1": {
+"texte": "Le bassin reste plat.",
+"s": 1.49,
+"tete": 0.02,
+"f": "le-bassin-reste-plat-5aa6da7.mp3"
+},
+"oiseau-chien.phase.tendre-d": {
+"texte": "Tendez.",
+"s": 0.5,
+"tete": 0.02,
+"f": "tendez-e607e39.mp3",
+"autres": [
+{
+"s": 0.56,
+"tete": 0.02,
+"f": "tendez-0bf56c3.mp3"
+},
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "tendez-57a42a5.mp3"
+}
+]
+},
+"oiseau-chien.phase.tenir-d": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"oiseau-chien.phase.revenir-d": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"ours.nom": {
+"texte": "L’ours",
+"s": 0.67,
+"tete": 0.02,
+"f": "lours-5c5962a.mp3"
+},
+"ours.position": {
+"texte": "À quatre pattes, orteils retournés.",
+"s": 2.49,
+"tete": 0.02,
+"f": "a-quatre-pattes-orteils-retournes-411a7a6.mp3"
+},
+"ours.action": {
+"texte": "Décollez les genoux de quelques centimètres et tenez.",
+"s": 3.89,
+"tete": 0.54,
+"f": "decollez-les-genoux-de-quelques-cent-4753d79.mp3"
+},
+"ours.conseil.0": {
+"texte": "Les genoux restent très bas.",
+"s": 1.87,
+"tete": 0.02,
+"f": "les-genoux-restent-tres-bas-ddb5e11.mp3"
+},
+"ours.conseil.1": {
+"texte": "Le dos reste plat.",
+"s": 1.27,
+"tete": 0.02,
+"f": "le-dos-reste-plat-5d42693.mp3"
+},
+"ours.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"grimpeur.nom": {
+"texte": "Genou vers la poitrine",
+"s": 1.56,
+"tete": 0.02,
+"f": "genou-vers-la-poitrine-cc64e36.mp3"
+},
+"grimpeur.position": {
+"texte": "En planche, bras tendus, mains sous les épaules.",
+"s": 4.01,
+"tete": 0.53,
+"f": "en-planche-bras-tendus-mains-sous-le-18cd54e.mp3"
+},
+"grimpeur.action": {
+"texte": "Ramenez un genou vers la poitrine, puis l’autre, sur le rythme.",
+"s": 5.01,
+"tete": 0.54,
+"f": "ramenez-un-genou-vers-la-poitrine-pu-68a38fd.mp3"
+},
+"grimpeur.conseil.0": {
+"texte": "Épaules au-dessus des mains.",
+"s": 1.89,
+"tete": 0.02,
+"f": "epaules-au-dessus-des-mains-fb752b6.mp3"
+},
+"grimpeur.conseil.1": {
+"texte": "Le bassin ne rebondit pas.",
+"s": 1.74,
+"tete": 0.02,
+"f": "le-bassin-ne-rebondit-pas-162d1d4.mp3"
+},
+"squat.nom": {
+"texte": "Squat",
+"s": 0.66,
+"tete": 0.02,
+"f": "squat-2c82a5b.mp3"
+},
+"squat.position": {
+"texte": "Debout, pieds largeur d’épaules, pointes un peu ouvertes.",
+"s": 4.3,
+"tete": 0.53,
+"f": "debout-pieds-largeur-depaules-pointe-84a8e17.mp3"
+},
+"squat.action": {
+"texte": "Descendez les hanches en inspirant, remontez en soufflant.",
+"s": 4.89,
+"tete": 0.78,
+"f": "descendez-les-hanches-en-inspirant-r-79b3439.mp3"
+},
+"squat.conseil.0": {
+"texte": "Descendez tant que les talons restent au sol.",
+"s": 3.41,
+"tete": 0.55,
+"f": "descendez-tant-que-les-talons-resten-ccde432.mp3"
+},
+"squat.conseil.1": {
+"texte": "Poussez dans tout le pied.",
+"s": 1.6,
+"tete": 0.02,
+"f": "poussez-dans-tout-le-pied-61a60a6.mp3"
+},
+"squat.conseil.2": {
+"texte": "Genoux dans l’axe des pieds.",
+"s": 1.87,
+"tete": 0.02,
+"f": "genoux-dans-laxe-des-pieds-1f549fe.mp3"
+},
+"squat.conseil.3": {
+"texte": "Gardez la poitrine ouverte.",
+"s": 1.89,
+"tete": 0.02,
+"f": "gardez-la-poitrine-ouverte-4507f4c.mp3"
+},
+"squat.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"squat.phase.remonter": {
+"texte": "Remontez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "remontez-87f404b.mp3",
+"autres": [
+{
+"s": 0.95,
+"tete": 0.02,
+"f": "remontez-a375503.mp3"
+},
+{
+"s": 0.9,
+"tete": 0.02,
+"f": "remontez-7ba5cb3.mp3"
+}
+]
+},
+"squat.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"squat-pause.nom": {
+"texte": "Squat avec pause",
+"s": 1.26,
+"tete": 0.02,
+"f": "squat-avec-pause-93b55a6.mp3"
+},
+"squat-pause.position": {
+"texte": "Debout, pieds largeur d’épaules.",
+"s": 2.27,
+"tete": 0.02,
+"f": "debout-pieds-largeur-depaules-dab4f99.mp3"
+},
+"squat-pause.action": {
+"texte": "Descendez, restez trois secondes en bas, puis remontez en soufflant.",
+"s": 5.4,
+"tete": 0.57,
+"f": "descendez-restez-trois-secondes-en-b-4e2dcf4.mp3"
+},
+"squat-pause.conseil.0": {
+"texte": "Ne vous reposez pas en bas.",
+"s": 1.65,
+"tete": 0.02,
+"f": "ne-vous-reposez-pas-en-bas-7c27c10.mp3"
+},
+"squat-pause.conseil.1": {
+"texte": "Gardez les talons au sol.",
+"s": 1.75,
+"tete": 0.02,
+"f": "gardez-les-talons-au-sol-4fa8498.mp3"
+},
+"squat-pause.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"squat-pause.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"squat-pause.phase.remonter": {
+"texte": "Remontez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "remontez-87f404b.mp3",
+"autres": [
+{
+"s": 0.95,
+"tete": 0.02,
+"f": "remontez-a375503.mp3"
+},
+{
+"s": 0.9,
+"tete": 0.02,
+"f": "remontez-7ba5cb3.mp3"
+}
+]
+},
+"squat-pause.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"squat-sumo.nom": {
+"texte": "Squat large",
+"s": 1.19,
+"tete": 0.02,
+"f": "squat-large-99a95e0.mp3"
+},
+"squat-sumo.position": {
+"texte": "Debout, pieds très écartés, pointes ouvertes.",
+"s": 4.02,
+"tete": 0.5,
+"f": "debout-pieds-tres-ecartes-pointes-ou-12f44f2.mp3"
+},
+"squat-sumo.action": {
+"texte": "Descendez le bassin tout droit en inspirant, remontez en soufflant.",
+"s": 5.28,
+"tete": 0.53,
+"f": "descendez-le-bassin-tout-droit-en-in-7c7dfa1.mp3"
+},
+"squat-sumo.conseil.0": {
+"texte": "Poussez les genoux vers l’extérieur.",
+"s": 2.75,
+"tete": 0.61,
+"f": "poussez-les-genoux-vers-lexterieur-11ba25d.mp3"
+},
+"squat-sumo.conseil.1": {
+"texte": "Le buste reste vertical.",
+"s": 1.69,
+"tete": 0.02,
+"f": "le-buste-reste-vertical-8b9c4c0.mp3"
+},
+"squat-sumo.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"squat-sumo.phase.remonter": {
+"texte": "Remontez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "remontez-87f404b.mp3",
+"autres": [
+{
+"s": 0.95,
+"tete": 0.02,
+"f": "remontez-a375503.mp3"
+},
+{
+"s": 0.9,
+"tete": 0.02,
+"f": "remontez-7ba5cb3.mp3"
+}
+]
+},
+"squat-sumo.avec.poids": {
+"texte": "Prenez un seul poids, à deux mains, devant la poitrine.",
+"s": 4.5,
+"tete": 0.61,
+"f": "prenez-un-seul-poids-a-deux-mains-de-3d4f679.mp3"
+},
+"fente-arriere.nom": {
+"texte": "Fente arrière",
+"s": 1.16,
+"tete": 0.02,
+"f": "fente-arriere-ec86e45.mp3"
+},
+"fente-arriere.position": {
+"texte": "Debout, pieds sous les hanches, buste droit.",
+"s": 3.64,
+"tete": 0.53,
+"f": "debout-pieds-sous-les-hanches-buste-a6f87c5.mp3"
+},
+"fente-arriere.action": {
+"texte": "Reculez un pied et descendez, puis poussez sur l’avant pour revenir.",
+"s": 5.32,
+"tete": 0.5,
+"f": "reculez-un-pied-et-descendez-puis-po-e400225.mp3"
+},
+"fente-arriere.conseil.0": {
+"texte": "Le talon avant reste lourd.",
+"s": 1.92,
+"tete": 0.02,
+"f": "le-talon-avant-reste-lourd-9e83a76.mp3"
+},
+"fente-arriere.conseil.1": {
+"texte": "Buste droit, bassin de face.",
+"s": 2.29,
+"tete": 0.02,
+"f": "buste-droit-bassin-de-face-2154218.mp3"
+},
+"fente-arriere.phase.descendre-d": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"fente-arriere.phase.remonter-d": {
+"texte": "Remontez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "remontez-87f404b.mp3",
+"autres": [
+{
+"s": 0.95,
+"tete": 0.02,
+"f": "remontez-a375503.mp3"
+},
+{
+"s": 0.9,
+"tete": 0.02,
+"f": "remontez-7ba5cb3.mp3"
+}
+]
+},
+"fente-arriere.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"fente-statique.nom": {
+"texte": "Fente sur place",
+"s": 1.17,
+"tete": 0.02,
+"f": "fente-sur-place-2cf7f6b.mp3"
+},
+"fente-statique.position": {
+"texte": "Un pied loin devant, l’autre loin derrière, buste droit.",
+"s": 4.63,
+"tete": 0.61,
+"f": "un-pied-loin-devant-lautre-loin-derr-d3d3ecf.mp3"
+},
+"fente-statique.action": {
+"texte": "Descendez tout droit, le genou arrière effleure le sol, et remontez.",
+"s": 5.23,
+"tete": 0.4,
+"f": "descendez-tout-droit-le-genou-arrier-97016a3.mp3"
+},
+"fente-statique.conseil.0": {
+"texte": "Appuyez surtout sur la jambe avant.",
+"s": 2.31,
+"tete": 0.02,
+"f": "appuyez-surtout-sur-la-jambe-avant-321b2b9.mp3",
+"autres": [
+{
+"s": 2.18,
+"tete": 0.02,
+"f": "appuyez-surtout-sur-la-jambe-avant-e299051.mp3"
+},
+{
+"s": 2.23,
+"tete": 0.02,
+"f": "appuyez-surtout-sur-la-jambe-avant-99ff3c5.mp3"
+}
+]
+},
+"fente-statique.conseil.1": {
+"texte": "Descendez à la verticale.",
+"s": 1.76,
+"tete": 0.02,
+"f": "descendez-a-la-verticale-d409ef1.mp3"
+},
+"fente-statique.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"fente-statique.phase.remonter": {
+"texte": "Remontez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "remontez-87f404b.mp3",
+"autres": [
+{
+"s": 0.95,
+"tete": 0.02,
+"f": "remontez-a375503.mp3"
+},
+{
+"s": 0.9,
+"tete": 0.02,
+"f": "remontez-7ba5cb3.mp3"
+}
+]
+},
+"fente-statique.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"patineuse.nom": {
+"texte": "Pas de patineur",
+"s": 1.06,
+"tete": 0.02,
+"f": "pas-de-patineur-31860fb.mp3"
+},
+"patineuse.position": {
+"texte": "Debout, genoux souples, buste un peu penché.",
+"s": 3.78,
+"tete": 0.41,
+"f": "debout-genoux-souples-buste-un-peu-p-72a215c.mp3"
+},
+"patineuse.action": {
+"texte": "Glissez loin d’un côté, l’autre pied passe derrière, puis changez.",
+"s": 5.06,
+"tete": 0.35,
+"f": "glissez-loin-dun-cote-lautre-pied-pa-029b21d.mp3"
+},
+"patineuse.conseil.0": {
+"texte": "Restez bas sur les jambes.",
+"s": 1.79,
+"tete": 0.02,
+"f": "restez-bas-sur-les-jambes-a111845.mp3"
+},
+"patineuse.conseil.1": {
+"texte": "Le genou reste au-dessus du pied.",
+"s": 2.15,
+"tete": 0.02,
+"f": "le-genou-reste-au-dessus-du-pied-736b96e.mp3"
+},
+"patineuse.phase.glisser-d": {
+"texte": "Glissez.",
+"s": 0.72,
+"tete": 0.02,
+"f": "glissez-9aceaff.mp3"
+},
+"charniere.nom": {
+"texte": "Buste penché, dos plat",
+"s": 1.98,
+"tete": 0.02,
+"f": "buste-penche-dos-plat-865772f.mp3"
+},
+"charniere.position": {
+"texte": "Debout, pieds sous les hanches, genoux souples.",
+"s": 4.19,
+"tete": 0.78,
+"f": "debout-pieds-sous-les-hanches-genoux-111e543.mp3"
+},
+"charniere.action": {
+"texte": "Reculez les hanches, buste penché, dos plat, puis remontez en soufflant.",
+"s": 5.52,
+"tete": 0.41,
+"f": "reculez-les-hanches-buste-penche-dos-5ae917e.mp3"
+},
+"charniere.conseil.0": {
+"texte": "Les hanches partent vers l’arrière.",
+"s": 2.24,
+"tete": 0.02,
+"f": "les-hanches-partent-vers-larriere-5e3d464.mp3"
+},
+"charniere.conseil.1": {
+"texte": "Serrez les fessiers en haut.",
+"s": 1.87,
+"tete": 0.02,
+"f": "serrez-les-fessiers-en-haut-c94c433.mp3"
+},
+"charniere.phase.pencher": {
+"texte": "Penchez.",
+"s": 0.63,
+"tete": 0.02,
+"f": "penchez-070df1d.mp3"
+},
+"charniere.phase.remonter": {
+"texte": "Remontez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "remontez-87f404b.mp3",
+"autres": [
+{
+"s": 0.95,
+"tete": 0.02,
+"f": "remontez-a375503.mp3"
+},
+{
+"s": 0.9,
+"tete": 0.02,
+"f": "remontez-7ba5cb3.mp3"
+}
+]
+},
+"charniere.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"charniere.avec.elastique": {
+"texte": "Passez l’élastique sous vos pieds, une extrémité dans chaque main.",
+"s": 4.62,
+"tete": 0.53,
+"f": "passez-lelastique-sous-vos-pieds-une-cfb2e27.mp3"
+},
+"charniere-une-jambe.nom": {
+"texte": "Balance sur une jambe",
+"s": 1.49,
+"tete": 0.02,
+"f": "balance-sur-une-jambe-1e28455.mp3"
+},
+"charniere-une-jambe.position": {
+"texte": "Debout sur une jambe, genou souple.",
+"s": 2.55,
+"tete": 0.02,
+"f": "debout-sur-une-jambe-genou-souple-060c4c3.mp3"
+},
+"charniere-une-jambe.action": {
+"texte": "Penchez le buste pendant que l’autre jambe s’allonge derrière, puis remontez.",
+"s": 5.47,
+"tete": 0.69,
+"f": "penchez-le-buste-pendant-que-lautre-465b935.mp3"
+},
+"charniere-une-jambe.conseil.0": {
+"texte": "Le bassin reste face au sol.",
+"s": 1.99,
+"tete": 0.02,
+"f": "le-bassin-reste-face-au-sol-dfdedeb.mp3"
+},
+"charniere-une-jambe.conseil.1": {
+"texte": "Fixez un point au sol.",
+"s": 1.62,
+"tete": 0.02,
+"f": "fixez-un-point-au-sol-81b5bf3.mp3"
+},
+"charniere-une-jambe.phase.pencher": {
+"texte": "Penchez.",
+"s": 0.63,
+"tete": 0.02,
+"f": "penchez-070df1d.mp3"
+},
+"charniere-une-jambe.phase.remonter": {
+"texte": "Remontez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "remontez-87f404b.mp3",
+"autres": [
+{
+"s": 0.95,
+"tete": 0.02,
+"f": "remontez-a375503.mp3"
+},
+{
+"s": 0.9,
+"tete": 0.02,
+"f": "remontez-7ba5cb3.mp3"
+}
+]
+},
+"charniere-une-jambe.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"pont.nom": {
+"texte": "Pont",
+"s": 0.39,
+"tete": 0.02,
+"f": "pont-7c8c625.mp3"
+},
+"pont.position": {
+"texte": "Sur le dos, genoux pliés, pieds à plat.",
+"s": 3.77,
+"tete": 0.42,
+"f": "sur-le-dos-genoux-plies-pieds-a-plat-470094a.mp3"
+},
+"pont.action": {
+"texte": "Montez le bassin en soufflant, tenez, puis déroulez le dos au sol.",
+"s": 5.08,
+"tete": 0.4,
+"f": "montez-le-bassin-en-soufflant-tenez-20b3296.mp3"
+},
+"pont.conseil.0": {
+"texte": "Poussez dans les talons.",
+"s": 1.38,
+"tete": 0.02,
+"f": "poussez-dans-les-talons-79c4ff1.mp3"
+},
+"pont.conseil.1": {
+"texte": "Serrez les fessiers sans cambrer.",
+"s": 2.02,
+"tete": 0.02,
+"f": "serrez-les-fessiers-sans-cambrer-56e0b54.mp3"
+},
+"pont.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"pont.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"pont.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"pont.avec.elastique": {
+"texte": "Placez l’élastique autour des cuisses, au-dessus des genoux.",
+"s": 4.27,
+"tete": 0.53,
+"f": "placez-lelastique-autour-des-cuisses-b16a49c.mp3"
+},
+"pont-marche.nom": {
+"texte": "Pont, un pied levé",
+"s": 1.75,
+"tete": 0.02,
+"f": "pont-un-pied-leve-9ac0604.mp3"
+},
+"pont-marche.position": {
+"texte": "En pont, bassin haut.",
+"s": 1.77,
+"tete": 0.02,
+"f": "en-pont-bassin-haut-0d8b2b1.mp3"
+},
+"pont-marche.action": {
+"texte": "Décollez un pied, genou à angle droit, reposez, puis l’autre.",
+"s": 5.44,
+"tete": 0.31,
+"f": "decollez-un-pied-genou-a-angle-droit-7105a68.mp3"
+},
+"pont-marche.conseil.0": {
+"texte": "Le bassin ne descend pas.",
+"s": 1.6,
+"tete": 0.02,
+"f": "le-bassin-ne-descend-pas-931d783.mp3"
+},
+"pont-marche.conseil.1": {
+"texte": "Les deux hanches restent au même niveau.",
+"s": 2.69,
+"tete": 0.36,
+"f": "les-deux-hanches-restent-au-meme-niv-3a17412.mp3"
+},
+"pont-marche.phase.lever-d": {
+"texte": "Levez.",
+"s": 0.76,
+"tete": 0.02,
+"f": "levez-7fd00a9.mp3",
+"autres": [
+{
+"s": 0.7,
+"tete": 0.02,
+"f": "levez-547be28.mp3"
+},
+{
+"s": 0.65,
+"tete": 0.02,
+"f": "levez-2c373bf.mp3"
+}
+]
+},
+"pont-marche.phase.poser-d": {
+"texte": "Posez.",
+"s": 0.53,
+"tete": 0.02,
+"f": "posez-9b0390f.mp3"
+},
+"pont-une-jambe.nom": {
+"texte": "Pont sur une jambe",
+"s": 1.25,
+"tete": 0.02,
+"f": "pont-sur-une-jambe-c7e1dfa.mp3"
+},
+"pont-une-jambe.position": {
+"texte": "Sur le dos, un pied au sol, près du bassin, l’autre jambe tendue.",
+"s": 5.62,
+"tete": 0.41,
+"f": "sur-le-dos-un-pied-au-sol-pres-du-ba-99325b9.mp3"
+},
+"pont-une-jambe.action": {
+"texte": "Montez le bassin en soufflant, tenez, redescendez sans vous reposer.",
+"s": 5.61,
+"tete": 0.78,
+"f": "montez-le-bassin-en-soufflant-tenez-b8b2d04.mp3"
+},
+"pont-une-jambe.conseil.0": {
+"texte": "Poussez fort dans le talon.",
+"s": 1.7,
+"tete": 0.02,
+"f": "poussez-fort-dans-le-talon-1ac629b.mp3"
+},
+"pont-une-jambe.conseil.1": {
+"texte": "Gardez les hanches de niveau.",
+"s": 1.79,
+"tete": 0.02,
+"f": "gardez-les-hanches-de-niveau-1b3dcbf.mp3"
+},
+"pont-une-jambe.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"pont-une-jambe.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"coquillage.nom": {
+"texte": "Coquillage",
+"s": 0.83,
+"tete": 0.02,
+"f": "coquillage-97edc18.mp3"
+},
+"coquillage.position": {
+"texte": "Sur le côté, genoux pliés, pieds au sol, tête sur le bras.",
+"s": 5.57,
+"tete": 0.53,
+"f": "sur-le-cote-genoux-plies-pieds-au-so-26a1811.mp3"
+},
+"coquillage.action": {
+"texte": "Ouvrez le genou du dessus en gardant les pieds joints, refermez lentement.",
+"s": 5.63,
+"tete": 0.55,
+"f": "ouvrez-le-genou-du-dessus-en-gardant-c4f22b0.mp3"
+},
+"coquillage.conseil.0": {
+"texte": "Le bassin ne roule pas en arrière.",
+"s": 2.16,
+"tete": 0.02,
+"f": "le-bassin-ne-roule-pas-en-arriere-e939cc0.mp3"
+},
+"coquillage.conseil.1": {
+"texte": "Refermez plus lentement que vous n’ouvrez.",
+"s": 2.92,
+"tete": 0.42,
+"f": "refermez-plus-lentement-que-vous-nou-19262bb.mp3"
+},
+"coquillage.phase.ouvrir": {
+"texte": "Ouvrez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "ouvrez-fdfdc15.mp3"
+},
+"coquillage.phase.refermer": {
+"texte": "Refermez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "refermez-2792fbc.mp3"
+},
+"coquillage.avec.elastique": {
+"texte": "Placez l’élastique autour des cuisses, au-dessus des genoux.",
+"s": 4.27,
+"tete": 0.53,
+"f": "placez-lelastique-autour-des-cuisses-b16a49c.mp3"
+},
+"jambe-cote.nom": {
+"texte": "Jambe levée, sur le côté",
+"s": 2.01,
+"tete": 0.02,
+"f": "jambe-levee-sur-le-cote-f49343d.mp3"
+},
+"jambe-cote.position": {
+"texte": "Sur le côté, jambe du dessus longue, pied fléchi.",
+"s": 4.14,
+"tete": 0.54,
+"f": "sur-le-cote-jambe-du-dessus-longue-p-4c6938b.mp3"
+},
+"jambe-cote.action": {
+"texte": "Levez la jambe en soufflant, redescendez sans la poser.",
+"s": 4.59,
+"tete": 0.69,
+"f": "levez-la-jambe-en-soufflant-redescen-9d342a5.mp3"
+},
+"jambe-cote.conseil.0": {
+"texte": "Le talon mène, pas les orteils.",
+"s": 2.19,
+"tete": 0.02,
+"f": "le-talon-mene-pas-les-orteils-a760c99.mp3"
+},
+"jambe-cote.conseil.1": {
+"texte": "La taille reste longue.",
+"s": 1.56,
+"tete": 0.02,
+"f": "la-taille-reste-longue-214e164.mp3"
+},
+"jambe-cote.phase.lever": {
+"texte": "Levez.",
+"s": 0.76,
+"tete": 0.02,
+"f": "levez-7fd00a9.mp3",
+"autres": [
+{
+"s": 0.7,
+"tete": 0.02,
+"f": "levez-547be28.mp3"
+},
+{
+"s": 0.65,
+"tete": 0.02,
+"f": "levez-2c373bf.mp3"
+}
+]
+},
+"jambe-cote.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"jambe-cote.avec.elastique": {
+"texte": "Placez l’élastique autour des cuisses, au-dessus des genoux.",
+"s": 4.27,
+"tete": 0.53,
+"f": "placez-lelastique-autour-des-cuisses-b16a49c.mp3"
+},
+"talon-ciel.nom": {
+"texte": "Talon vers le ciel",
+"s": 1.29,
+"tete": 0.02,
+"f": "talon-vers-le-ciel-207c1e2.mp3"
+},
+"talon-ciel.position": {
+"texte": "À quatre pattes, sur les avant-bras.",
+"s": 2.98,
+"tete": 0.53,
+"f": "a-quatre-pattes-sur-les-avant-bras-6248427.mp3"
+},
+"talon-ciel.action": {
+"texte": "Poussez un talon vers le ciel en soufflant, redescendez sans poser.",
+"s": 5.26,
+"tete": 0.5,
+"f": "poussez-un-talon-vers-le-ciel-en-sou-b458770.mp3"
+},
+"talon-ciel.conseil.0": {
+"texte": "Le bas du dos ne se creuse pas.",
+"s": 1.93,
+"tete": 0.02,
+"f": "le-bas-du-dos-ne-se-creuse-pas-53a696d.mp3"
+},
+"talon-ciel.conseil.1": {
+"texte": "Poussez le plafond avec le talon.",
+"s": 1.97,
+"tete": 0.02,
+"f": "poussez-le-plafond-avec-le-talon-88b9cfe.mp3"
+},
+"talon-ciel.phase.pousser": {
+"texte": "Poussez.",
+"s": 0.67,
+"tete": 0.02,
+"f": "poussez-14426cb.mp3",
+"autres": [
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "poussez-540e91e.mp3"
+},
+{
+"s": 0.69,
+"tete": 0.02,
+"f": "poussez-e9059f4.mp3"
+}
+]
+},
+"talon-ciel.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"talon-ciel.avec.elastique": {
+"texte": "Placez l’élastique autour des cuisses, au-dessus des genoux.",
+"s": 4.27,
+"tete": 0.53,
+"f": "placez-lelastique-autour-des-cuisses-b16a49c.mp3"
+},
+"pompe-scapulaire.nom": {
+"texte": "Omoplates en planche",
+"s": 1.42,
+"tete": 0.02,
+"f": "omoplates-en-planche-dbe9e17.mp3"
+},
+"pompe-scapulaire.position": {
+"texte": "En planche, bras tendus.",
+"s": 1.8,
+"tete": 0.02,
+"f": "en-planche-bras-tendus-15928f4.mp3"
+},
+"pompe-scapulaire.action": {
+"texte": "Sans plier les coudes, laissez descendre la poitrine, puis repoussez le sol.",
+"s": 5.94,
+"tete": 0.54,
+"f": "sans-plier-les-coudes-laissez-descen-e9f2a72.mp3"
+},
+"pompe-scapulaire.conseil.0": {
+"texte": "Les coudes restent tendus.",
+"s": 1.72,
+"tete": 0.02,
+"f": "les-coudes-restent-tendus-ff6aeb6.mp3"
+},
+"pompe-scapulaire.conseil.1": {
+"texte": "Seules les omoplates bougent.",
+"s": 2.06,
+"tete": 0.02,
+"f": "seules-les-omoplates-bougent-56a9c23.mp3"
+},
+"pompe-scapulaire.phase.serrer": {
+"texte": "Serrez.",
+"s": 0.64,
+"tete": 0.02,
+"f": "serrez-e4b8d0e.mp3"
+},
+"pompe-scapulaire.phase.pousser": {
+"texte": "Poussez.",
+"s": 0.67,
+"tete": 0.02,
+"f": "poussez-14426cb.mp3",
+"autres": [
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "poussez-540e91e.mp3"
+},
+{
+"s": 0.69,
+"tete": 0.02,
+"f": "poussez-e9059f4.mp3"
+}
+]
+},
+"pompe-genoux.nom": {
+"texte": "Pompe sur les genoux",
+"s": 1.42,
+"tete": 0.02,
+"f": "pompe-sur-les-genoux-9bc6ff7.mp3"
+},
+"pompe-genoux.position": {
+"texte": "Mains un peu plus larges que les épaules, genoux et pieds au sol.",
+"s": 4.74,
+"tete": 0.36,
+"f": "mains-un-peu-plus-larges-que-les-epa-33dbf24.mp3"
+},
+"pompe-genoux.action": {
+"texte": "Descendez la poitrine en inspirant, repoussez le sol en soufflant.",
+"s": 5.1,
+"tete": 0.43,
+"f": "descendez-la-poitrine-en-inspirant-r-0d08ea2.mp3"
+},
+"pompe-genoux.conseil.0": {
+"texte": "Le corps descend d’un seul bloc.",
+"s": 2.27,
+"tete": 0.02,
+"f": "le-corps-descend-dun-seul-bloc-f6cc62a.mp3"
+},
+"pompe-genoux.conseil.1": {
+"texte": "Coudes en biais, pas en croix.",
+"s": 2.12,
+"tete": 0.02,
+"f": "coudes-en-biais-pas-en-croix-d2dbb71.mp3"
+},
+"pompe-genoux.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"pompe-genoux.phase.pousser": {
+"texte": "Poussez.",
+"s": 0.67,
+"tete": 0.02,
+"f": "poussez-14426cb.mp3",
+"autres": [
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "poussez-540e91e.mp3"
+},
+{
+"s": 0.69,
+"tete": 0.02,
+"f": "poussez-e9059f4.mp3"
+}
+]
+},
+"pompe-descente.nom": {
+"texte": "Pompe, descente lente",
+"s": 1.81,
+"tete": 0.02,
+"f": "pompe-descente-lente-a7704c6.mp3"
+},
+"pompe-descente.position": {
+"texte": "En planche, bras tendus, mains un peu larges.",
+"s": 4.13,
+"tete": 0.61,
+"f": "en-planche-bras-tendus-mains-un-peu-07c597c.mp3"
+},
+"pompe-descente.action": {
+"texte": "Descendez en quatre temps, posez les genoux, et repoussez le sol.",
+"s": 4.99,
+"tete": 0.39,
+"f": "descendez-en-quatre-temps-posez-les-fac10db.mp3"
+},
+"pompe-descente.conseil.0": {
+"texte": "Freinez toute la descente.",
+"s": 1.64,
+"tete": 0.02,
+"f": "freinez-toute-la-descente-2b193f6.mp3"
+},
+"pompe-descente.conseil.1": {
+"texte": "Gardez le ventre ferme.",
+"s": 1.63,
+"tete": 0.02,
+"f": "gardez-le-ventre-ferme-df5b833.mp3"
+},
+"pompe-descente.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"pompe-descente.phase.pousser": {
+"texte": "Poussez.",
+"s": 0.67,
+"tete": 0.02,
+"f": "poussez-14426cb.mp3",
+"autres": [
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "poussez-540e91e.mp3"
+},
+{
+"s": 0.69,
+"tete": 0.02,
+"f": "poussez-e9059f4.mp3"
+}
+]
+},
+"pompe.nom": {
+"texte": "Pompe",
+"s": 0.51,
+"tete": 0.02,
+"f": "pompe-ac68803.mp3"
+},
+"pompe.position": {
+"texte": "En planche, bras tendus, mains un peu larges.",
+"s": 4.13,
+"tete": 0.61,
+"f": "en-planche-bras-tendus-mains-un-peu-07c597c.mp3"
+},
+"pompe.action": {
+"texte": "Descendez la poitrine en inspirant, repoussez le sol en soufflant.",
+"s": 5.1,
+"tete": 0.43,
+"f": "descendez-la-poitrine-en-inspirant-r-0d08ea2.mp3"
+},
+"pompe.conseil.0": {
+"texte": "Le corps reste droit comme une planche.",
+"s": 2.97,
+"tete": 0.41,
+"f": "le-corps-reste-droit-comme-une-planc-1673fca.mp3"
+},
+"pompe.conseil.1": {
+"texte": "Posez les genoux si la forme se perd.",
+"s": 2.68,
+"tete": 0.39,
+"f": "posez-les-genoux-si-la-forme-se-perd-f3a07fb.mp3"
+},
+"pompe.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"pompe.phase.pousser": {
+"texte": "Poussez.",
+"s": 0.67,
+"tete": 0.02,
+"f": "poussez-14426cb.mp3",
+"autres": [
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "poussez-540e91e.mp3"
+},
+{
+"s": 0.69,
+"tete": 0.02,
+"f": "poussez-e9059f4.mp3"
+}
+]
+},
+"chien-planche.nom": {
+"texte": "Du chien à la planche",
+"s": 1.56,
+"tete": 0.02,
+"f": "du-chien-a-la-planche-71fb1e3.mp3"
+},
+"chien-planche.position": {
+"texte": "Mains et pieds au sol, bassin haut.",
+"s": 2.64,
+"tete": 0.02,
+"f": "mains-et-pieds-au-sol-bassin-haut-3366a7e.mp3"
+},
+"chien-planche.action": {
+"texte": "Avancez les épaules jusqu’à la planche, puis reculez le bassin en soufflant.",
+"s": 5.42,
+"tete": 0.38,
+"f": "avancez-les-epaules-jusqua-la-planch-9d7d84c.mp3"
+},
+"chien-planche.conseil.0": {
+"texte": "Repoussez toujours le sol.",
+"s": 1.85,
+"tete": 0.02,
+"f": "repoussez-toujours-le-sol-3ebabb5.mp3"
+},
+"chien-planche.conseil.1": {
+"texte": "Pliez un peu les genoux en arrière.",
+"s": 2.16,
+"tete": 0.02,
+"f": "pliez-un-peu-les-genoux-en-arriere-38c6297.mp3"
+},
+"chien-planche.phase.avancer": {
+"texte": "Avancez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "avancez-50d6446.mp3"
+},
+"chien-planche.phase.reculer": {
+"texte": "Reculez.",
+"s": 0.83,
+"tete": 0.02,
+"f": "reculez-0a4b2aa.mp3"
+},
+"dips-sol.nom": {
+"texte": "Flexion des bras, au sol",
+"s": 2.0,
+"tete": 0.02,
+"f": "flexion-des-bras-au-sol-6890eb1.mp3"
+},
+"dips-sol.position": {
+"texte": "En position assise, mains derrière vous, doigts vers les pieds, bassin décollé.",
+"s": 6.21,
+"tete": 0.61,
+"f": "en-position-assise-mains-derriere-vo-14b34a0.mp3"
+},
+"dips-sol.action": {
+"texte": "Pliez les coudes vers l’arrière, puis tendez les bras en soufflant.",
+"s": 4.95,
+"tete": 0.54,
+"f": "pliez-les-coudes-vers-larriere-puis-0d6dafb.mp3"
+},
+"dips-sol.conseil.0": {
+"texte": "Les coudes restent parallèles.",
+"s": 1.78,
+"tete": 0.02,
+"f": "les-coudes-restent-paralleles-d89dea1.mp3"
+},
+"dips-sol.conseil.1": {
+"texte": "Épaules loin des oreilles.",
+"s": 1.83,
+"tete": 0.02,
+"f": "epaules-loin-des-oreilles-8716dc5.mp3"
+},
+"dips-sol.phase.plier": {
+"texte": "Pliez.",
+"s": 0.69,
+"tete": 0.02,
+"f": "pliez-eccdec3.mp3"
+},
+"dips-sol.phase.pousser": {
+"texte": "Poussez.",
+"s": 0.67,
+"tete": 0.02,
+"f": "poussez-14426cb.mp3",
+"autres": [
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "poussez-540e91e.mp3"
+},
+{
+"s": 0.69,
+"tete": 0.02,
+"f": "poussez-e9059f4.mp3"
+}
+]
+},
+"cercles-bras.nom": {
+"texte": "Petits cercles de bras",
+"s": 1.52,
+"tete": 0.02,
+"f": "petits-cercles-de-bras-7c65716.mp3"
+},
+"cercles-bras.position": {
+"texte": "Debout, bras en croix, à hauteur d’épaules.",
+"s": 3.96,
+"tete": 0.69,
+"f": "debout-bras-en-croix-a-hauteur-depau-352cbe1.mp3"
+},
+"cercles-bras.action": {
+"texte": "Dessinez de petits cercles, réguliers, sans baisser les bras.",
+"s": 4.92,
+"tete": 0.61,
+"f": "dessinez-de-petits-cercles-reguliers-4717527.mp3"
+},
+"cercles-bras.conseil.0": {
+"texte": "Les épaules restent basses.",
+"s": 1.73,
+"tete": 0.02,
+"f": "les-epaules-restent-basses-38ac85d.mp3"
+},
+"cercles-bras.conseil.1": {
+"texte": "Allongez les bras jusqu’au bout des doigts.",
+"s": 3.0,
+"tete": 0.55,
+"f": "allongez-les-bras-jusquau-bout-des-d-679e8a9.mp3"
+},
+"cercles-bras.phase.tourner": {
+"texte": "Tournez.",
+"s": 0.62,
+"tete": 0.02,
+"f": "tournez-fda9547.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "tournez-a50aca6.mp3"
+},
+{
+"s": 0.6,
+"tete": 0.02,
+"f": "tournez-b2a5481.mp3"
+}
+]
+},
+"cercles-bras.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"tirage-elastique.nom": {
+"texte": "Tirage à l’élastique",
+"s": 1.54,
+"tete": 0.02,
+"f": "tirage-a-lelastique-8f96483.mp3"
+},
+"tirage-elastique.position": {
+"texte": "Asseyez-vous, jambes longues, dos droit.",
+"s": 3.58,
+"tete": 0.53,
+"f": "asseyez-vous-jambes-longues-dos-droi-fe29079.mp3"
+},
+"tirage-elastique.action": {
+"texte": "Tirez les coudes en arrière en soufflant, revenez en trois temps.",
+"s": 4.95,
+"tete": 0.69,
+"f": "tirez-les-coudes-en-arriere-en-souff-538d690.mp3"
+},
+"tirage-elastique.conseil.0": {
+"texte": "Le dos reste vertical, sans se pencher.",
+"s": 3.09,
+"tete": 0.34,
+"f": "le-dos-reste-vertical-sans-se-penche-5020d7a.mp3"
+},
+"tirage-elastique.conseil.1": {
+"texte": "Les omoplates se rapprochent d’abord.",
+"s": 2.8,
+"tete": 0.5,
+"f": "les-omoplates-se-rapprochent-dabord-06a9314.mp3"
+},
+"tirage-elastique.phase.tirer": {
+"texte": "Tirez.",
+"s": 0.6,
+"tete": 0.02,
+"f": "tirez-e0148e3.mp3"
+},
+"tirage-elastique.phase.revenir": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"tirage-elastique.avec.elastique": {
+"texte": "Passez l’élastique sous vos pieds, une extrémité dans chaque main.",
+"s": 4.62,
+"tete": 0.53,
+"f": "passez-lelastique-sous-vos-pieds-une-cfb2e27.mp3"
+},
+"flechette.nom": {
+"texte": "Buste décollé",
+"s": 1.34,
+"tete": 0.02,
+"f": "buste-decolle-2b033a3.mp3"
+},
+"flechette.position": {
+"texte": "Sur le ventre, pieds au sol, bras le long du corps.",
+"s": 4.02,
+"tete": 0.41,
+"f": "sur-le-ventre-pieds-au-sol-bras-le-l-d4a7dd1.mp3"
+},
+"flechette.action": {
+"texte": "Décollez la poitrine, bras tendus vers les pieds, tenez, et reposez.",
+"s": 5.39,
+"tete": 0.53,
+"f": "decollez-la-poitrine-bras-tendus-ver-7fe1a96.mp3"
+},
+"flechette.conseil.0": {
+"texte": "Allongez-vous, ne montez pas trop haut.",
+"s": 3.25,
+"tete": 0.5,
+"f": "allongez-vous-ne-montez-pas-trop-hau-f781d23.mp3"
+},
+"flechette.conseil.1": {
+"texte": "Regard vers le sol.",
+"s": 1.35,
+"tete": 0.02,
+"f": "regard-vers-le-sol-a557ec2.mp3"
+},
+"flechette.phase.lever": {
+"texte": "Levez.",
+"s": 0.76,
+"tete": 0.02,
+"f": "levez-7fd00a9.mp3",
+"autres": [
+{
+"s": 0.7,
+"tete": 0.02,
+"f": "levez-547be28.mp3"
+},
+{
+"s": 0.65,
+"tete": 0.02,
+"f": "levez-2c373bf.mp3"
+}
+]
+},
+"flechette.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"flechette.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"superman.nom": {
+"texte": "Bras et jambes levés",
+"s": 1.68,
+"tete": 0.02,
+"f": "bras-et-jambes-leves-daaffc3.mp3"
+},
+"superman.position": {
+"texte": "Sur le ventre, pieds au sol, bras tendus devant.",
+"s": 3.88,
+"tete": 0.34,
+"f": "sur-le-ventre-pieds-au-sol-bras-tend-2a75eca.mp3"
+},
+"superman.action": {
+"texte": "Décollez bras et jambes ensemble, tenez en soufflant, puis reposez tout.",
+"s": 5.54,
+"tete": 0.42,
+"f": "decollez-bras-et-jambes-ensemble-ten-b03c086.mp3"
+},
+"superman.conseil.0": {
+"texte": "Cherchez la longueur, pas la hauteur.",
+"s": 3.11,
+"tete": 0.5,
+"f": "cherchez-la-longueur-pas-la-hauteur-0f43b2b.mp3"
+},
+"superman.conseil.1": {
+"texte": "Les fessiers aident le dos.",
+"s": 1.7,
+"tete": 0.02,
+"f": "les-fessiers-aident-le-dos-62b34f1.mp3"
+},
+"superman.phase.lever": {
+"texte": "Levez.",
+"s": 0.76,
+"tete": 0.02,
+"f": "levez-7fd00a9.mp3",
+"autres": [
+{
+"s": 0.7,
+"tete": 0.02,
+"f": "levez-547be28.mp3"
+},
+{
+"s": 0.65,
+"tete": 0.02,
+"f": "levez-2c373bf.mp3"
+}
+]
+},
+"superman.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"superman.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"nageur.nom": {
+"texte": "La nage",
+"s": 0.84,
+"tete": 0.02,
+"f": "la-nage-7fdf5f4.mp3"
+},
+"nageur.position": {
+"texte": "Sur le ventre, bras devant, mains et pieds décollés du sol.",
+"s": 4.84,
+"tete": 0.37,
+"f": "sur-le-ventre-bras-devant-mains-et-p-ed5f9c6.mp3"
+},
+"nageur.action": {
+"texte": "Battez bras et jambes opposés, comme en nageant, en respirant.",
+"s": 4.83,
+"tete": 0.44,
+"f": "battez-bras-et-jambes-opposes-comme-0fb9036.mp3"
+},
+"nageur.conseil.0": {
+"texte": "Le buste ne roule pas.",
+"s": 1.41,
+"tete": 0.02,
+"f": "le-buste-ne-roule-pas-b124078.mp3"
+},
+"nageur.conseil.1": {
+"texte": "Petits battements réguliers.",
+"s": 1.75,
+"tete": 0.02,
+"f": "petits-battements-reguliers-d65844b.mp3"
+},
+"ange-ventre.nom": {
+"texte": "L’ange, sur le ventre",
+"s": 1.48,
+"tete": 0.02,
+"f": "lange-sur-le-ventre-874765e.mp3"
+},
+"ange-ventre.position": {
+"texte": "Sur le ventre, pieds au sol, bras devant, mains décollées.",
+"s": 4.79,
+"tete": 0.61,
+"f": "sur-le-ventre-pieds-au-sol-bras-deva-7f69169.mp3"
+},
+"ange-ventre.action": {
+"texte": "Ramenez les bras par les côtés jusqu’aux hanches, puis repartez devant.",
+"s": 5.18,
+"tete": 0.36,
+"f": "ramenez-les-bras-par-les-cotes-jusqu-7e2d747.mp3"
+},
+"ange-ventre.conseil.0": {
+"texte": "Les mains ne touchent jamais le sol.",
+"s": 2.88,
+"tete": 0.54,
+"f": "les-mains-ne-touchent-jamais-le-sol-9681146.mp3"
+},
+"ange-ventre.conseil.1": {
+"texte": "Le front reste près du tapis.",
+"s": 2.06,
+"tete": 0.02,
+"f": "le-front-reste-pres-du-tapis-ac64483.mp3"
+},
+"ange-ventre.phase.ouvrir": {
+"texte": "Ouvrez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "ouvrez-fdfdc15.mp3"
+},
+"ange-ventre.phase.revenir": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"chien-tete-bas.nom": {
+"texte": "Chien tête en bas",
+"s": 1.2,
+"tete": 0.02,
+"f": "chien-tete-en-bas-928888a.mp3"
+},
+"chien-tete-bas.position": {
+"texte": "Mains et pieds au sol, bassin haut.",
+"s": 2.64,
+"tete": 0.02,
+"f": "mains-et-pieds-au-sol-bassin-haut-3366a7e.mp3"
+},
+"chien-tete-bas.action": {
+"texte": "Repoussez le sol, allongez le dos, et laissez descendre les talons.",
+"s": 5.27,
+"tete": 0.37,
+"f": "repoussez-le-sol-allongez-le-dos-et-f8f6f67.mp3"
+},
+"chien-tete-bas.conseil.0": {
+"texte": "Le dos long passe avant les jambes tendues.",
+"s": 3.13,
+"tete": 0.6,
+"f": "le-dos-long-passe-avant-les-jambes-t-dc7ab03.mp3"
+},
+"chien-tete-bas.conseil.1": {
+"texte": "Relâchez la nuque.",
+"s": 1.27,
+"tete": 0.02,
+"f": "relachez-la-nuque-f668af7.mp3"
+},
+"chien-tete-bas.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"enfant.nom": {
+"texte": "Posture de l’enfant",
+"s": 1.35,
+"tete": 0.02,
+"f": "posture-de-lenfant-ecf000c.mp3"
+},
+"enfant.position": {
+"texte": "Asseyez-vous sur les talons, buste allongé devant, front au sol.",
+"s": 5.04,
+"tete": 0.5,
+"f": "asseyez-vous-sur-les-talons-buste-al-529b28b.mp3"
+},
+"enfant.action": {
+"texte": "Respirez dans le dos, et laissez-le s’élargir.",
+"s": 3.58,
+"tete": 0.32,
+"f": "respirez-dans-le-dos-et-laissez-le-s-461515f.mp3"
+},
+"enfant.conseil.0": {
+"texte": "Le bassin descend vers les talons.",
+"s": 2.1,
+"tete": 0.02,
+"f": "le-bassin-descend-vers-les-talons-953a3ef.mp3"
+},
+"enfant.conseil.1": {
+"texte": "Relâchez les épaules.",
+"s": 1.45,
+"tete": 0.02,
+"f": "relachez-les-epaules-6f85090.mp3"
+},
+"enfant.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"fente-basse.nom": {
+"texte": "Fente basse",
+"s": 1.09,
+"tete": 0.02,
+"f": "fente-basse-801e58f.mp3"
+},
+"fente-basse.position": {
+"texte": "Un pied devant, l’autre genou au sol, loin derrière.",
+"s": 4.89,
+"tete": 0.69,
+"f": "un-pied-devant-lautre-genou-au-sol-l-2fb6568.mp3"
+},
+"fente-basse.action": {
+"texte": "Avancez le bassin, levez les bras, et respirez dans l’avant de la hanche.",
+"s": 5.54,
+"tete": 0.36,
+"f": "avancez-le-bassin-levez-les-bras-et-85adfbe.mp3"
+},
+"fente-basse.conseil.0": {
+"texte": "Serrez le fessier de la jambe arrière.",
+"s": 2.84,
+"tete": 0.38,
+"f": "serrez-le-fessier-de-la-jambe-arrier-a50cc45.mp3"
+},
+"fente-basse.conseil.1": {
+"texte": "Ne creusez pas le bas du dos.",
+"s": 1.81,
+"tete": 0.02,
+"f": "ne-creusez-pas-le-bas-du-dos-2990b21.mp3"
+},
+"fente-basse.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"demi-ecart.nom": {
+"texte": "Demi grand écart",
+"s": 1.35,
+"tete": 0.02,
+"f": "demi-grand-ecart-20c2dde.mp3"
+},
+"demi-ecart.position": {
+"texte": "Un genou au sol, l’autre jambe tendue devant, pointe vers le haut.",
+"s": 5.52,
+"tete": 0.69,
+"f": "un-genou-au-sol-lautre-jambe-tendue-9bd5c86.mp3"
+},
+"demi-ecart.action": {
+"texte": "Penchez-vous depuis les hanches, dos long, et respirez.",
+"s": 4.31,
+"tete": 0.42,
+"f": "penchez-vous-depuis-les-hanches-dos-d754b9c.mp3"
+},
+"demi-ecart.conseil.0": {
+"texte": "Reculez le bassin.",
+"s": 1.28,
+"tete": 0.02,
+"f": "reculez-le-bassin-eb695a1.mp3"
+},
+"demi-ecart.conseil.1": {
+"texte": "La poitrine avance, le dos reste long.",
+"s": 3.36,
+"tete": 0.49,
+"f": "la-poitrine-avance-le-dos-reste-long-d2f7670.mp3"
+},
+"demi-ecart.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"pince-assise.nom": {
+"texte": "Pince assise",
+"s": 1.07,
+"tete": 0.02,
+"f": "pince-assise-deeea56.mp3"
+},
+"pince-assise.position": {
+"texte": "Asseyez-vous, jambes tendues, dos droit.",
+"s": 3.65,
+"tete": 0.61,
+"f": "asseyez-vous-jambes-tendues-dos-droi-825bc3b.mp3"
+},
+"pince-assise.action": {
+"texte": "Penchez-vous depuis les hanches, et relâchez un peu plus à chaque souffle.",
+"s": 5.44,
+"tete": 0.55,
+"f": "penchez-vous-depuis-les-hanches-et-r-9026fa7.mp3"
+},
+"pince-assise.conseil.0": {
+"texte": "Le bassin bascule en premier.",
+"s": 1.96,
+"tete": 0.02,
+"f": "le-bassin-bascule-en-premier-1518919.mp3"
+},
+"pince-assise.conseil.1": {
+"texte": "Pliez les genoux si le dos s’arrondit.",
+"s": 3.09,
+"tete": 0.5,
+"f": "pliez-les-genoux-si-le-dos-sarrondit-8eb5834.mp3"
+},
+"pince-assise.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"papillon.nom": {
+"texte": "Papillon",
+"s": 0.73,
+"tete": 0.02,
+"f": "papillon-33b6632.mp3"
+},
+"papillon.position": {
+"texte": "Asseyez-vous, plantes de pieds jointes, genoux ouverts.",
+"s": 4.9,
+"tete": 0.78,
+"f": "asseyez-vous-plantes-de-pieds-jointe-023e25a.mp3"
+},
+"papillon.action": {
+"texte": "Grandissez-vous, puis laissez descendre les genoux en soufflant.",
+"s": 4.75,
+"tete": 0.53,
+"f": "grandissez-vous-puis-laissez-descend-245c848.mp3"
+},
+"papillon.conseil.0": {
+"texte": "Ne poussez pas sur les genoux.",
+"s": 1.8,
+"tete": 0.02,
+"f": "ne-poussez-pas-sur-les-genoux-1db2f72.mp3"
+},
+"papillon.conseil.1": {
+"texte": "Le dos reste long.",
+"s": 1.28,
+"tete": 0.02,
+"f": "le-dos-reste-long-7de88b9.mp3"
+},
+"papillon.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"figure-quatre.nom": {
+"texte": "Cheville sur le genou",
+"s": 1.49,
+"tete": 0.02,
+"f": "cheville-sur-le-genou-da38758.mp3"
+},
+"figure-quatre.position": {
+"texte": "Sur le dos, une cheville posée sur le genou opposé.",
+"s": 4.11,
+"tete": 0.5,
+"f": "sur-le-dos-une-cheville-posee-sur-le-1e265b9.mp3"
+},
+"figure-quatre.action": {
+"texte": "Ramenez la cuisse vers vous en soufflant, le bassin reste au sol.",
+"s": 5.22,
+"tete": 0.61,
+"f": "ramenez-la-cuisse-vers-vous-en-souff-1be9802.mp3"
+},
+"figure-quatre.conseil.0": {
+"texte": "Pied fléchi, pour protéger le genou.",
+"s": 2.96,
+"tete": 0.4,
+"f": "pied-flechi-pour-proteger-le-genou-6521713.mp3"
+},
+"figure-quatre.conseil.1": {
+"texte": "Épaules et nuque relâchées.",
+"s": 1.91,
+"tete": 0.02,
+"f": "epaules-et-nuque-relachees-463addc.mp3"
+},
+"figure-quatre.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"pigeon.nom": {
+"texte": "Pigeon",
+"s": 0.65,
+"tete": 0.02,
+"f": "pigeon-fac13e1.mp3"
+},
+"pigeon.position": {
+"texte": "Un tibia au sol devant vous, l’autre jambe loin derrière.",
+"s": 4.72,
+"tete": 0.69,
+"f": "un-tibia-au-sol-devant-vous-lautre-j-b607925.mp3"
+},
+"pigeon.action": {
+"texte": "Penchez le buste vers l’avant, et relâchez la hanche en soufflant.",
+"s": 5.07,
+"tete": 0.54,
+"f": "penchez-le-buste-vers-lavant-et-rela-684344e.mp3"
+},
+"pigeon.conseil.0": {
+"texte": "Le bassin reste de face.",
+"s": 1.76,
+"tete": 0.02,
+"f": "le-bassin-reste-de-face-043851e.mp3"
+},
+"pigeon.conseil.1": {
+"texte": "Pied avant fléchi, genou sans douleur.",
+"s": 3.23,
+"tete": 0.37,
+"f": "pied-avant-flechi-genou-sans-douleur-66620d8.mp3"
+},
+"pigeon.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"sphinx.nom": {
+"texte": "Sphinx",
+"s": 0.72,
+"tete": 0.02,
+"f": "sphinx-15ee867.mp3"
+},
+"sphinx.position": {
+"texte": "Sur le ventre, avant-bras et pieds au sol, coudes sous les épaules.",
+"s": 5.45,
+"tete": 0.61,
+"f": "sur-le-ventre-avant-bras-et-pieds-au-8279eee.mp3"
+},
+"sphinx.action": {
+"texte": "Tirez la poitrine vers l’avant, et respirez dans le ventre.",
+"s": 4.29,
+"tete": 0.54,
+"f": "tirez-la-poitrine-vers-lavant-et-res-2f07925.mp3"
+},
+"sphinx.conseil.0": {
+"texte": "Éloignez les épaules des oreilles.",
+"s": 2.03,
+"tete": 0.02,
+"f": "eloignez-les-epaules-des-oreilles-c218709.mp3"
+},
+"sphinx.conseil.1": {
+"texte": "Les fessiers restent souples.",
+"s": 1.94,
+"tete": 0.02,
+"f": "les-fessiers-restent-souples-a87ebda.mp3"
+},
+"sphinx.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"torsion-dos.nom": {
+"texte": "Torsion allongée",
+"s": 1.13,
+"tete": 0.02,
+"f": "torsion-allongee-14d9e6c.mp3"
+},
+"torsion-dos.position": {
+"texte": "Sur le dos, une jambe longue au sol, l’autre genou passe par-dessus.",
+"s": 5.52,
+"tete": 0.69,
+"f": "sur-le-dos-une-jambe-longue-au-sol-l-e47ffb8.mp3"
+},
+"torsion-dos.action": {
+"texte": "Laissez descendre le genou, la tête tourne de l’autre côté.",
+"s": 4.73,
+"tete": 0.55,
+"f": "laissez-descendre-le-genou-la-tete-t-0b7d0f6.mp3"
+},
+"torsion-dos.conseil.0": {
+"texte": "L’épaule reste au sol.",
+"s": 1.56,
+"tete": 0.02,
+"f": "lepaule-reste-au-sol-5738956.mp3"
+},
+"torsion-dos.conseil.1": {
+"texte": "Laissez la gravité agir.",
+"s": 1.73,
+"tete": 0.02,
+"f": "laissez-la-gravite-agir-070e208.mp3"
+},
+"torsion-dos.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"sirene.nom": {
+"texte": "La sirène",
+"s": 0.95,
+"tete": 0.02,
+"f": "la-sirene-6b7441d.mp3"
+},
+"sirene.position": {
+"texte": "Asseyez-vous en tailleur, une main au sol sur le côté.",
+"s": 4.36,
+"tete": 0.53,
+"f": "asseyez-vous-en-tailleur-une-main-au-c303f3f.mp3"
+},
+"sirene.action": {
+"texte": "Inclinez-vous en soufflant, bras au-dessus de la tête, puis revenez.",
+"s": 5.33,
+"tete": 0.78,
+"f": "inclinez-vous-en-soufflant-bras-au-d-cb9f9f0.mp3"
+},
+"sirene.conseil.0": {
+"texte": "Les deux fesses restent lourdes.",
+"s": 2.01,
+"tete": 0.02,
+"f": "les-deux-fesses-restent-lourdes-e0ffdc2.mp3"
+},
+"sirene.conseil.1": {
+"texte": "Étirez-vous vers le haut avant de pencher.",
+"s": 3.0,
+"tete": 0.5,
+"f": "etirez-vous-vers-le-haut-avant-de-pe-c4e4d29.mp3"
+},
+"sirene.phase.pencher": {
+"texte": "Penchez.",
+"s": 0.63,
+"tete": 0.02,
+"f": "penchez-070df1d.mp3"
+},
+"sirene.phase.revenir": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"squat-profond.nom": {
+"texte": "Position accroupie",
+"s": 1.27,
+"tete": 0.02,
+"f": "position-accroupie-cd68c60.mp3"
+},
+"squat-profond.position": {
+"texte": "Pieds un peu plus larges que les épaules, descendez tout en bas.",
+"s": 4.62,
+"tete": 0.43,
+"f": "pieds-un-peu-plus-larges-que-les-epa-7e23ae9.mp3"
+},
+"squat-profond.action": {
+"texte": "Écartez les genoux avec les coudes, et grandissez-vous.",
+"s": 4.25,
+"tete": 0.42,
+"f": "ecartez-les-genoux-avec-les-coudes-e-c36bb14.mp3"
+},
+"squat-profond.conseil.0": {
+"texte": "Les talons restent au sol si possible.",
+"s": 2.92,
+"tete": 0.39,
+"f": "les-talons-restent-au-sol-si-possibl-1110e4e.mp3"
+},
+"squat-profond.conseil.1": {
+"texte": "La poitrine reste ouverte.",
+"s": 1.83,
+"tete": 0.02,
+"f": "la-poitrine-reste-ouverte-31a7c2a.mp3"
+},
+"squat-profond.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"nuque.nom": {
+"texte": "Nuque relâchée",
+"s": 1.19,
+"tete": 0.02,
+"f": "nuque-relachee-2da2753.mp3"
+},
+"nuque.position": {
+"texte": "Asseyez-vous en tailleur, dos droit.",
+"s": 2.99,
+"tete": 0.53,
+"f": "asseyez-vous-en-tailleur-dos-droit-f125151.mp3"
+},
+"nuque.action": {
+"texte": "Inclinez l’oreille vers l’épaule, l’autre épaule reste lourde.",
+"s": 5.08,
+"tete": 0.69,
+"f": "inclinez-loreille-vers-lepaule-lautr-a586f77.mp3"
+},
+"nuque.conseil.0": {
+"texte": "La main se pose, elle ne tire pas.",
+"s": 2.48,
+"tete": 0.02,
+"f": "la-main-se-pose-elle-ne-tire-pas-ca117d8.mp3"
+},
+"nuque.conseil.1": {
+"texte": "Desserrez la mâchoire.",
+"s": 1.55,
+"tete": 0.02,
+"f": "desserrez-la-machoire-503b634.mp3"
+},
+"nuque.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"genoux-poitrine.nom": {
+"texte": "Genoux vers la poitrine",
+"s": 1.63,
+"tete": 0.02,
+"f": "genoux-vers-la-poitrine-584a974.mp3"
+},
+"genoux-poitrine.position": {
+"texte": "Sur le dos, les mains ramènent les genoux.",
+"s": 3.47,
+"tete": 0.5,
+"f": "sur-le-dos-les-mains-ramenent-les-ge-3cfde85.mp3"
+},
+"genoux-poitrine.action": {
+"texte": "Inspirez en les laissant s’éloigner, soufflez en les rapprochant.",
+"s": 4.8,
+"tete": 0.54,
+"f": "inspirez-en-les-laissant-seloigner-s-3af832d.mp3"
+},
+"genoux-poitrine.conseil.0": {
+"texte": "Le bas du dos s’étale au sol.",
+"s": 1.96,
+"tete": 0.02,
+"f": "le-bas-du-dos-setale-au-sol-166996f.mp3"
+},
+"genoux-poitrine.conseil.1": {
+"texte": "Relâchez les épaules.",
+"s": 1.45,
+"tete": 0.02,
+"f": "relachez-les-epaules-6f85090.mp3"
+},
+"genoux-poitrine.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"respiration-allongee.nom": {
+"texte": "Repos allongé",
+"s": 1.17,
+"tete": 0.02,
+"f": "repos-allonge-7aebc57.mp3"
+},
+"respiration-allongee.position": {
+"texte": "Allongez-vous sur le dos, une main sur le ventre.",
+"s": 3.71,
+"tete": 0.37,
+"f": "allongez-vous-sur-le-dos-une-main-su-f4eb9d4.mp3"
+},
+"respiration-allongee.action": {
+"texte": "Inspirez par le nez, soufflez plus longtemps que vous n’inspirez.",
+"s": 4.86,
+"tete": 0.61,
+"f": "inspirez-par-le-nez-soufflez-plus-lo-d071430.mp3"
+},
+"respiration-allongee.conseil.0": {
+"texte": "Laissez le corps devenir lourd.",
+"s": 1.92,
+"tete": 0.02,
+"f": "laissez-le-corps-devenir-lourd-01b3531.mp3"
+},
+"respiration-allongee.conseil.1": {
+"texte": "Rien d’autre à faire que respirer.",
+"s": 2.09,
+"tete": 0.02,
+"f": "rien-dautre-a-faire-que-respirer-e929669.mp3"
+},
+"respiration-allongee.phase.inspirer": {
+"texte": "Inspirez.",
+"s": 0.84,
+"tete": 0.02,
+"f": "inspirez-2f88c34.mp3",
+"autres": [
+{
+"s": 0.81,
+"tete": 0.02,
+"f": "inspirez-0cfb0ff.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "inspirez-3beaa14.mp3"
+}
+]
+},
+"respiration-allongee.phase.souffler": {
+"texte": "Soufflez.",
+"s": 0.77,
+"tete": 0.02,
+"f": "soufflez-adf8a90.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "soufflez-7140c00.mp3"
+},
+{
+"s": 0.78,
+"tete": 0.02,
+"f": "soufflez-f603293.mp3"
+}
+]
+},
+"respiration-allongee.avec.coussin": {
+"texte": "Placez le coussin sous vos genoux.",
+"s": 2.17,
+"tete": 0.02,
+"f": "placez-le-coussin-sous-vos-genoux-0020ae2.mp3",
+"autres": [
+{
+"s": 2.12,
+"tete": 0.02,
+"f": "placez-le-coussin-sous-vos-genoux-ec4e197.mp3"
+},
+{
+"s": 2.02,
+"tete": 0.02,
+"f": "placez-le-coussin-sous-vos-genoux-f115516.mp3"
+}
+]
+},
+"respiration-assise.nom": {
+"texte": "Souffle calme",
+"s": 1.27,
+"tete": 0.02,
+"f": "souffle-calme-cce3ea2.mp3"
+},
+"respiration-assise.position": {
+"texte": "Asseyez-vous en tailleur, dos droit, mains sur les genoux.",
+"s": 4.61,
+"tete": 0.5,
+"f": "asseyez-vous-en-tailleur-dos-droit-m-f8db026.mp3"
+},
+"respiration-assise.action": {
+"texte": "Inspirez par le nez, soufflez lentement, plus longtemps.",
+"s": 4.99,
+"tete": 0.78,
+"f": "inspirez-par-le-nez-soufflez-lenteme-91027ae.mp3"
+},
+"respiration-assise.conseil.0": {
+"texte": "Relâchez le visage et la mâchoire.",
+"s": 2.41,
+"tete": 0.02,
+"f": "relachez-le-visage-et-la-machoire-526ec40.mp3"
+},
+"respiration-assise.conseil.1": {
+"texte": "Les épaules descendent à chaque souffle.",
+"s": 3.04,
+"tete": 0.55,
+"f": "les-epaules-descendent-a-chaque-souf-a4d25b6.mp3"
+},
+"respiration-assise.phase.inspirer": {
+"texte": "Inspirez.",
+"s": 0.84,
+"tete": 0.02,
+"f": "inspirez-2f88c34.mp3",
+"autres": [
+{
+"s": 0.81,
+"tete": 0.02,
+"f": "inspirez-0cfb0ff.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "inspirez-3beaa14.mp3"
+}
+]
+},
+"respiration-assise.phase.souffler": {
+"texte": "Soufflez.",
+"s": 0.77,
+"tete": 0.02,
+"f": "soufflez-adf8a90.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "soufflez-7140c00.mp3"
+},
+{
+"s": 0.78,
+"tete": 0.02,
+"f": "soufflez-f603293.mp3"
+}
+]
+},
+"respiration-assise.avec.coussin": {
+"texte": "Placez le coussin sous le bassin.",
+"s": 2.15,
+"tete": 0.02,
+"f": "placez-le-coussin-sous-le-bassin-acebd20.mp3",
+"autres": [
+{
+"s": 2.15,
+"tete": 0.02,
+"f": "placez-le-coussin-sous-le-bassin-7802eb2.mp3"
+}
+]
+},
+"marche-active.nom": {
+"texte": "Marche sur place",
+"s": 1.38,
+"tete": 0.02,
+"f": "marche-sur-place-cfc5af3.mp3"
+},
+"marche-active.position": {
+"texte": "Debout, coudes pliés, regard devant vous.",
+"s": 3.78,
+"tete": 0.42,
+"f": "debout-coudes-plies-regard-devant-vo-7b482da.mp3"
+},
+"marche-active.action": {
+"texte": "Marchez sur place d’un bon pas, genoux à mi-hauteur, les bras suivent.",
+"s": 5.52,
+"tete": 0.55,
+"f": "marchez-sur-place-dun-bon-pas-genoux-a5ef948.mp3"
+},
+"marche-active.conseil.0": {
+"texte": "Posez le pied en douceur.",
+"s": 1.68,
+"tete": 0.02,
+"f": "posez-le-pied-en-douceur-a91b48c.mp3"
+},
+"marche-active.conseil.1": {
+"texte": "Balancez les bras depuis les épaules.",
+"s": 3.07,
+"tete": 0.69,
+"f": "balancez-les-bras-depuis-les-epaules-80c0408.mp3"
+},
+"marche-active.conseil.2": {
+"texte": "Grandissez-vous à chaque pas.",
+"s": 1.83,
+"tete": 0.02,
+"f": "grandissez-vous-a-chaque-pas-90a7b8a.mp3"
+},
+"talons-fesses.nom": {
+"texte": "Talons vers les fesses",
+"s": 1.4,
+"tete": 0.02,
+"f": "talons-vers-les-fesses-5eae9cd.mp3"
+},
+"talons-fesses.position": {
+"texte": "Debout, pieds écartés, genoux souples.",
+"s": 3.96,
+"tete": 0.78,
+"f": "debout-pieds-ecartes-genoux-souples-cbc20ae.mp3"
+},
+"talons-fesses.action": {
+"texte": "Passez d’un pied à l’autre en ramenant le talon libre vers la fesse, coudes tirés en arrière.",
+"s": 6.97,
+"tete": 0.5,
+"f": "passez-dun-pied-a-lautre-en-ramenant-b5ae432.mp3"
+},
+"talons-fesses.conseil.0": {
+"texte": "Glissez d’un côté à l’autre.",
+"s": 1.74,
+"tete": 0.02,
+"f": "glissez-dun-cote-a-lautre-f2449e0.mp3"
+},
+"talons-fesses.conseil.1": {
+"texte": "Serrez les omoplates à chaque pas.",
+"s": 2.12,
+"tete": 0.02,
+"f": "serrez-les-omoplates-a-chaque-pas-86c5851.mp3"
+},
+"talons-fesses.conseil.2": {
+"texte": "Les genoux restent souples.",
+"s": 1.69,
+"tete": 0.02,
+"f": "les-genoux-restent-souples-07615fb.mp3"
+},
+"pas-ouverts.nom": {
+"texte": "Pas de côté, bras levés",
+"s": 1.63,
+"tete": 0.02,
+"f": "pas-de-cote-bras-leves-afb5cd5.mp3"
+},
+"pas-ouverts.position": {
+"texte": "Debout, pieds joints, bras le long du corps.",
+"s": 3.79,
+"tete": 0.61,
+"f": "debout-pieds-joints-bras-le-long-du-1b9bb51.mp3"
+},
+"pas-ouverts.action": {
+"texte": "Ouvrez un pied sur le côté en levant les bras, revenez, puis changez.",
+"s": 5.41,
+"tete": 0.52,
+"f": "ouvrez-un-pied-sur-le-cote-en-levant-52bce8e.mp3"
+},
+"pas-ouverts.conseil.0": {
+"texte": "Les bras montent aussi haut que les épaules le permettent.",
+"s": 3.87,
+"tete": 0.49,
+"f": "les-bras-montent-aussi-haut-que-les-080b154.mp3"
+},
+"pas-ouverts.conseil.1": {
+"texte": "Posez le pied sans bruit.",
+"s": 1.62,
+"tete": 0.02,
+"f": "posez-le-pied-sans-bruit-7d367f4.mp3"
+},
+"directs.nom": {
+"texte": "Directs de boxe",
+"s": 1.33,
+"tete": 0.02,
+"f": "directs-de-boxe-70bdddb.mp3"
+},
+"directs.position": {
+"texte": "Debout, un pied un peu en arrière, poings devant le menton.",
+"s": 4.69,
+"tete": 0.5,
+"f": "debout-un-pied-un-peu-en-arriere-poi-2fd1f80.mp3"
+},
+"directs.action": {
+"texte": "Lancez un poing devant vous, ramenez-le, puis l’autre, en tournant le bassin.",
+"s": 6.0,
+"tete": 0.53,
+"f": "lancez-un-poing-devant-vous-ramenez-012ea3d.mp3"
+},
+"directs.conseil.0": {
+"texte": "Le bras ne claque pas en bout de course.",
+"s": 2.95,
+"tete": 0.5,
+"f": "le-bras-ne-claque-pas-en-bout-de-cou-77f3ef0.mp3"
+},
+"directs.conseil.1": {
+"texte": "Soufflez à chaque coup.",
+"s": 1.54,
+"tete": 0.02,
+"f": "soufflez-a-chaque-coup-06d2ef6.mp3"
+},
+"directs.conseil.2": {
+"texte": "Le poing revient au menton.",
+"s": 1.92,
+"tete": 0.02,
+"f": "le-poing-revient-au-menton-3d34bfb.mp3"
+},
+"directs-esquive.nom": {
+"texte": "Directs et esquive",
+"s": 1.57,
+"tete": 0.02,
+"f": "directs-et-esquive-733d692.mp3"
+},
+"directs-esquive.position": {
+"texte": "En garde, genoux souples, poings devant le menton.",
+"s": 4.09,
+"tete": 0.56,
+"f": "en-garde-genoux-souples-poings-devan-d6fd804.mp3"
+},
+"directs-esquive.action": {
+"texte": "Deux directs, puis descendez sous un coup imaginaire et remontez.",
+"s": 5.16,
+"tete": 0.55,
+"f": "deux-directs-puis-descendez-sous-un-0f86a4c.mp3"
+},
+"directs-esquive.conseil.0": {
+"texte": "Descendez avec les jambes, dos long.",
+"s": 2.88,
+"tete": 0.34,
+"f": "descendez-avec-les-jambes-dos-long-719d828.mp3"
+},
+"directs-esquive.conseil.1": {
+"texte": "Les poings restent hauts dans l’esquive.",
+"s": 2.99,
+"tete": 0.5,
+"f": "les-poings-restent-hauts-dans-lesqui-bd255fd.mp3"
+},
+"coude-genou-debout.nom": {
+"texte": "Coude et genou, debout",
+"s": 1.57,
+"tete": 0.02,
+"f": "coude-et-genou-debout-a4949aa.mp3"
+},
+"coude-genou-debout.position": {
+"texte": "Debout, pieds largeur de hanches, mains aux tempes.",
+"s": 4.02,
+"tete": 0.45,
+"f": "debout-pieds-largeur-de-hanches-main-8196ce4.mp3"
+},
+"coude-genou-debout.action": {
+"texte": "Montez un genou vers le coude opposé, dépliez-vous, puis changez.",
+"s": 5.39,
+"tete": 0.78,
+"f": "montez-un-genou-vers-le-coude-oppose-929c002.mp3"
+},
+"coude-genou-debout.conseil.0": {
+"texte": "C’est le buste qui tourne, pas seulement le coude.",
+"s": 3.82,
+"tete": 0.54,
+"f": "cest-le-buste-qui-tourne-pas-seuleme-a57854c.mp3"
+},
+"coude-genou-debout.conseil.1": {
+"texte": "La jambe d’appui reste forte.",
+"s": 2.28,
+"tete": 0.02,
+"f": "la-jambe-dappui-reste-forte-c642119.mp3"
+},
+"coude-genou-debout.conseil.2": {
+"texte": "Soufflez quand vous croisez.",
+"s": 1.68,
+"tete": 0.02,
+"f": "soufflez-quand-vous-croisez-fe6773d.mp3"
+},
+"squat-bras-ciel.nom": {
+"texte": "Squat, bras au ciel",
+"s": 2.05,
+"tete": 0.02,
+"f": "squat-bras-au-ciel-2540c6a.mp3"
+},
+"squat-bras-ciel.position": {
+"texte": "Debout, pieds un peu plus larges que les épaules.",
+"s": 4.07,
+"tete": 0.61,
+"f": "debout-pieds-un-peu-plus-larges-que-ab3f0b2.mp3"
+},
+"squat-bras-ciel.action": {
+"texte": "Descendez les mains vers le sol, puis remontez sur la pointe des pieds, bras au ciel.",
+"s": 6.64,
+"tete": 0.61,
+"f": "descendez-les-mains-vers-le-sol-puis-e66a322.mp3"
+},
+"squat-bras-ciel.conseil.0": {
+"texte": "Poussez le sol pour remonter vite.",
+"s": 2.16,
+"tete": 0.02,
+"f": "poussez-le-sol-pour-remonter-vite-0870390.mp3"
+},
+"squat-bras-ciel.conseil.1": {
+"texte": "Le dos reste long en bas.",
+"s": 1.78,
+"tete": 0.02,
+"f": "le-dos-reste-long-en-bas-19555da.mp3"
+},
+"squat-bras-ciel.conseil.2": {
+"texte": "Les talons se reposent avant de redescendre.",
+"s": 3.33,
+"tete": 0.61,
+"f": "les-talons-se-reposent-avant-de-rede-76ccc62.mp3"
+},
+"burpee-marche.nom": {
+"texte": "Burpee sans saut",
+"s": 1.31,
+"tete": 0.02,
+"f": "burpee-sans-saut-4a64d20.mp3"
+},
+"burpee-marche.position": {
+"texte": "Debout, pieds largeur de hanches, de l’espace derrière vous.",
+"s": 4.79,
+"tete": 0.54,
+"f": "debout-pieds-largeur-de-hanches-de-l-af4abdf.mp3"
+},
+"burpee-marche.action": {
+"texte": "Mains au sol, reculez un pied puis l’autre, ramenez-les, et relevez-vous bras au ciel.",
+"s": 6.66,
+"tete": 0.5,
+"f": "mains-au-sol-reculez-un-pied-puis-la-3a64357.mp3"
+},
+"burpee-marche.conseil.0": {
+"texte": "Gainez avant de reculer les pieds.",
+"s": 2.22,
+"tete": 0.02,
+"f": "gainez-avant-de-reculer-les-pieds-0a5b835.mp3"
+},
+"burpee-marche.conseil.1": {
+"texte": "Remontez en poussant dans les jambes.",
+"s": 2.76,
+"tete": 0.5,
+"f": "remontez-en-poussant-dans-les-jambes-8892bd1.mp3"
+},
+"planche-ecarts.nom": {
+"texte": "Planche, pas écartés",
+"s": 1.85,
+"tete": 0.02,
+"f": "planche-pas-ecartes-e5258b9.mp3"
+},
+"planche-ecarts.position": {
+"texte": "En planche, bras tendus, pieds joints.",
+"s": 3.51,
+"tete": 0.42,
+"f": "en-planche-bras-tendus-pieds-joints-5d99345.mp3"
+},
+"planche-ecarts.action": {
+"texte": "Écartez un pied, ramenez-le, puis l’autre, sans bouger le bassin.",
+"s": 5.65,
+"tete": 0.78,
+"f": "ecartez-un-pied-ramenez-le-puis-laut-e336e55.mp3"
+},
+"planche-ecarts.conseil.0": {
+"texte": "Les hanches restent à la même hauteur.",
+"s": 2.81,
+"tete": 0.55,
+"f": "les-hanches-restent-a-la-meme-hauteu-5ce449b.mp3"
+},
+"planche-ecarts.conseil.1": {
+"texte": "Le regard se pose entre les mains.",
+"s": 2.14,
+"tete": 0.02,
+"f": "le-regard-se-pose-entre-les-mains-949f4be.mp3"
+},
+"pont-long.nom": {
+"texte": "Pont, talons loin",
+"s": 1.4,
+"tete": 0.02,
+"f": "pont-talons-loin-aa767f3.mp3"
+},
+"pont-long.position": {
+"texte": "Sur le dos, talons au sol, loin du bassin, orteils levés.",
+"s": 5.27,
+"tete": 0.34,
+"f": "sur-le-dos-talons-au-sol-loin-du-bas-68f09bd.mp3"
+},
+"pont-long.action": {
+"texte": "Montez le bassin en soufflant, tenez, puis redescendez lentement.",
+"s": 5.12,
+"tete": 0.5,
+"f": "montez-le-bassin-en-soufflant-tenez-c9f33c5.mp3"
+},
+"pont-long.conseil.0": {
+"texte": "Tirez les talons vers vous, sans qu’ils bougent.",
+"s": 3.63,
+"tete": 0.55,
+"f": "tirez-les-talons-vers-vous-sans-quil-a25eb30.mp3"
+},
+"pont-long.conseil.1": {
+"texte": "Montez sans creuser le bas du dos.",
+"s": 2.21,
+"tete": 0.02,
+"f": "montez-sans-creuser-le-bas-du-dos-37f16f9.mp3"
+},
+"pont-long.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"pont-long.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"pont-long.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"coups-talon.nom": {
+"texte": "Coups de talon",
+"s": 0.96,
+"tete": 0.02,
+"f": "coups-de-talon-0437635.mp3"
+},
+"coups-talon.position": {
+"texte": "Sur le ventre, avant-bras et pieds au sol, poitrine relevée.",
+"s": 4.76,
+"tete": 0.5,
+"f": "sur-le-ventre-avant-bras-et-pieds-au-3e49b3d.mp3"
+},
+"coups-talon.action": {
+"texte": "Pliez un genou, deux petits coups vers la fesse, reposez la jambe, puis changez.",
+"s": 6.18,
+"tete": 0.5,
+"f": "pliez-un-genou-deux-petits-coups-ver-7ccc4a2.mp3"
+},
+"coups-talon.conseil.0": {
+"texte": "Repoussez le sol avec les avant-bras.",
+"s": 2.78,
+"tete": 0.53,
+"f": "repoussez-le-sol-avec-les-avant-bras-0971e52.mp3"
+},
+"coups-talon.conseil.1": {
+"texte": "Les cuisses restent au tapis.",
+"s": 1.85,
+"tete": 0.02,
+"f": "les-cuisses-restent-au-tapis-97df3a4.mp3"
+},
+"coups-talon.conseil.2": {
+"texte": "Le bas du dos reste long.",
+"s": 1.67,
+"tete": 0.02,
+"f": "le-bas-du-dos-reste-long-390f6bf.mp3"
+},
+"coups-talon.phase.plier-d": {
+"texte": "Pliez.",
+"s": 0.69,
+"tete": 0.02,
+"f": "pliez-eccdec3.mp3"
+},
+"coups-talon.phase.allonger-d": {
+"texte": "Allongez.",
+"s": 0.8,
+"tete": 0.02,
+"f": "allongez-8ff54eb.mp3"
+},
+"pompe-cobra.nom": {
+"texte": "Pompe du cobra",
+"s": 1.03,
+"tete": 0.02,
+"f": "pompe-du-cobra-783f16e.mp3"
+},
+"pompe-cobra.position": {
+"texte": "Sur le ventre, pieds au sol, mains à côté de la poitrine, coudes contre les côtes.",
+"s": 6.47,
+"tete": 0.53,
+"f": "sur-le-ventre-pieds-au-sol-mains-a-c-95b8080.mp3"
+},
+"pompe-cobra.action": {
+"texte": "Poussez le sol pour décoller le buste, bassin posé, puis freinez la descente.",
+"s": 5.96,
+"tete": 0.5,
+"f": "poussez-le-sol-pour-decoller-le-bust-459783d.mp3"
+},
+"pompe-cobra.conseil.0": {
+"texte": "Les coudes frôlent les côtes.",
+"s": 2.02,
+"tete": 0.02,
+"f": "les-coudes-frolent-les-cotes-7d9ab2f.mp3"
+},
+"pompe-cobra.conseil.1": {
+"texte": "Éloignez les épaules des oreilles.",
+"s": 2.03,
+"tete": 0.02,
+"f": "eloignez-les-epaules-des-oreilles-c218709.mp3"
+},
+"pompe-cobra.conseil.2": {
+"texte": "Montez moins haut si le dos pince.",
+"s": 2.41,
+"tete": 0.02,
+"f": "montez-moins-haut-si-le-dos-pince-4ead13d.mp3"
+},
+"pompe-cobra.phase.pousser": {
+"texte": "Poussez.",
+"s": 0.67,
+"tete": 0.02,
+"f": "poussez-14426cb.mp3",
+"autres": [
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "poussez-540e91e.mp3"
+},
+{
+"s": 0.69,
+"tete": 0.02,
+"f": "poussez-e9059f4.mp3"
+}
+]
+},
+"pompe-cobra.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"battements-bras.nom": {
+"texte": "Battements de bras",
+"s": 1.24,
+"tete": 0.02,
+"f": "battements-de-bras-1a10352.mp3"
+},
+"battements-bras.position": {
+"texte": "Debout, buste un peu penché, bras longs derrière vous, paumes vers l’arrière.",
+"s": 5.9,
+"tete": 0.43,
+"f": "debout-buste-un-peu-penche-bras-long-f109ee4.mp3"
+},
+"battements-bras.action": {
+"texte": "Poussez les bras vers le haut, par petits battements réguliers.",
+"s": 4.26,
+"tete": 0.55,
+"f": "poussez-les-bras-vers-le-haut-par-pe-4c47101.mp3"
+},
+"battements-bras.conseil.0": {
+"texte": "Les bras restent tendus.",
+"s": 1.68,
+"tete": 0.02,
+"f": "les-bras-restent-tendus-3f0ebb4.mp3"
+},
+"battements-bras.conseil.1": {
+"texte": "Omoplates serrées, épaules basses.",
+"s": 2.68,
+"tete": 0.02,
+"f": "omoplates-serrees-epaules-basses-5967427.mp3"
+},
+"battements-bras.conseil.2": {
+"texte": "Le dos reste long.",
+"s": 1.28,
+"tete": 0.02,
+"f": "le-dos-reste-long-7de88b9.mp3"
+},
+"battements-bras.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"arbre.nom": {
+"texte": "L’arbre",
+"s": 0.69,
+"tete": 0.02,
+"f": "larbre-bedab4e.mp3"
+},
+"arbre.position": {
+"texte": "Debout sur une jambe, l’autre pied contre le mollet, genou ouvert.",
+"s": 5.18,
+"tete": 0.55,
+"f": "debout-sur-une-jambe-lautre-pied-con-30cd736.mp3"
+},
+"arbre.action": {
+"texte": "Grandissez-vous, mains jointes devant la poitrine, et respirez.",
+"s": 5.01,
+"tete": 0.53,
+"f": "grandissez-vous-mains-jointes-devant-3dfb8e0.mp3"
+},
+"arbre.conseil.0": {
+"texte": "Fixez un point devant vous.",
+"s": 1.71,
+"tete": 0.02,
+"f": "fixez-un-point-devant-vous-81f2e1c.mp3"
+},
+"arbre.conseil.1": {
+"texte": "Le pied et la jambe appuient l’un contre l’autre.",
+"s": 3.51,
+"tete": 0.48,
+"f": "le-pied-et-la-jambe-appuient-lun-con-d39f72e.mp3"
+},
+"arbre.conseil.2": {
+"texte": "Le bassin reste de face.",
+"s": 1.76,
+"tete": 0.02,
+"f": "le-bassin-reste-de-face-043851e.mp3"
+},
+"arbre.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"fente-laterale.nom": {
+"texte": "Fente latérale",
+"s": 1.17,
+"tete": 0.02,
+"f": "fente-laterale-1b2b01d.mp3"
+},
+"fente-laterale.position": {
+"texte": "Debout, pieds joints, mains devant la poitrine.",
+"s": 4.03,
+"tete": 0.69,
+"f": "debout-pieds-joints-mains-devant-la-9c6e27b.mp3"
+},
+"fente-laterale.action": {
+"texte": "Posez un pied loin sur le côté, pliez cette jambe, puis repoussez le sol pour revenir.",
+"s": 6.63,
+"tete": 0.53,
+"f": "posez-un-pied-loin-sur-le-cote-pliez-167151c.mp3"
+},
+"fente-laterale.conseil.0": {
+"texte": "L’autre jambe reste tendue.",
+"s": 1.92,
+"tete": 0.02,
+"f": "lautre-jambe-reste-tendue-f1dab21.mp3"
+},
+"fente-laterale.conseil.1": {
+"texte": "Reculez les hanches, dos long.",
+"s": 2.15,
+"tete": 0.02,
+"f": "reculez-les-hanches-dos-long-a8348e3.mp3"
+},
+"fente-laterale.conseil.2": {
+"texte": "Le genou suit la ligne du pied.",
+"s": 1.99,
+"tete": 0.02,
+"f": "le-genou-suit-la-ligne-du-pied-ddb856e.mp3"
+},
+"fente-laterale.phase.descendre-d": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"fente-laterale.phase.revenir-d": {
+"texte": "Repoussez.",
+"s": 0.98,
+"tete": 0.02,
+"f": "repoussez-b3ec884.mp3"
+},
+"marche-mains.nom": {
+"texte": "Marche des mains",
+"s": 1.13,
+"tete": 0.02,
+"f": "marche-des-mains-17d658e.mp3"
+},
+"marche-mains.position": {
+"texte": "Debout, au bout du tapis.",
+"s": 1.95,
+"tete": 0.02,
+"f": "debout-au-bout-du-tapis-0b2ab38.mp3"
+},
+"marche-mains.action": {
+"texte": "Enroulez-vous, avancez les mains jusqu’à la planche, puis revenez et remontez.",
+"s": 6.07,
+"tete": 0.53,
+"f": "enroulez-vous-avancez-les-mains-jusq-07cb7e8.mp3"
+},
+"marche-mains.conseil.0": {
+"texte": "Pliez les genoux si besoin.",
+"s": 1.9,
+"tete": 0.02,
+"f": "pliez-les-genoux-si-besoin-f82cf20.mp3"
+},
+"marche-mains.conseil.1": {
+"texte": "Ne laissez pas le bassin s’affaisser.",
+"s": 2.57,
+"tete": 0.41,
+"f": "ne-laissez-pas-le-bassin-saffaisser-a696788.mp3"
+},
+"marche-mains.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"marche-mains.phase.avancer": {
+"texte": "Avancez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "avancez-50d6446.mp3"
+},
+"marche-mains.phase.reculer": {
+"texte": "Reculez.",
+"s": 0.83,
+"tete": 0.02,
+"f": "reculez-0a4b2aa.mp3"
+},
+"marche-mains.phase.derouler": {
+"texte": "Déroulez.",
+"s": 0.75,
+"tete": 0.02,
+"f": "deroulez-e79d5cc.mp3",
+"autres": [
+{
+"s": 0.79,
+"tete": 0.02,
+"f": "deroulez-964f686.mp3"
+},
+{
+"s": 0.86,
+"tete": 0.02,
+"f": "deroulez-9261b85.mp3"
+}
+]
+},
+"cercles-hanche.nom": {
+"texte": "Cercles de hanche",
+"s": 1.4,
+"tete": 0.02,
+"f": "cercles-de-hanche-e1f2628.mp3"
+},
+"cercles-hanche.position": {
+"texte": "À quatre pattes, dos plat.",
+"s": 1.85,
+"tete": 0.02,
+"f": "a-quatre-pattes-dos-plat-27f3133.mp3"
+},
+"cercles-hanche.action": {
+"texte": "Levez un genou sur le côté, emmenez-le vers l’arrière, puis ramenez-le.",
+"s": 5.41,
+"tete": 0.38,
+"f": "levez-un-genou-sur-le-cote-emmenez-l-9009368.mp3"
+},
+"cercles-hanche.conseil.0": {
+"texte": "Le bassin ne bouge pas.",
+"s": 1.45,
+"tete": 0.02,
+"f": "le-bassin-ne-bouge-pas-7aeb86f.mp3"
+},
+"cercles-hanche.conseil.1": {
+"texte": "Allez au bout de l’amplitude, lentement.",
+"s": 3.41,
+"tete": 0.59,
+"f": "allez-au-bout-de-lamplitude-lentemen-244e237.mp3"
+},
+"cercles-hanche.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"cercles-hanche.phase.tourner": {
+"texte": "Tournez.",
+"s": 0.62,
+"tete": 0.02,
+"f": "tournez-fda9547.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "tournez-a50aca6.mp3"
+},
+{
+"s": 0.6,
+"tete": 0.02,
+"f": "tournez-b2a5481.mp3"
+}
+]
+},
+"cercles-hanche.phase.revenir": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"essuie-glaces.nom": {
+"texte": "Genoux de côté",
+"s": 1.13,
+"tete": 0.02,
+"f": "genoux-de-cote-21dc8ed.mp3"
+},
+"essuie-glaces.position": {
+"texte": "Sur le dos, bras en croix, pieds au sol, écartés comme le tapis.",
+"s": 5.83,
+"tete": 0.5,
+"f": "sur-le-dos-bras-en-croix-pieds-au-so-2337930.mp3"
+},
+"essuie-glaces.action": {
+"texte": "Laissez descendre les deux genoux d’un côté, revenez, puis de l’autre.",
+"s": 5.46,
+"tete": 0.5,
+"f": "laissez-descendre-les-deux-genoux-du-15033d4.mp3"
+},
+"essuie-glaces.conseil.0": {
+"texte": "Les deux épaules restent au sol.",
+"s": 2.22,
+"tete": 0.02,
+"f": "les-deux-epaules-restent-au-sol-f2da624.mp3"
+},
+"essuie-glaces.conseil.1": {
+"texte": "Laissez le poids des jambes faire le travail.",
+"s": 3.66,
+"tete": 0.78,
+"f": "laissez-le-poids-des-jambes-faire-le-280ebe1.mp3"
+},
+"essuie-glaces.phase.basculer-d": {
+"texte": "Basculez.",
+"s": 0.84,
+"tete": 0.02,
+"f": "basculez-afdff89.mp3"
+},
+"essuie-glaces.phase.revenir-d": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"genoux-bascules.nom": {
+"texte": "Bascule des genoux",
+"s": 1.28,
+"tete": 0.02,
+"f": "bascule-des-genoux-0ea5e07.mp3"
+},
+"genoux-bascules.position": {
+"texte": "Asseyez-vous, mains derrière vous, pieds bien écartés.",
+"s": 4.61,
+"tete": 0.78,
+"f": "asseyez-vous-mains-derriere-vous-pie-333779d.mp3"
+},
+"genoux-bascules.action": {
+"texte": "Basculez les deux genoux d’un côté, puis de l’autre, sans bouger les pieds.",
+"s": 5.44,
+"tete": 0.54,
+"f": "basculez-les-deux-genoux-dun-cote-pu-65a54d5.mp3"
+},
+"genoux-bascules.conseil.0": {
+"texte": "Le mouvement vient des hanches.",
+"s": 1.95,
+"tete": 0.02,
+"f": "le-mouvement-vient-des-hanches-25f4551.mp3"
+},
+"genoux-bascules.conseil.1": {
+"texte": "Le dos reste long.",
+"s": 1.28,
+"tete": 0.02,
+"f": "le-dos-reste-long-7de88b9.mp3"
+},
+"genoux-bascules.phase.basculer-d": {
+"texte": "Basculez.",
+"s": 0.84,
+"tete": 0.02,
+"f": "basculez-afdff89.mp3"
+},
+"planche-longue.nom": {
+"texte": "Planche longue",
+"s": 0.99,
+"tete": 0.02,
+"f": "planche-longue-d576b4e.mp3"
+},
+"planche-longue.position": {
+"texte": "En planche sur les avant-bras, coudes un peu devant les épaules.",
+"s": 4.65,
+"tete": 0.55,
+"f": "en-planche-sur-les-avant-bras-coudes-0dd3aa1.mp3"
+},
+"planche-longue.action": {
+"texte": "Rentrez fort le bassin, tirez les coudes vers les pieds, et tenez.",
+"s": 5.04,
+"tete": 0.36,
+"f": "rentrez-fort-le-bassin-tirez-les-cou-2f95058.mp3"
+},
+"planche-longue.conseil.0": {
+"texte": "Serrez les fessiers.",
+"s": 1.42,
+"tete": 0.02,
+"f": "serrez-les-fessiers-e8efb8a.mp3"
+},
+"planche-longue.conseil.1": {
+"texte": "Continuez de respirer.",
+"s": 1.56,
+"tete": 0.02,
+"f": "continuez-de-respirer-20eb2b3.mp3"
+},
+"planche-longue.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"bateau-creux.nom": {
+"texte": "Gainage creux",
+"s": 1.14,
+"tete": 0.02,
+"f": "gainage-creux-fae1e68.mp3"
+},
+"bateau-creux.position": {
+"texte": "Sur le dos, bras tendus derrière la tête, jambes longues.",
+"s": 4.57,
+"tete": 0.53,
+"f": "sur-le-dos-bras-tendus-derriere-la-t-108c709.mp3"
+},
+"bateau-creux.action": {
+"texte": "Décollez les épaules et les talons, plaquez le bas du dos, et tenez.",
+"s": 5.43,
+"tete": 0.61,
+"f": "decollez-les-epaules-et-les-talons-p-36f6327.mp3"
+},
+"bateau-creux.conseil.0": {
+"texte": "Le bas du dos reste collé.",
+"s": 1.66,
+"tete": 0.02,
+"f": "le-bas-du-dos-reste-colle-1f879b4.mp3"
+},
+"bateau-creux.conseil.1": {
+"texte": "Pliez un genou si ça tremble trop.",
+"s": 2.34,
+"tete": 0.02,
+"f": "pliez-un-genou-si-ca-tremble-trop-53382b8.mp3"
+},
+"bateau-creux.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"ciseaux.nom": {
+"texte": "Ciseaux",
+"s": 0.81,
+"tete": 0.02,
+"f": "ciseaux-68e8be9.mp3"
+},
+"ciseaux.position": {
+"texte": "Sur le dos, épaules décollées, une jambe vers le ciel, l’autre juste au-dessus du sol.",
+"s": 7.09,
+"tete": 0.5,
+"f": "sur-le-dos-epaules-decollees-une-jam-1ce13ff.mp3"
+},
+"ciseaux.action": {
+"texte": "Changez de jambe à chaque souffle, les deux jambes restent longues.",
+"s": 4.92,
+"tete": 0.41,
+"f": "changez-de-jambe-a-chaque-souffle-le-707c645.mp3"
+},
+"ciseaux.conseil.0": {
+"texte": "Le buste reste immobile.",
+"s": 1.71,
+"tete": 0.02,
+"f": "le-buste-reste-immobile-89bd89c.mp3"
+},
+"ciseaux.conseil.1": {
+"texte": "Gardez les épaules décollées.",
+"s": 1.93,
+"tete": 0.02,
+"f": "gardez-les-epaules-decollees-400203c.mp3"
+},
+"ciseaux.phase.changer-d": {
+"texte": "Changez.",
+"s": 0.75,
+"tete": 0.02,
+"f": "changez-a6586e8.mp3"
+},
+"double-jambe.nom": {
+"texte": "Deux jambes tendues",
+"s": 1.35,
+"tete": 0.02,
+"f": "deux-jambes-tendues-d058c95.mp3"
+},
+"double-jambe.position": {
+"texte": "Sur le dos, épaules décollées, genoux vers la poitrine.",
+"s": 4.24,
+"tete": 0.34,
+"f": "sur-le-dos-epaules-decollees-genoux-b46950e.mp3"
+},
+"double-jambe.action": {
+"texte": "Inspirez en allongeant bras et jambes en diagonale, soufflez en revenant.",
+"s": 5.66,
+"tete": 0.61,
+"f": "inspirez-en-allongeant-bras-et-jambe-8f50943.mp3"
+},
+"double-jambe.conseil.0": {
+"texte": "La tête reste à la même hauteur.",
+"s": 2.08,
+"tete": 0.02,
+"f": "la-tete-reste-a-la-meme-hauteur-9a163d6.mp3"
+},
+"double-jambe.conseil.1": {
+"texte": "Montez les jambes si le dos se creuse.",
+"s": 2.91,
+"tete": 0.35,
+"f": "montez-les-jambes-si-le-dos-se-creus-ed1b534.mp3"
+},
+"double-jambe.phase.tendre": {
+"texte": "Tendez.",
+"s": 0.5,
+"tete": 0.02,
+"f": "tendez-e607e39.mp3",
+"autres": [
+{
+"s": 0.56,
+"tete": 0.02,
+"f": "tendez-0bf56c3.mp3"
+},
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "tendez-57a42a5.mp3"
+}
+]
+},
+"double-jambe.phase.revenir": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"abaisse-jambes.nom": {
+"texte": "Jambes qui descendent",
+"s": 1.49,
+"tete": 0.02,
+"f": "jambes-qui-descendent-bff22fe.mp3"
+},
+"abaisse-jambes.position": {
+"texte": "Sur le dos, jambes vers le ciel, bras au sol.",
+"s": 4.2,
+"tete": 0.55,
+"f": "sur-le-dos-jambes-vers-le-ciel-bras-61e297f.mp3"
+},
+"abaisse-jambes.action": {
+"texte": "Descendez les jambes lentement, puis remontez-les en soufflant.",
+"s": 4.78,
+"tete": 0.42,
+"f": "descendez-les-jambes-lentement-puis-f4ed652.mp3"
+},
+"abaisse-jambes.conseil.0": {
+"texte": "Arrêtez-vous avant que le dos ne décolle.",
+"s": 3.23,
+"tete": 0.69,
+"f": "arretez-vous-avant-que-le-dos-ne-dec-4b8ddd1.mp3"
+},
+"abaisse-jambes.conseil.1": {
+"texte": "La descente est plus lente que la montée.",
+"s": 2.78,
+"tete": 0.41,
+"f": "la-descente-est-plus-lente-que-la-mo-2f30ae3.mp3"
+},
+"abaisse-jambes.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"abaisse-jambes.phase.remonter": {
+"texte": "Remontez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "remontez-87f404b.mp3",
+"autres": [
+{
+"s": 0.95,
+"tete": 0.02,
+"f": "remontez-a375503.mp3"
+},
+{
+"s": 0.9,
+"tete": 0.02,
+"f": "remontez-7ba5cb3.mp3"
+}
+]
+},
+"lateral-rotation.nom": {
+"texte": "Latéral avec rotation",
+"s": 1.54,
+"tete": 0.02,
+"f": "lateral-avec-rotation-160a5e8.mp3"
+},
+"lateral-rotation.position": {
+"texte": "En gainage latéral, un bras vers le ciel.",
+"s": 3.47,
+"tete": 0.49,
+"f": "en-gainage-lateral-un-bras-vers-le-c-bb4ef52.mp3"
+},
+"lateral-rotation.action": {
+"texte": "Glissez le bras sous le buste en soufflant, puis rouvrez vers le ciel.",
+"s": 5.25,
+"tete": 0.55,
+"f": "glissez-le-bras-sous-le-buste-en-sou-7419f38.mp3"
+},
+"lateral-rotation.conseil.0": {
+"texte": "Le bassin reste haut.",
+"s": 1.49,
+"tete": 0.02,
+"f": "le-bassin-reste-haut-bd10883.mp3"
+},
+"lateral-rotation.conseil.1": {
+"texte": "Passez le bras loin sous le buste.",
+"s": 2.02,
+"tete": 0.02,
+"f": "passez-le-bras-loin-sous-le-buste-d7c2a00.mp3"
+},
+"lateral-rotation.phase.tourner": {
+"texte": "Tournez.",
+"s": 0.62,
+"tete": 0.02,
+"f": "tournez-fda9547.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "tournez-a50aca6.mp3"
+},
+{
+"s": 0.6,
+"tete": 0.02,
+"f": "tournez-b2a5481.mp3"
+}
+]
+},
+"lateral-rotation.phase.ouvrir": {
+"texte": "Ouvrez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "ouvrez-fdfdc15.mp3"
+},
+"lateral-rotation.avec.poids": {
+"texte": "Prenez un poids dans la main du dessus.",
+"s": 2.7,
+"tete": 0.47,
+"f": "prenez-un-poids-dans-la-main-du-dess-fd9e30b.mp3"
+},
+"squat-cosaque.nom": {
+"texte": "Squat latéral profond",
+"s": 1.59,
+"tete": 0.02,
+"f": "squat-lateral-profond-79ea55d.mp3"
+},
+"squat-cosaque.position": {
+"texte": "Debout, pieds très écartés, bras devant.",
+"s": 4.0,
+"tete": 0.61,
+"f": "debout-pieds-tres-ecartes-bras-devan-a194c3d.mp3"
+},
+"squat-cosaque.action": {
+"texte": "Descendez sur une jambe, l’autre reste tendue, puis changez.",
+"s": 4.89,
+"tete": 0.41,
+"f": "descendez-sur-une-jambe-lautre-reste-3b64707.mp3"
+},
+"squat-cosaque.conseil.0": {
+"texte": "Le talon reste au sol.",
+"s": 1.56,
+"tete": 0.02,
+"f": "le-talon-reste-au-sol-c823f60.mp3"
+},
+"squat-cosaque.conseil.1": {
+"texte": "Descendez seulement là où vous contrôlez.",
+"s": 3.3,
+"tete": 0.61,
+"f": "descendez-seulement-la-ou-vous-contr-9140f12.mp3"
+},
+"squat-cosaque.phase.descendre-d": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"squat-cosaque.phase.remonter-d": {
+"texte": "Remontez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "remontez-87f404b.mp3",
+"autres": [
+{
+"s": 0.95,
+"tete": 0.02,
+"f": "remontez-a375503.mp3"
+},
+{
+"s": 0.9,
+"tete": 0.02,
+"f": "remontez-7ba5cb3.mp3"
+}
+]
+},
+"fente-genou.nom": {
+"texte": "Fente et montée de genou",
+"s": 1.88,
+"tete": 0.02,
+"f": "fente-et-montee-de-genou-bed9b9c.mp3"
+},
+"fente-genou.position": {
+"texte": "Debout sur une jambe, l’autre prête à reculer.",
+"s": 3.95,
+"tete": 0.69,
+"f": "debout-sur-une-jambe-lautre-prete-a-fb39805.mp3"
+},
+"fente-genou.action": {
+"texte": "Descendez en fente arrière, puis montez le genou devant vous.",
+"s": 4.67,
+"tete": 0.46,
+"f": "descendez-en-fente-arriere-puis-mont-094af05.mp3"
+},
+"fente-genou.conseil.0": {
+"texte": "Grandissez-vous en haut.",
+"s": 1.52,
+"tete": 0.02,
+"f": "grandissez-vous-en-haut-96d3ac3.mp3"
+},
+"fente-genou.conseil.1": {
+"texte": "Contrôlez la descente, sans tomber.",
+"s": 2.49,
+"tete": 0.02,
+"f": "controlez-la-descente-sans-tomber-37278bd.mp3"
+},
+"fente-genou.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"fente-genou.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"fente-genou.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"chaise.nom": {
+"texte": "Chaise",
+"s": 0.71,
+"tete": 0.02,
+"f": "chaise-b8fadca.mp3"
+},
+"chaise.position": {
+"texte": "Debout, pieds presque joints.",
+"s": 2.18,
+"tete": 0.02,
+"f": "debout-pieds-presque-joints-cd3a95e.mp3"
+},
+"chaise.action": {
+"texte": "Reculez les hanches comme pour vous asseoir, levez les bras, et tenez.",
+"s": 5.43,
+"tete": 0.47,
+"f": "reculez-les-hanches-comme-pour-vous-4b4be2e.mp3"
+},
+"chaise.conseil.0": {
+"texte": "Le poids dans les talons.",
+"s": 1.57,
+"tete": 0.02,
+"f": "le-poids-dans-les-talons-56fd6a3.mp3"
+},
+"chaise.conseil.1": {
+"texte": "Descendez un peu plus à chaque souffle.",
+"s": 2.7,
+"tete": 0.37,
+"f": "descendez-un-peu-plus-a-chaque-souff-d2a22b8.mp3"
+},
+"chaise.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"pont-pas.nom": {
+"texte": "Pont, petits pas",
+"s": 1.71,
+"tete": 0.02,
+"f": "pont-petits-pas-f9066a5.mp3"
+},
+"pont-pas.position": {
+"texte": "En pont, bassin haut, en appui sur les talons.",
+"s": 4.25,
+"tete": 0.69,
+"f": "en-pont-bassin-haut-en-appui-sur-les-5de8e66.mp3"
+},
+"pont-pas.action": {
+"texte": "Éloignez les talons par petits pas, puis revenez, sans poser le bassin.",
+"s": 5.64,
+"tete": 0.61,
+"f": "eloignez-les-talons-par-petits-pas-p-524f481.mp3"
+},
+"pont-pas.conseil.0": {
+"texte": "Le bassin reste décollé.",
+"s": 1.7,
+"tete": 0.02,
+"f": "le-bassin-reste-decolle-19cb04c.mp3"
+},
+"pont-pas.conseil.1": {
+"texte": "Des pas très courts.",
+"s": 1.23,
+"tete": 0.02,
+"f": "des-pas-tres-courts-01d4f8c.mp3"
+},
+"pont-pas.phase.avancer": {
+"texte": "Avancez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "avancez-50d6446.mp3"
+},
+"pont-pas.phase.reculer": {
+"texte": "Reculez.",
+"s": 0.83,
+"tete": 0.02,
+"f": "reculez-0a4b2aa.mp3"
+},
+"cercles-jambe.nom": {
+"texte": "Cercles de jambe",
+"s": 1.21,
+"tete": 0.02,
+"f": "cercles-de-jambe-8fdfc11.mp3"
+},
+"cercles-jambe.position": {
+"texte": "Sur le côté, jambe du dessus tendue, à hauteur de hanche.",
+"s": 4.95,
+"tete": 0.69,
+"f": "sur-le-cote-jambe-du-dessus-tendue-a-eb70fa2.mp3"
+},
+"cercles-jambe.action": {
+"texte": "Dessinez de petits cercles réguliers, sans bouger le bassin.",
+"s": 4.42,
+"tete": 0.4,
+"f": "dessinez-de-petits-cercles-reguliers-42b465d.mp3"
+},
+"cercles-jambe.conseil.0": {
+"texte": "Des cercles petits et précis.",
+"s": 2.06,
+"tete": 0.02,
+"f": "des-cercles-petits-et-precis-ae600fc.mp3"
+},
+"cercles-jambe.conseil.1": {
+"texte": "Respirez sans bloquer.",
+"s": 1.56,
+"tete": 0.02,
+"f": "respirez-sans-bloquer-2609b82.mp3"
+},
+"cercles-jambe.phase.tourner": {
+"texte": "Tournez.",
+"s": 0.62,
+"tete": 0.02,
+"f": "tournez-fda9547.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "tournez-a50aca6.mp3"
+},
+{
+"s": 0.6,
+"tete": 0.02,
+"f": "tournez-b2a5481.mp3"
+}
+]
+},
+"interieur-cuisse.nom": {
+"texte": "Intérieur de cuisse",
+"s": 1.34,
+"tete": 0.02,
+"f": "interieur-de-cuisse-e15b99c.mp3"
+},
+"interieur-cuisse.position": {
+"texte": "Sur le côté, le pied du dessus posé devant.",
+"s": 3.38,
+"tete": 0.34,
+"f": "sur-le-cote-le-pied-du-dessus-pose-d-0c9c03a.mp3"
+},
+"interieur-cuisse.action": {
+"texte": "Levez la jambe du dessous en soufflant, redescendez sans la poser.",
+"s": 5.08,
+"tete": 0.4,
+"f": "levez-la-jambe-du-dessous-en-souffla-715ca3a.mp3"
+},
+"interieur-cuisse.conseil.0": {
+"texte": "Allongez la jambe loin.",
+"s": 1.57,
+"tete": 0.02,
+"f": "allongez-la-jambe-loin-c1b84ab.mp3"
+},
+"interieur-cuisse.conseil.1": {
+"texte": "Le mouvement est petit.",
+"s": 1.58,
+"tete": 0.02,
+"f": "le-mouvement-est-petit-d8a707e.mp3"
+},
+"interieur-cuisse.phase.lever": {
+"texte": "Levez.",
+"s": 0.76,
+"tete": 0.02,
+"f": "levez-7fd00a9.mp3",
+"autres": [
+{
+"s": 0.7,
+"tete": 0.02,
+"f": "levez-547be28.mp3"
+},
+{
+"s": 0.65,
+"tete": 0.02,
+"f": "levez-2c373bf.mp3"
+}
+]
+},
+"interieur-cuisse.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"pointes-pieds.nom": {
+"texte": "Montées sur pointes",
+"s": 1.34,
+"tete": 0.02,
+"f": "montees-sur-pointes-1ecf44d.mp3"
+},
+"pointes-pieds.position": {
+"texte": "Debout, nuque longue, pieds sous les hanches.",
+"s": 3.87,
+"tete": 0.55,
+"f": "debout-nuque-longue-pieds-sous-les-h-9c80d83.mp3"
+},
+"pointes-pieds.action": {
+"texte": "Montez sur la pointe des pieds, tenez, et freinez la descente.",
+"s": 4.92,
+"tete": 0.53,
+"f": "montez-sur-la-pointe-des-pieds-tenez-9008787.mp3"
+},
+"pointes-pieds.conseil.0": {
+"texte": "Appuyez sur le gros orteil.",
+"s": 1.92,
+"tete": 0.02,
+"f": "appuyez-sur-le-gros-orteil-4726e51.mp3"
+},
+"pointes-pieds.conseil.1": {
+"texte": "Le corps monte tout droit.",
+"s": 1.74,
+"tete": 0.02,
+"f": "le-corps-monte-tout-droit-f330a28.mp3"
+},
+"pointes-pieds.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"pointes-pieds.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"pointes-pieds.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"pompe-serree.nom": {
+"texte": "Pompe serrée",
+"s": 0.92,
+"tete": 0.02,
+"f": "pompe-serree-31c76ed.mp3"
+},
+"pompe-serree.position": {
+"texte": "En planche, mains sous les épaules.",
+"s": 2.49,
+"tete": 0.02,
+"f": "en-planche-mains-sous-les-epaules-9ddbd63.mp3"
+},
+"pompe-serree.action": {
+"texte": "Descendez les coudes contre les côtes, repoussez le sol en soufflant.",
+"s": 5.2,
+"tete": 0.54,
+"f": "descendez-les-coudes-contre-les-cote-4c0350e.mp3"
+},
+"pompe-serree.conseil.0": {
+"texte": "Les coudes frôlent les côtes.",
+"s": 2.02,
+"tete": 0.02,
+"f": "les-coudes-frolent-les-cotes-7d9ab2f.mp3"
+},
+"pompe-serree.conseil.1": {
+"texte": "La nuque reste longue.",
+"s": 1.57,
+"tete": 0.02,
+"f": "la-nuque-reste-longue-bb3f889.mp3"
+},
+"pompe-serree.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"pompe-serree.phase.pousser": {
+"texte": "Poussez.",
+"s": 0.67,
+"tete": 0.02,
+"f": "poussez-14426cb.mp3",
+"autres": [
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "poussez-540e91e.mp3"
+},
+{
+"s": 0.69,
+"tete": 0.02,
+"f": "poussez-e9059f4.mp3"
+}
+]
+},
+"pompe-v.nom": {
+"texte": "Pompe en V",
+"s": 0.89,
+"tete": 0.02,
+"f": "pompe-en-v-588dbec.mp3"
+},
+"pompe-v.position": {
+"texte": "Mains et pieds au sol, bassin très haut.",
+"s": 3.17,
+"tete": 0.34,
+"f": "mains-et-pieds-au-sol-bassin-tres-ha-e6a221d.mp3"
+},
+"pompe-v.action": {
+"texte": "Pliez les coudes, la tête vers le sol, puis repoussez en soufflant.",
+"s": 5.26,
+"tete": 0.5,
+"f": "pliez-les-coudes-la-tete-vers-le-sol-5ed76d2.mp3"
+},
+"pompe-v.conseil.0": {
+"texte": "Le bassin reste haut.",
+"s": 1.49,
+"tete": 0.02,
+"f": "le-bassin-reste-haut-bd10883.mp3"
+},
+"pompe-v.conseil.1": {
+"texte": "La tête descend devant les mains.",
+"s": 2.06,
+"tete": 0.02,
+"f": "la-tete-descend-devant-les-mains-e165185.mp3"
+},
+"pompe-v.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"pompe-v.phase.pousser": {
+"texte": "Poussez.",
+"s": 0.67,
+"tete": 0.02,
+"f": "poussez-14426cb.mp3",
+"autres": [
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "poussez-540e91e.mp3"
+},
+{
+"s": 0.69,
+"tete": 0.02,
+"f": "poussez-e9059f4.mp3"
+}
+]
+},
+"table-inversee.nom": {
+"texte": "Table renversée",
+"s": 1.13,
+"tete": 0.02,
+"f": "table-renversee-f351ebc.mp3"
+},
+"table-inversee.position": {
+"texte": "Asseyez-vous, pieds à plat, mains derrière vous.",
+"s": 4.01,
+"tete": 0.5,
+"f": "asseyez-vous-pieds-a-plat-mains-derr-c3fbddb.mp3"
+},
+"table-inversee.action": {
+"texte": "Montez le bassin à l’horizontale en soufflant, tenez, puis redescendez.",
+"s": 5.45,
+"tete": 0.41,
+"f": "montez-le-bassin-a-lhorizontale-en-s-8b42506.mp3"
+},
+"table-inversee.conseil.0": {
+"texte": "Ouvrez la poitrine.",
+"s": 1.33,
+"tete": 0.02,
+"f": "ouvrez-la-poitrine-f483a54.mp3"
+},
+"table-inversee.conseil.1": {
+"texte": "Serrez les fessiers.",
+"s": 1.42,
+"tete": 0.02,
+"f": "serrez-les-fessiers-e8efb8a.mp3"
+},
+"table-inversee.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"table-inversee.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"table-inversee.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"elevation-laterale.nom": {
+"texte": "Bras levés de côté",
+"s": 1.3,
+"tete": 0.02,
+"f": "bras-leves-de-cote-019fc1a.mp3"
+},
+"elevation-laterale.position": {
+"texte": "Debout, bras le long du corps, coudes souples.",
+"s": 4.13,
+"tete": 0.53,
+"f": "debout-bras-le-long-du-corps-coudes-9af6946.mp3"
+},
+"elevation-laterale.action": {
+"texte": "Levez les bras sur les côtés en soufflant, redescendez en quatre temps.",
+"s": 5.22,
+"tete": 0.52,
+"f": "levez-les-bras-sur-les-cotes-en-souf-bacd185.mp3"
+},
+"elevation-laterale.conseil.0": {
+"texte": "Pas plus haut que les épaules.",
+"s": 1.8,
+"tete": 0.02,
+"f": "pas-plus-haut-que-les-epaules-3a18501.mp3"
+},
+"elevation-laterale.conseil.1": {
+"texte": "Freinez la descente.",
+"s": 1.38,
+"tete": 0.02,
+"f": "freinez-la-descente-a7a3cd8.mp3"
+},
+"elevation-laterale.phase.lever": {
+"texte": "Levez.",
+"s": 0.76,
+"tete": 0.02,
+"f": "levez-7fd00a9.mp3",
+"autres": [
+{
+"s": 0.7,
+"tete": 0.02,
+"f": "levez-547be28.mp3"
+},
+{
+"s": 0.65,
+"tete": 0.02,
+"f": "levez-2c373bf.mp3"
+}
+]
+},
+"elevation-laterale.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"elevation-laterale.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"presse-epaules.nom": {
+"texte": "Bras vers le ciel",
+"s": 1.27,
+"tete": 0.02,
+"f": "bras-vers-le-ciel-8102d36.mp3"
+},
+"presse-epaules.position": {
+"texte": "Debout, coudes pliés, mains à hauteur d’épaules.",
+"s": 4.17,
+"tete": 0.61,
+"f": "debout-coudes-plies-mains-a-hauteur-44501df.mp3"
+},
+"presse-epaules.action": {
+"texte": "Poussez vers le ciel en soufflant, redescendez en quatre temps.",
+"s": 4.89,
+"tete": 0.69,
+"f": "poussez-vers-le-ciel-en-soufflant-re-8e7b202.mp3"
+},
+"presse-epaules.conseil.0": {
+"texte": "Ne creusez pas le bas du dos.",
+"s": 1.81,
+"tete": 0.02,
+"f": "ne-creusez-pas-le-bas-du-dos-2990b21.mp3"
+},
+"presse-epaules.conseil.1": {
+"texte": "Tendez les bras jusqu’au bout.",
+"s": 1.84,
+"tete": 0.02,
+"f": "tendez-les-bras-jusquau-bout-fe7a70b.mp3"
+},
+"presse-epaules.phase.pousser": {
+"texte": "Poussez.",
+"s": 0.67,
+"tete": 0.02,
+"f": "poussez-14426cb.mp3",
+"autres": [
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "poussez-540e91e.mp3"
+},
+{
+"s": 0.69,
+"tete": 0.02,
+"f": "poussez-e9059f4.mp3"
+}
+]
+},
+"presse-epaules.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"presse-epaules.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"biceps.nom": {
+"texte": "Flexion des coudes",
+"s": 1.28,
+"tete": 0.02,
+"f": "flexion-des-coudes-d43f361.mp3"
+},
+"biceps.position": {
+"texte": "Debout, bras le long du corps, paumes vers l’avant.",
+"s": 4.11,
+"tete": 0.5,
+"f": "debout-bras-le-long-du-corps-paumes-efa0689.mp3"
+},
+"biceps.action": {
+"texte": "Pliez les coudes en soufflant, redescendez en quatre temps.",
+"s": 4.63,
+"tete": 0.53,
+"f": "pliez-les-coudes-en-soufflant-redesc-fb73d15.mp3"
+},
+"biceps.conseil.0": {
+"texte": "Les coudes ne bougent pas.",
+"s": 1.8,
+"tete": 0.02,
+"f": "les-coudes-ne-bougent-pas-0a76f47.mp3"
+},
+"biceps.conseil.1": {
+"texte": "Serrez en haut.",
+"s": 1.1,
+"tete": 0.02,
+"f": "serrez-en-haut-f2cb907.mp3"
+},
+"biceps.phase.plier": {
+"texte": "Pliez.",
+"s": 0.69,
+"tete": 0.02,
+"f": "pliez-eccdec3.mp3"
+},
+"biceps.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"biceps.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"triceps-penche.nom": {
+"texte": "Bras tendus en arrière",
+"s": 1.56,
+"tete": 0.02,
+"f": "bras-tendus-en-arriere-fa3de8c.mp3"
+},
+"triceps-penche.position": {
+"texte": "Buste penché, dos plat, coudes contre les côtes.",
+"s": 4.43,
+"tete": 0.69,
+"f": "buste-penche-dos-plat-coudes-contre-8903c17.mp3"
+},
+"triceps-penche.action": {
+"texte": "Tendez les bras vers l’arrière en soufflant, revenez lentement.",
+"s": 4.51,
+"tete": 0.37,
+"f": "tendez-les-bras-vers-larriere-en-sou-59ebf7d.mp3"
+},
+"triceps-penche.conseil.0": {
+"texte": "Les coudes restent hauts.",
+"s": 1.67,
+"tete": 0.02,
+"f": "les-coudes-restent-hauts-6508612.mp3"
+},
+"triceps-penche.conseil.1": {
+"texte": "Seuls les avant-bras bougent.",
+"s": 2.0,
+"tete": 0.02,
+"f": "seuls-les-avant-bras-bougent-309e506.mp3"
+},
+"triceps-penche.phase.tendre": {
+"texte": "Tendez.",
+"s": 0.5,
+"tete": 0.02,
+"f": "tendez-e607e39.mp3",
+"autres": [
+{
+"s": 0.56,
+"tete": 0.02,
+"f": "tendez-0bf56c3.mp3"
+},
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "tendez-57a42a5.mp3"
+}
+]
+},
+"triceps-penche.phase.plier": {
+"texte": "Pliez.",
+"s": 0.69,
+"tete": 0.02,
+"f": "pliez-eccdec3.mp3"
+},
+"triceps-penche.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"rowing-penche.nom": {
+"texte": "Tirage buste penché",
+"s": 1.64,
+"tete": 0.02,
+"f": "tirage-buste-penche-d3d3389.mp3"
+},
+"rowing-penche.position": {
+"texte": "Buste penché, dos plat, bras longs vers le sol.",
+"s": 4.37,
+"tete": 0.5,
+"f": "buste-penche-dos-plat-bras-longs-ver-e5510d1.mp3"
+},
+"rowing-penche.action": {
+"texte": "Tirez les coudes en arrière en soufflant, tenez, puis redescendez.",
+"s": 5.46,
+"tete": 0.78,
+"f": "tirez-les-coudes-en-arriere-en-souff-9c81570.mp3"
+},
+"rowing-penche.conseil.0": {
+"texte": "Serrez les omoplates.",
+"s": 1.47,
+"tete": 0.02,
+"f": "serrez-les-omoplates-296ba38.mp3"
+},
+"rowing-penche.conseil.1": {
+"texte": "La nuque suit la ligne du dos.",
+"s": 1.96,
+"tete": 0.02,
+"f": "la-nuque-suit-la-ligne-du-dos-f7d97e2.mp3"
+},
+"rowing-penche.phase.tirer": {
+"texte": "Tirez.",
+"s": 0.6,
+"tete": 0.02,
+"f": "tirez-e0148e3.mp3"
+},
+"rowing-penche.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"rowing-penche.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"rowing-penche.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"ecarte-elastique.nom": {
+"texte": "Élastique écarté",
+"s": 1.47,
+"tete": 0.02,
+"f": "elastique-ecarte-5813bd5.mp3"
+},
+"ecarte-elastique.position": {
+"texte": "Debout, bras tendus devant, à hauteur d’épaules.",
+"s": 4.26,
+"tete": 0.78,
+"f": "debout-bras-tendus-devant-a-hauteur-176f70d.mp3"
+},
+"ecarte-elastique.action": {
+"texte": "Ouvrez les bras en croix en soufflant, revenez en trois temps.",
+"s": 4.3,
+"tete": 0.4,
+"f": "ouvrez-les-bras-en-croix-en-soufflan-d9e7064.mp3"
+},
+"ecarte-elastique.conseil.0": {
+"texte": "Les épaules restent basses.",
+"s": 1.73,
+"tete": 0.02,
+"f": "les-epaules-restent-basses-38ac85d.mp3"
+},
+"ecarte-elastique.conseil.1": {
+"texte": "Gardez les côtes fermées.",
+"s": 1.68,
+"tete": 0.02,
+"f": "gardez-les-cotes-fermees-a259dd3.mp3"
+},
+"ecarte-elastique.phase.ecarter": {
+"texte": "Écartez.",
+"s": 0.78,
+"tete": 0.02,
+"f": "ecartez-63197f5.mp3"
+},
+"ecarte-elastique.phase.revenir": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"ecarte-elastique.avec.elastique": {
+"texte": "Tendez l’élastique entre vos mains.",
+"s": 2.1,
+"tete": 0.02,
+"f": "tendez-lelastique-entre-vos-mains-a982912.mp3",
+"autres": [
+{
+"s": 2.1,
+"tete": 0.02,
+"f": "tendez-lelastique-entre-vos-mains-5bca20e.mp3"
+},
+{
+"s": 2.09,
+"tete": 0.02,
+"f": "tendez-lelastique-entre-vos-mains-589ff5d.mp3"
+}
+]
+},
+"tirage-ventre.nom": {
+"texte": "Coudes vers les côtes",
+"s": 1.34,
+"tete": 0.02,
+"f": "coudes-vers-les-cotes-147dc25.mp3"
+},
+"tirage-ventre.position": {
+"texte": "Sur le ventre, pieds au sol, poitrine décollée, bras devant.",
+"s": 5.23,
+"tete": 0.69,
+"f": "sur-le-ventre-pieds-au-sol-poitrine-f5ea7e8.mp3"
+},
+"tirage-ventre.action": {
+"texte": "Tirez les coudes vers les côtes en soufflant, tenez, puis retendez.",
+"s": 5.25,
+"tete": 0.5,
+"f": "tirez-les-coudes-vers-les-cotes-en-s-000f64b.mp3"
+},
+"tirage-ventre.conseil.0": {
+"texte": "Imaginez une barre à tirer vers vous.",
+"s": 2.96,
+"tete": 0.54,
+"f": "imaginez-une-barre-a-tirer-vers-vous-28372d5.mp3"
+},
+"tirage-ventre.conseil.1": {
+"texte": "Épaules loin des oreilles.",
+"s": 1.83,
+"tete": 0.02,
+"f": "epaules-loin-des-oreilles-8716dc5.mp3"
+},
+"tirage-ventre.phase.tirer": {
+"texte": "Tirez.",
+"s": 0.6,
+"tete": 0.02,
+"f": "tirez-e0148e3.mp3"
+},
+"tirage-ventre.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"tirage-ventre.phase.tendre": {
+"texte": "Tendez.",
+"s": 0.5,
+"tete": 0.02,
+"f": "tendez-e607e39.mp3",
+"autres": [
+{
+"s": 0.56,
+"tete": 0.02,
+"f": "tendez-0bf56c3.mp3"
+},
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "tendez-57a42a5.mp3"
+}
+]
+},
+"tirage-ventre.avec.elastique": {
+"texte": "Tendez l’élastique entre vos mains.",
+"s": 2.1,
+"tete": 0.02,
+"f": "tendez-lelastique-entre-vos-mains-a982912.mp3",
+"autres": [
+{
+"s": 2.1,
+"tete": 0.02,
+"f": "tendez-lelastique-entre-vos-mains-5bca20e.mp3"
+},
+{
+"s": 2.09,
+"tete": 0.02,
+"f": "tendez-lelastique-entre-vos-mains-589ff5d.mp3"
+}
+]
+},
+"chiot.nom": {
+"texte": "Épaules ouvertes",
+"s": 1.13,
+"tete": 0.02,
+"f": "epaules-ouvertes-2d09ac6.mp3"
+},
+"chiot.position": {
+"texte": "À quatre pattes, avancez les mains, le bassin reste haut.",
+"s": 4.7,
+"tete": 0.69,
+"f": "a-quatre-pattes-avancez-les-mains-le-d4f3b92.mp3"
+},
+"chiot.action": {
+"texte": "Laissez fondre la poitrine vers le sol à chaque souffle.",
+"s": 3.79,
+"tete": 0.44,
+"f": "laissez-fondre-la-poitrine-vers-le-s-7474312.mp3"
+},
+"chiot.conseil.0": {
+"texte": "Hanches au-dessus des genoux.",
+"s": 1.85,
+"tete": 0.02,
+"f": "hanches-au-dessus-des-genoux-f222c3b.mp3"
+},
+"chiot.conseil.1": {
+"texte": "Bras longs et actifs.",
+"s": 1.7,
+"tete": 0.02,
+"f": "bras-longs-et-actifs-8ab8e09.mp3"
+},
+"chiot.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"elephant.nom": {
+"texte": "Marche de l’éléphant",
+"s": 1.42,
+"tete": 0.02,
+"f": "marche-de-lelephant-51c046f.mp3"
+},
+"elephant.position": {
+"texte": "Debout, penchez-vous vers l’avant, mains au sol ou sur les tibias.",
+"s": 5.11,
+"tete": 0.43,
+"f": "debout-penchez-vous-vers-lavant-main-1862595.mp3"
+},
+"elephant.action": {
+"texte": "Tendez une jambe pendant que l’autre genou plie, puis changez.",
+"s": 4.68,
+"tete": 0.43,
+"f": "tendez-une-jambe-pendant-que-lautre-11b2460.mp3"
+},
+"elephant.conseil.0": {
+"texte": "Laissez la tête et le dos relâchés.",
+"s": 2.5,
+"tete": 0.02,
+"f": "laissez-la-tete-et-le-dos-relaches-d45e86b.mp3"
+},
+"elephant.conseil.1": {
+"texte": "Le talon reste au sol.",
+"s": 1.56,
+"tete": 0.02,
+"f": "le-talon-reste-au-sol-c823f60.mp3"
+},
+"elephant.phase.tendre-d": {
+"texte": "Tendez.",
+"s": 0.5,
+"tete": 0.02,
+"f": "tendez-e607e39.mp3",
+"autres": [
+{
+"s": 0.56,
+"tete": 0.02,
+"f": "tendez-0bf56c3.mp3"
+},
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "tendez-57a42a5.mp3"
+}
+]
+},
+"ecart-assis.nom": {
+"texte": "Jambes écartées",
+"s": 1.07,
+"tete": 0.02,
+"f": "jambes-ecartees-d2a6f9e.mp3"
+},
+"ecart-assis.position": {
+"texte": "Asseyez-vous, jambes tendues, bien écartées.",
+"s": 4.04,
+"tete": 0.69,
+"f": "asseyez-vous-jambes-tendues-bien-eca-f835291.mp3"
+},
+"ecart-assis.action": {
+"texte": "Avancez les mains devant vous, dos long, à chaque souffle.",
+"s": 4.71,
+"tete": 0.61,
+"f": "avancez-les-mains-devant-vous-dos-lo-119e713.mp3"
+},
+"ecart-assis.conseil.0": {
+"texte": "Les rotules regardent le plafond.",
+"s": 2.19,
+"tete": 0.02,
+"f": "les-rotules-regardent-le-plafond-f93438b.mp3"
+},
+"ecart-assis.conseil.1": {
+"texte": "La poitrine avance avant la tête.",
+"s": 2.34,
+"tete": 0.02,
+"f": "la-poitrine-avance-avant-la-tete-f8459cf.mp3"
+},
+"ecart-assis.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"cobra.nom": {
+"texte": "Cobra",
+"s": 0.62,
+"tete": 0.02,
+"f": "cobra-5478e91.mp3"
+},
+"cobra.position": {
+"texte": "Sur le ventre, pieds au sol, mains sous les épaules.",
+"s": 4.36,
+"tete": 0.61,
+"f": "sur-le-ventre-pieds-au-sol-mains-sou-f774fcf.mp3"
+},
+"cobra.action": {
+"texte": "Montez la poitrine en inspirant, tenez, puis reposez lentement.",
+"s": 5.08,
+"tete": 0.54,
+"f": "montez-la-poitrine-en-inspirant-tene-66da0f0.mp3"
+},
+"cobra.conseil.0": {
+"texte": "Utilisez le dos avant les bras.",
+"s": 1.96,
+"tete": 0.02,
+"f": "utilisez-le-dos-avant-les-bras-5c6cb76.mp3"
+},
+"cobra.conseil.1": {
+"texte": "Le bassin reste au sol.",
+"s": 1.63,
+"tete": 0.02,
+"f": "le-bassin-reste-au-sol-4f6515d.mp3"
+},
+"cobra.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"cobra.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"cobra.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"torsion-assise.nom": {
+"texte": "Torsion assise",
+"s": 1.05,
+"tete": 0.02,
+"f": "torsion-assise-4e71a15.mp3"
+},
+"torsion-assise.position": {
+"texte": "En position assise, passez un pied par-dessus l’autre jambe.",
+"s": 4.73,
+"tete": 0.53,
+"f": "en-position-assise-passez-un-pied-pa-dc03b62.mp3"
+},
+"torsion-assise.action": {
+"texte": "Grandissez-vous en inspirant, tournez en soufflant.",
+"s": 4.14,
+"tete": 0.53,
+"f": "grandissez-vous-en-inspirant-tournez-9ad5d23.mp3"
+},
+"torsion-assise.conseil.0": {
+"texte": "Tournez depuis les côtes.",
+"s": 1.6,
+"tete": 0.02,
+"f": "tournez-depuis-les-cotes-761c3d3.mp3"
+},
+"torsion-assise.conseil.1": {
+"texte": "Les deux fesses restent au sol.",
+"s": 2.02,
+"tete": 0.02,
+"f": "les-deux-fesses-restent-au-sol-edfffef.mp3"
+},
+"torsion-assise.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"ischios-dos.nom": {
+"texte": "Jambe vers le ciel",
+"s": 1.28,
+"tete": 0.02,
+"f": "jambe-vers-le-ciel-f0fb096.mp3"
+},
+"ischios-dos.position": {
+"texte": "Sur le dos, une jambe vers le ciel, tenue derrière la cuisse.",
+"s": 4.85,
+"tete": 0.5,
+"f": "sur-le-dos-une-jambe-vers-le-ciel-te-c69ec03.mp3"
+},
+"ischios-dos.action": {
+"texte": "Rapprochez la jambe à chaque souffle, le bassin reste au sol.",
+"s": 4.86,
+"tete": 0.54,
+"f": "rapprochez-la-jambe-a-chaque-souffle-bcfc4ee.mp3"
+},
+"ischios-dos.conseil.0": {
+"texte": "Genou souple plutôt que bassin décollé.",
+"s": 3.08,
+"tete": 0.34,
+"f": "genou-souple-plutot-que-bassin-decol-8beea03.mp3"
+},
+"ischios-dos.conseil.1": {
+"texte": "L’autre jambe reste longue, au sol.",
+"s": 2.62,
+"tete": 0.02,
+"f": "lautre-jambe-reste-longue-au-sol-dd30df7.mp3"
+},
+"ischios-dos.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"quadriceps-cote.nom": {
+"texte": "Talon vers la fesse",
+"s": 1.34,
+"tete": 0.02,
+"f": "talon-vers-la-fesse-74f869d.mp3"
+},
+"quadriceps-cote.position": {
+"texte": "Sur le côté, attrapez le pied du dessus derrière vous.",
+"s": 4.16,
+"tete": 0.34,
+"f": "sur-le-cote-attrapez-le-pied-du-dess-08f5523.mp3"
+},
+"quadriceps-cote.action": {
+"texte": "Approchez le talon de la fesse, bassin rentré, et respirez.",
+"s": 4.74,
+"tete": 0.55,
+"f": "approchez-le-talon-de-la-fesse-bassi-6380013.mp3"
+},
+"quadriceps-cote.conseil.0": {
+"texte": "Les genoux restent l’un sur l’autre.",
+"s": 2.58,
+"tete": 0.35,
+"f": "les-genoux-restent-lun-sur-lautre-be7585e.mp3"
+},
+"quadriceps-cote.conseil.1": {
+"texte": "Ne creusez pas le dos.",
+"s": 1.48,
+"tete": 0.02,
+"f": "ne-creusez-pas-le-dos-fdd6653.mp3"
+},
+"quadriceps-cote.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"poitrine-coussin.nom": {
+"texte": "Poitrine ouverte",
+"s": 1.13,
+"tete": 0.02,
+"f": "poitrine-ouverte-6c92c23.mp3"
+},
+"poitrine-coussin.position": {
+"texte": "Allongez-vous sur le dos, genoux pliés, pieds à plat.",
+"s": 4.5,
+"tete": 0.55,
+"f": "allongez-vous-sur-le-dos-genoux-plie-d4f8ad4.mp3"
+},
+"poitrine-coussin.action": {
+"texte": "Ouvrez les bras, paumes vers le ciel, et laissez-les descendre.",
+"s": 4.85,
+"tete": 0.39,
+"f": "ouvrez-les-bras-paumes-vers-le-ciel-903ff66.mp3"
+},
+"poitrine-coussin.conseil.0": {
+"texte": "Laissez le coussin vous porter.",
+"s": 1.79,
+"tete": 0.02,
+"f": "laissez-le-coussin-vous-porter-0a41549.mp3"
+},
+"poitrine-coussin.conseil.1": {
+"texte": "Relâchez les mains et la mâchoire.",
+"s": 2.4,
+"tete": 0.02,
+"f": "relachez-les-mains-et-la-machoire-7c3d3d1.mp3"
+},
+"poitrine-coussin.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"poitrine-coussin.avec.coussin": {
+"texte": "Placez le coussin en long, sous le dos et la tête.",
+"s": 4.06,
+"tete": 0.53,
+"f": "placez-le-coussin-en-long-sous-le-do-45e1785.mp3"
+},
+"bebe-heureux.nom": {
+"texte": "Bébé heureux",
+"s": 1.15,
+"tete": 0.02,
+"f": "bebe-heureux-ea47854.mp3"
+},
+"bebe-heureux.position": {
+"texte": "Sur le dos, attrapez l’extérieur des pieds, genoux ouverts.",
+"s": 4.85,
+"tete": 0.54,
+"f": "sur-le-dos-attrapez-lexterieur-des-p-f44bdcf.mp3"
+},
+"bebe-heureux.action": {
+"texte": "Laissez le bassin s’alourdir vers le sol à chaque souffle.",
+"s": 3.95,
+"tete": 0.41,
+"f": "laissez-le-bassin-salourdir-vers-le-82c8888.mp3"
+},
+"bebe-heureux.conseil.0": {
+"texte": "La nuque reste longue.",
+"s": 1.57,
+"tete": 0.02,
+"f": "la-nuque-reste-longue-bb3f889.mp3"
+},
+"bebe-heureux.conseil.1": {
+"texte": "Tenez les chevilles si c’est plus simple.",
+"s": 3.09,
+"tete": 0.55,
+"f": "tenez-les-chevilles-si-cest-plus-sim-0bfb363.mp3"
+},
+"bebe-heureux.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"course-sur-place.nom": {
+"texte": "Course, genoux hauts",
+"s": 1.8,
+"tete": 0.02,
+"f": "course-genoux-hauts-08f5dd1.mp3"
+},
+"course-sur-place.position": {
+"texte": "Debout sur l’avant des pieds, coudes pliés.",
+"s": 3.34,
+"tete": 0.37,
+"f": "debout-sur-lavant-des-pieds-coudes-p-6aaf05b.mp3"
+},
+"course-sur-place.action": {
+"texte": "Courez sur place en montant les genoux à hauteur de hanche.",
+"s": 4.39,
+"tete": 0.54,
+"f": "courez-sur-place-en-montant-les-geno-0c210aa.mp3"
+},
+"course-sur-place.conseil.0": {
+"texte": "Rebonds légers, sans bruit.",
+"s": 2.01,
+"tete": 0.02,
+"f": "rebonds-legers-sans-bruit-3a5a8b8.mp3"
+},
+"course-sur-place.conseil.1": {
+"texte": "Le buste reste droit.",
+"s": 1.48,
+"tete": 0.02,
+"f": "le-buste-reste-droit-5a407d8.mp3"
+},
+"course-sur-place.conseil.2": {
+"texte": "Soufflez régulièrement.",
+"s": 1.63,
+"tete": 0.02,
+"f": "soufflez-regulierement-72a736a.mp3"
+},
+"sauts-etoile.nom": {
+"texte": "Sauts en étoile",
+"s": 1.15,
+"tete": 0.02,
+"f": "sauts-en-etoile-a847f19.mp3"
+},
+"sauts-etoile.position": {
+"texte": "Debout, pieds joints, bras le long du corps.",
+"s": 3.79,
+"tete": 0.61,
+"f": "debout-pieds-joints-bras-le-long-du-1b9bb51.mp3"
+},
+"sauts-etoile.action": {
+"texte": "Sautez en écartant pieds et bras, puis refermez d’un autre saut.",
+"s": 5.04,
+"tete": 0.5,
+"f": "sautez-en-ecartant-pieds-et-bras-pui-e966a7a.mp3"
+},
+"sauts-etoile.conseil.0": {
+"texte": "Amortissez sur l’avant des pieds.",
+"s": 2.12,
+"tete": 0.02,
+"f": "amortissez-sur-lavant-des-pieds-abaedd8.mp3"
+},
+"sauts-etoile.conseil.1": {
+"texte": "Les genoux suivent la ligne des pieds.",
+"s": 2.89,
+"tete": 0.55,
+"f": "les-genoux-suivent-la-ligne-des-pied-d6c4d2f.mp3"
+},
+"sauts-etoile.conseil.2": {
+"texte": "Gardez un rythme que vous pouvez tenir.",
+"s": 2.62,
+"tete": 0.34,
+"f": "gardez-un-rythme-que-vous-pouvez-ten-c8d0ebf.mp3"
+},
+"burpee-pompe.nom": {
+"texte": "Burpee avec pompe",
+"s": 1.35,
+"tete": 0.02,
+"f": "burpee-avec-pompe-4471392.mp3"
+},
+"burpee-pompe.position": {
+"texte": "Debout, de l’espace derrière vous.",
+"s": 2.42,
+"tete": 0.02,
+"f": "debout-de-lespace-derriere-vous-eb536d1.mp3"
+},
+"burpee-pompe.action": {
+"texte": "Mains au sol, reculez en planche, faites une pompe, ramenez les pieds et relevez-vous.",
+"s": 7.84,
+"tete": 1.0,
+"f": "mains-au-sol-reculez-en-planche-fait-1e42a86.mp3"
+},
+"burpee-pompe.conseil.0": {
+"texte": "Posez les genoux pour la pompe si besoin.",
+"s": 3.12,
+"tete": 0.53,
+"f": "posez-les-genoux-pour-la-pompe-si-be-d8a2a01.mp3"
+},
+"burpee-pompe.conseil.1": {
+"texte": "Le corps descend d’un bloc.",
+"s": 1.81,
+"tete": 0.02,
+"f": "le-corps-descend-dun-bloc-fd5c2e1.mp3"
+},
+"burpee-pompe.conseil.2": {
+"texte": "Reprenez votre souffle debout.",
+"s": 2.0,
+"tete": 0.02,
+"f": "reprenez-votre-souffle-debout-c900522.mp3"
+},
+"grimpeur-rapide.nom": {
+"texte": "Course en planche",
+"s": 1.2,
+"tete": 0.02,
+"f": "course-en-planche-cf329f3.mp3"
+},
+"grimpeur-rapide.position": {
+"texte": "En planche, bras tendus, mains sous les épaules.",
+"s": 4.01,
+"tete": 0.53,
+"f": "en-planche-bras-tendus-mains-sous-le-18cd54e.mp3"
+},
+"grimpeur-rapide.action": {
+"texte": "Courez sur place, un genou après l’autre vers la poitrine.",
+"s": 4.57,
+"tete": 0.52,
+"f": "courez-sur-place-un-genou-apres-laut-d76e959.mp3"
+},
+"grimpeur-rapide.conseil.0": {
+"texte": "Le bassin reste bas et stable.",
+"s": 2.14,
+"tete": 0.02,
+"f": "le-bassin-reste-bas-et-stable-0646b37.mp3"
+},
+"grimpeur-rapide.conseil.1": {
+"texte": "Repoussez le sol avec les mains.",
+"s": 2.02,
+"tete": 0.02,
+"f": "repoussez-le-sol-avec-les-mains-e812162.mp3"
+},
+"grimpeur-rapide.conseil.2": {
+"texte": "Gardez un souffle régulier.",
+"s": 1.91,
+"tete": 0.02,
+"f": "gardez-un-souffle-regulier-1ef5757.mp3"
+},
+"squat-patineur.nom": {
+"texte": "Squat sur une jambe",
+"s": 1.35,
+"tete": 0.02,
+"f": "squat-sur-une-jambe-f734c5e.mp3"
+},
+"squat-patineur.position": {
+"texte": "Debout sur une jambe, l’autre pied décollé derrière.",
+"s": 4.26,
+"tete": 0.55,
+"f": "debout-sur-une-jambe-lautre-pied-dec-217cae3.mp3"
+},
+"squat-patineur.action": {
+"texte": "Descendez le genou arrière vers le sol, bras tendus devant, puis remontez.",
+"s": 5.65,
+"tete": 0.41,
+"f": "descendez-le-genou-arriere-vers-le-s-f0aee3b.mp3"
+},
+"squat-patineur.conseil.0": {
+"texte": "Descendez en trois secondes.",
+"s": 1.99,
+"tete": 0.02,
+"f": "descendez-en-trois-secondes-3f52d4c.mp3"
+},
+"squat-patineur.conseil.1": {
+"texte": "Le pied d’appui reste bien à plat.",
+"s": 2.38,
+"tete": 0.02,
+"f": "le-pied-dappui-reste-bien-a-plat-60897d4.mp3"
+},
+"squat-patineur.conseil.2": {
+"texte": "Penchez un peu le buste pour garder l’équilibre.",
+"s": 3.62,
+"tete": 0.78,
+"f": "penchez-un-peu-le-buste-pour-garder-0673031.mp3"
+},
+"squat-patineur.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"squat-patineur.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"pompe-archer.nom": {
+"texte": "Pompe archer",
+"s": 1.13,
+"tete": 0.02,
+"f": "pompe-archer-454be75.mp3"
+},
+"pompe-archer.position": {
+"texte": "En planche, mains très écartées, doigts un peu vers l’extérieur.",
+"s": 5.07,
+"tete": 0.53,
+"f": "en-planche-mains-tres-ecartees-doigt-628d6bd.mp3"
+},
+"pompe-archer.action": {
+"texte": "Descendez vers une main, l’autre bras reste tendu, repoussez, puis changez.",
+"s": 5.96,
+"tete": 0.61,
+"f": "descendez-vers-une-main-lautre-bras-087b07a.mp3"
+},
+"pompe-archer.conseil.0": {
+"texte": "Le bassin suit la poitrine.",
+"s": 1.92,
+"tete": 0.02,
+"f": "le-bassin-suit-la-poitrine-f8b75b1.mp3"
+},
+"pompe-archer.conseil.1": {
+"texte": "Le bras tendu ne fait qu’accompagner.",
+"s": 2.58,
+"tete": 0.4,
+"f": "le-bras-tendu-ne-fait-quaccompagner-1b13905.mp3"
+},
+"pompe-archer.phase.descendre-d": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"planche-montante.nom": {
+"texte": "Avant-bras, puis mains",
+"s": 1.63,
+"tete": 0.02,
+"f": "avant-bras-puis-mains-12d1d99.mp3"
+},
+"planche-montante.position": {
+"texte": "En planche sur les avant-bras, pieds écartés.",
+"s": 3.78,
+"tete": 0.61,
+"f": "en-planche-sur-les-avant-bras-pieds-2290935.mp3"
+},
+"planche-montante.action": {
+"texte": "Montez une main après l’autre, bras tendus, puis redescendez. Changez de main à chaque tour.",
+"s": 7.14,
+"tete": 0.61,
+"f": "montez-une-main-apres-lautre-bras-te-f47b291.mp3"
+},
+"planche-montante.conseil.0": {
+"texte": "Le bassin bouge le moins possible.",
+"s": 2.27,
+"tete": 0.02,
+"f": "le-bassin-bouge-le-moins-possible-cac0680.mp3"
+},
+"planche-montante.conseil.1": {
+"texte": "Posez la main sous l’épaule.",
+"s": 1.71,
+"tete": 0.02,
+"f": "posez-la-main-sous-lepaule-5b5953a.mp3"
+},
+"planche-montante.phase.monter-d": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"planche-oiseau.nom": {
+"texte": "Planche, bras et jambe",
+"s": 1.79,
+"tete": 0.02,
+"f": "planche-bras-et-jambe-0ef5903.mp3"
+},
+"planche-oiseau.position": {
+"texte": "En planche, bras tendus, pieds écartés.",
+"s": 3.67,
+"tete": 0.69,
+"f": "en-planche-bras-tendus-pieds-ecartes-5d4d842.mp3"
+},
+"planche-oiseau.action": {
+"texte": "Levez un bras et la jambe opposée, tenez, reposez, puis changez.",
+"s": 5.7,
+"tete": 0.46,
+"f": "levez-un-bras-et-la-jambe-opposee-te-dc1002b.mp3"
+},
+"planche-oiseau.conseil.0": {
+"texte": "Le bassin ne tourne pas.",
+"s": 1.65,
+"tete": 0.02,
+"f": "le-bassin-ne-tourne-pas-3fddcfa.mp3"
+},
+"planche-oiseau.conseil.1": {
+"texte": "Allongez-vous du talon aux doigts.",
+"s": 2.1,
+"tete": 0.02,
+"f": "allongez-vous-du-talon-aux-doigts-a15d496.mp3"
+},
+"planche-oiseau.phase.lever-d": {
+"texte": "Levez.",
+"s": 0.76,
+"tete": 0.02,
+"f": "levez-7fd00a9.mp3",
+"autres": [
+{
+"s": 0.7,
+"tete": 0.02,
+"f": "levez-547be28.mp3"
+},
+{
+"s": 0.65,
+"tete": 0.02,
+"f": "levez-2c373bf.mp3"
+}
+]
+},
+"planche-inversee.nom": {
+"texte": "Planche inversée",
+"s": 1.26,
+"tete": 0.02,
+"f": "planche-inversee-e5f587e.mp3"
+},
+"planche-inversee.position": {
+"texte": "Asseyez-vous, jambes longues, mains derrière vous, doigts vers les pieds.",
+"s": 6.04,
+"tete": 0.72,
+"f": "asseyez-vous-jambes-longues-mains-de-b054984.mp3"
+},
+"planche-inversee.action": {
+"texte": "Montez le bassin jusqu’à former une ligne des épaules aux talons, et tenez.",
+"s": 5.33,
+"tete": 0.36,
+"f": "montez-le-bassin-jusqua-former-une-l-0a3c441.mp3"
+},
+"planche-inversee.conseil.0": {
+"texte": "Repoussez le sol avec les mains.",
+"s": 2.02,
+"tete": 0.02,
+"f": "repoussez-le-sol-avec-les-mains-e812162.mp3"
+},
+"planche-inversee.conseil.1": {
+"texte": "Serrez les fessiers.",
+"s": 1.42,
+"tete": 0.02,
+"f": "serrez-les-fessiers-e8efb8a.mp3"
+},
+"planche-inversee.conseil.2": {
+"texte": "La nuque reste longue.",
+"s": 1.57,
+"tete": 0.02,
+"f": "la-nuque-reste-longue-bb3f889.mp3"
+},
+"planche-inversee.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"dauphin.nom": {
+"texte": "Dauphin",
+"s": 0.73,
+"tete": 0.02,
+"f": "dauphin-ca163cf.mp3"
+},
+"dauphin.position": {
+"texte": "Avant-bras au sol, bassin très haut, jambes longues.",
+"s": 4.21,
+"tete": 0.53,
+"f": "avant-bras-au-sol-bassin-tres-haut-j-4870003.mp3"
+},
+"dauphin.action": {
+"texte": "Avancez le visage au-dessus des mains, puis repoussez le sol en soufflant.",
+"s": 5.39,
+"tete": 0.54,
+"f": "avancez-le-visage-au-dessus-des-main-95bf779.mp3"
+},
+"dauphin.conseil.0": {
+"texte": "Les coudes ne s’écartent pas.",
+"s": 1.88,
+"tete": 0.02,
+"f": "les-coudes-ne-secartent-pas-0bd9990.mp3"
+},
+"dauphin.conseil.1": {
+"texte": "Repoussez le sol jusqu’au bout.",
+"s": 2.16,
+"tete": 0.02,
+"f": "repoussez-le-sol-jusquau-bout-f2776b6.mp3"
+},
+"dauphin.conseil.2": {
+"texte": "Pliez un peu les genoux si le dos s’arrondit.",
+"s": 3.75,
+"tete": 0.78,
+"f": "pliez-un-peu-les-genoux-si-le-dos-sa-4ae3d44.mp3"
+},
+"dauphin.phase.avancer": {
+"texte": "Avancez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "avancez-50d6446.mp3"
+},
+"dauphin.phase.repousser": {
+"texte": "Repoussez.",
+"s": 0.98,
+"tete": 0.02,
+"f": "repoussez-b3ec884.mp3"
+},
+"crabe.nom": {
+"texte": "Crabe, main au pied",
+"s": 1.56,
+"tete": 0.02,
+"f": "crabe-main-au-pied-5c52c01.mp3"
+},
+"crabe.position": {
+"texte": "Asseyez-vous, pieds à plat, mains derrière vous, puis décollez le bassin.",
+"s": 5.87,
+"tete": 0.69,
+"f": "asseyez-vous-pieds-a-plat-mains-derr-e01ecfb.mp3"
+},
+"crabe.action": {
+"texte": "Touchez un pied avec la main opposée, reposez, puis changez.",
+"s": 4.9,
+"tete": 0.43,
+"f": "touchez-un-pied-avec-la-main-opposee-90e500c.mp3"
+},
+"crabe.conseil.0": {
+"texte": "Le bassin reste haut.",
+"s": 1.49,
+"tete": 0.02,
+"f": "le-bassin-reste-haut-bd10883.mp3"
+},
+"crabe.conseil.1": {
+"texte": "Repoussez le sol avec la main d’appui.",
+"s": 3.14,
+"tete": 0.78,
+"f": "repoussez-le-sol-avec-la-main-dappui-3b81805.mp3"
+},
+"crabe.conseil.2": {
+"texte": "Soufflez quand vous touchez.",
+"s": 1.68,
+"tete": 0.02,
+"f": "soufflez-quand-vous-touchez-9be67f4.mp3"
+},
+"crabe.phase.toucher-d": {
+"texte": "Touchez.",
+"s": 0.63,
+"tete": 0.02,
+"f": "touchez-b0927e5.mp3"
+},
+"tirage-haut.nom": {
+"texte": "Tirage vers la poitrine",
+"s": 1.62,
+"tete": 0.02,
+"f": "tirage-vers-la-poitrine-d83dc72.mp3"
+},
+"tirage-haut.position": {
+"texte": "Debout, bras vers le ciel.",
+"s": 2.07,
+"tete": 0.02,
+"f": "debout-bras-vers-le-ciel-09ec726.mp3",
+"autres": [
+{
+"s": 2.14,
+"tete": 0.02,
+"f": "debout-bras-vers-le-ciel-827fa3c.mp3"
+}
+]
+},
+"tirage-haut.action": {
+"texte": "Descendez les coudes vers les côtes en écartant les mains, puis remontez lentement.",
+"s": 6.31,
+"tete": 0.41,
+"f": "descendez-les-coudes-vers-les-cotes-b9f2b2f.mp3"
+},
+"tirage-haut.conseil.0": {
+"texte": "L’élastique descend devant vous, jusqu’à la poitrine.",
+"s": 4.36,
+"tete": 0.61,
+"f": "lelastique-descend-devant-vous-jusqu-a38aff5.mp3"
+},
+"tirage-haut.conseil.1": {
+"texte": "Les épaules restent basses.",
+"s": 1.73,
+"tete": 0.02,
+"f": "les-epaules-restent-basses-38ac85d.mp3"
+},
+"tirage-haut.conseil.2": {
+"texte": "Ne creusez pas le bas du dos.",
+"s": 1.81,
+"tete": 0.02,
+"f": "ne-creusez-pas-le-bas-du-dos-2990b21.mp3"
+},
+"tirage-haut.phase.tirer": {
+"texte": "Tirez.",
+"s": 0.6,
+"tete": 0.02,
+"f": "tirez-e0148e3.mp3"
+},
+"tirage-haut.phase.remonter": {
+"texte": "Remontez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "remontez-87f404b.mp3",
+"autres": [
+{
+"s": 0.95,
+"tete": 0.02,
+"f": "remontez-a375503.mp3"
+},
+{
+"s": 0.9,
+"tete": 0.02,
+"f": "remontez-7ba5cb3.mp3"
+}
+]
+},
+"tirage-haut.avec.elastique": {
+"texte": "Tendez l’élastique entre vos mains.",
+"s": 2.1,
+"tete": 0.02,
+"f": "tendez-lelastique-entre-vos-mains-a982912.mp3",
+"autres": [
+{
+"s": 2.1,
+"tete": 0.02,
+"f": "tendez-lelastique-entre-vos-mains-5bca20e.mp3"
+},
+{
+"s": 2.09,
+"tete": 0.02,
+"f": "tendez-lelastique-entre-vos-mains-589ff5d.mp3"
+}
+]
+},
+"biceps-elastique.nom": {
+"texte": "Flexion à l’élastique",
+"s": 1.48,
+"tete": 0.02,
+"f": "flexion-a-lelastique-0dc029a.mp3"
+},
+"biceps-elastique.position": {
+"texte": "Debout, bras le long du corps, paumes vers l’avant.",
+"s": 4.11,
+"tete": 0.5,
+"f": "debout-bras-le-long-du-corps-paumes-efa0689.mp3"
+},
+"biceps-elastique.action": {
+"texte": "Pliez les coudes en soufflant, redescendez en quatre temps.",
+"s": 4.63,
+"tete": 0.53,
+"f": "pliez-les-coudes-en-soufflant-redesc-fb73d15.mp3"
+},
+"biceps-elastique.conseil.0": {
+"texte": "Les coudes restent contre le buste.",
+"s": 2.31,
+"tete": 0.02,
+"f": "les-coudes-restent-contre-le-buste-2af336c.mp3"
+},
+"biceps-elastique.conseil.1": {
+"texte": "Freinez toute la descente.",
+"s": 1.64,
+"tete": 0.02,
+"f": "freinez-toute-la-descente-2b193f6.mp3"
+},
+"biceps-elastique.phase.plier": {
+"texte": "Pliez.",
+"s": 0.69,
+"tete": 0.02,
+"f": "pliez-eccdec3.mp3"
+},
+"biceps-elastique.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"biceps-elastique.avec.elastique": {
+"texte": "Passez l’élastique sous vos pieds, une extrémité dans chaque main.",
+"s": 4.62,
+"tete": 0.53,
+"f": "passez-lelastique-sous-vos-pieds-une-cfb2e27.mp3"
+},
+"avion.nom": {
+"texte": "L’avion",
+"s": 0.65,
+"tete": 0.02,
+"f": "lavion-294e53b.mp3"
+},
+"avion.position": {
+"texte": "Debout sur une jambe, genou souple, l’autre pied derrière vous.",
+"s": 4.95,
+"tete": 0.48,
+"f": "debout-sur-une-jambe-genou-souple-la-4b8e857.mp3"
+},
+"avion.action": {
+"texte": "Penchez le buste, levez la jambe arrière, bras ouverts, et tenez.",
+"s": 5.59,
+"tete": 0.61,
+"f": "penchez-le-buste-levez-la-jambe-arri-8aa9033.mp3"
+},
+"avion.conseil.0": {
+"texte": "Fixez un point au sol.",
+"s": 1.62,
+"tete": 0.02,
+"f": "fixez-un-point-au-sol-81b5bf3.mp3"
+},
+"avion.conseil.1": {
+"texte": "Le bassin reste face au sol.",
+"s": 1.99,
+"tete": 0.02,
+"f": "le-bassin-reste-face-au-sol-dfdedeb.mp3"
+},
+"avion.conseil.2": {
+"texte": "Une seule ligne, du talon à la tête.",
+"s": 3.31,
+"tete": 0.78,
+"f": "une-seule-ligne-du-talon-a-la-tete-3cfbd69.mp3"
+},
+"avion.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"insecte-double.nom": {
+"texte": "Extension complète",
+"s": 1.34,
+"tete": 0.02,
+"f": "extension-complete-867c732.mp3"
+},
+"insecte-double.position": {
+"texte": "Sur le dos, bras vers le ciel, jambes levées à angle droit.",
+"s": 4.71,
+"tete": 0.53,
+"f": "sur-le-dos-bras-vers-le-ciel-jambes-321a66c.mp3"
+},
+"insecte-double.action": {
+"texte": "Soufflez en allongeant bras et jambes ensemble, sans les poser, inspirez en revenant.",
+"s": 6.59,
+"tete": 0.55,
+"f": "soufflez-en-allongeant-bras-et-jambe-6031863.mp3"
+},
+"insecte-double.conseil.0": {
+"texte": "Allongez-vous sans creuser le dos.",
+"s": 2.09,
+"tete": 0.02,
+"f": "allongez-vous-sans-creuser-le-dos-b5fe86b.mp3"
+},
+"insecte-double.conseil.1": {
+"texte": "Remontez les jambes si le dos décolle.",
+"s": 3.0,
+"tete": 0.55,
+"f": "remontez-les-jambes-si-le-dos-decoll-4e93a92.mp3"
+},
+"insecte-double.phase.tendre": {
+"texte": "Tendez.",
+"s": 0.5,
+"tete": 0.02,
+"f": "tendez-e607e39.mp3",
+"autres": [
+{
+"s": 0.56,
+"tete": 0.02,
+"f": "tendez-0bf56c3.mp3"
+},
+{
+"s": 0.64,
+"tete": 0.02,
+"f": "tendez-57a42a5.mp3"
+}
+]
+},
+"insecte-double.phase.revenir": {
+"texte": "Revenez.",
+"s": 0.71,
+"tete": 0.02,
+"f": "revenez-1fb1860.mp3",
+"autres": [
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-47f2c9b.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "revenez-67795c5.mp3"
+}
+]
+},
+"insecte-double.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"equilibre-v.nom": {
+"texte": "Équilibre en V",
+"s": 1.28,
+"tete": 0.02,
+"f": "equilibre-en-v-d9c0872.mp3"
+},
+"equilibre-v.position": {
+"texte": "Sur le dos, jambes levées en diagonale, bras tendus derrière la tête.",
+"s": 5.5,
+"tete": 0.61,
+"f": "sur-le-dos-jambes-levees-en-diagonal-d3d23c6.mp3"
+},
+"equilibre-v.action": {
+"texte": "Montez le buste jusqu’à former un V, tenez, puis déroulez le dos.",
+"s": 5.13,
+"tete": 0.53,
+"f": "montez-le-buste-jusqua-former-un-v-t-9371d3a.mp3"
+},
+"equilibre-v.conseil.0": {
+"texte": "Montez et descendez sans à-coup.",
+"s": 2.26,
+"tete": 0.02,
+"f": "montez-et-descendez-sans-a-coup-d2429ea.mp3"
+},
+"equilibre-v.conseil.1": {
+"texte": "Gardez la poitrine ouverte.",
+"s": 1.89,
+"tete": 0.02,
+"f": "gardez-la-poitrine-ouverte-4507f4c.mp3"
+},
+"equilibre-v.phase.enrouler": {
+"texte": "Enroulez.",
+"s": 0.72,
+"tete": 0.02,
+"f": "enroulez-28dddaa.mp3",
+"autres": [
+{
+"s": 0.8,
+"tete": 0.02,
+"f": "enroulez-0fb1532.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "enroulez-98cc6ef.mp3"
+}
+]
+},
+"equilibre-v.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"equilibre-v.phase.derouler": {
+"texte": "Déroulez.",
+"s": 0.75,
+"tete": 0.02,
+"f": "deroulez-e79d5cc.mp3",
+"autres": [
+{
+"s": 0.79,
+"tete": 0.02,
+"f": "deroulez-964f686.mp3"
+},
+{
+"s": 0.86,
+"tete": 0.02,
+"f": "deroulez-9261b85.mp3"
+}
+]
+},
+"ours-epaules.nom": {
+"texte": "L’ours, main à l’épaule",
+"s": 1.8,
+"tete": 0.02,
+"f": "lours-main-a-lepaule-4388545.mp3"
+},
+"ours-epaules.position": {
+"texte": "À quatre pattes, genoux juste décollés du sol.",
+"s": 3.78,
+"tete": 0.53,
+"f": "a-quatre-pattes-genoux-juste-decolle-2ad574f.mp3"
+},
+"ours-epaules.action": {
+"texte": "Touchez une épaule avec la main opposée, reposez, puis l’autre.",
+"s": 5.07,
+"tete": 0.61,
+"f": "touchez-une-epaule-avec-la-main-oppo-3ddd016.mp3"
+},
+"ours-epaules.conseil.0": {
+"texte": "Le dos reste plat comme une table.",
+"s": 2.27,
+"tete": 0.02,
+"f": "le-dos-reste-plat-comme-une-table-8e1b6cd.mp3"
+},
+"ours-epaules.conseil.1": {
+"texte": "Les genoux restent près du sol.",
+"s": 1.97,
+"tete": 0.02,
+"f": "les-genoux-restent-pres-du-sol-0770339.mp3"
+},
+"squat-saute.nom": {
+"texte": "Squat sauté",
+"s": 1.12,
+"tete": 0.02,
+"f": "squat-saute-3d0e89f.mp3"
+},
+"squat-saute.position": {
+"texte": "Debout, pieds largeur d’épaules.",
+"s": 2.27,
+"tete": 0.02,
+"f": "debout-pieds-largeur-depaules-dab4f99.mp3"
+},
+"squat-saute.action": {
+"texte": "Descendez, sautez en soufflant, et amortissez sans bruit.",
+"s": 4.34,
+"tete": 0.31,
+"f": "descendez-sautez-en-soufflant-et-amo-34f6ffd.mp3"
+},
+"squat-saute.conseil.0": {
+"texte": "Atterrissez en silence.",
+"s": 1.59,
+"tete": 0.02,
+"f": "atterrissez-en-silence-d39cdd8.mp3"
+},
+"squat-saute.conseil.1": {
+"texte": "Reprenez votre équilibre à chaque saut.",
+"s": 2.98,
+"tete": 0.55,
+"f": "reprenez-votre-equilibre-a-chaque-sa-0ce6f67.mp3"
+},
+"squat-saute.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"pointe-une-jambe.nom": {
+"texte": "Pointe sur une jambe",
+"s": 1.42,
+"tete": 0.02,
+"f": "pointe-sur-une-jambe-0a024b8.mp3"
+},
+"pointe-une-jambe.position": {
+"texte": "Debout sur une jambe, l’autre pied décollé.",
+"s": 3.54,
+"tete": 0.51,
+"f": "debout-sur-une-jambe-lautre-pied-dec-d83d660.mp3"
+},
+"pointe-une-jambe.action": {
+"texte": "Montez sur la pointe en soufflant, freinez la descente.",
+"s": 4.36,
+"tete": 0.47,
+"f": "montez-sur-la-pointe-en-soufflant-fr-ef49e52.mp3"
+},
+"pointe-une-jambe.conseil.0": {
+"texte": "Fixez un point devant vous.",
+"s": 1.71,
+"tete": 0.02,
+"f": "fixez-un-point-devant-vous-81f2e1c.mp3"
+},
+"pointe-une-jambe.conseil.1": {
+"texte": "Allez jusqu’en haut.",
+"s": 1.29,
+"tete": 0.02,
+"f": "allez-jusquen-haut-834d0b6.mp3"
+},
+"pointe-une-jambe.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"pointe-une-jambe.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"pointe-une-jambe.avec.poids": {
+"texte": "Prenez un poids dans chaque main.",
+"s": 1.95,
+"tete": 0.02,
+"f": "prenez-un-poids-dans-chaque-main-c026fac.mp3"
+},
+"fente-quadriceps.nom": {
+"texte": "Fente, pied attrapé",
+"s": 1.97,
+"tete": 0.02,
+"f": "fente-pied-attrape-1aecc98.mp3"
+},
+"fente-quadriceps.position": {
+"texte": "En fente basse, attrapez le pied arrière avec la main du même côté.",
+"s": 5.3,
+"tete": 0.54,
+"f": "en-fente-basse-attrapez-le-pied-arri-dd2dd46.mp3"
+},
+"fente-quadriceps.action": {
+"texte": "Approchez doucement le talon, le bassin reste rentré.",
+"s": 4.35,
+"tete": 0.61,
+"f": "approchez-doucement-le-talon-le-bass-9170306.mp3"
+},
+"fente-quadriceps.conseil.0": {
+"texte": "Serrez le fessier arrière.",
+"s": 1.84,
+"tete": 0.02,
+"f": "serrez-le-fessier-arriere-840930a.mp3"
+},
+"fente-quadriceps.conseil.1": {
+"texte": "Aucune douleur dans le genou.",
+"s": 1.81,
+"tete": 0.02,
+"f": "aucune-douleur-dans-le-genou-d2d99da.mp3"
+},
+"fente-quadriceps.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"grenouille.nom": {
+"texte": "Grenouille",
+"s": 0.85,
+"tete": 0.02,
+"f": "grenouille-d4da158.mp3"
+},
+"grenouille.position": {
+"texte": "Avant-bras au sol, genoux très écartés.",
+"s": 3.55,
+"tete": 0.69,
+"f": "avant-bras-au-sol-genoux-tres-ecarte-8fc1a97.mp3"
+},
+"grenouille.action": {
+"texte": "Reculez doucement le bassin en soufflant, et restez.",
+"s": 4.22,
+"tete": 0.54,
+"f": "reculez-doucement-le-bassin-en-souff-77af683.mp3"
+},
+"grenouille.conseil.0": {
+"texte": "Une tension, jamais une douleur.",
+"s": 2.66,
+"tete": 0.02,
+"f": "une-tension-jamais-une-douleur-96b4479.mp3"
+},
+"grenouille.conseil.1": {
+"texte": "Le dos reste plat.",
+"s": 1.27,
+"tete": 0.02,
+"f": "le-dos-reste-plat-5d42693.mp3"
+},
+"grenouille.phase.tenir": {
+"texte": "Tenez.",
+"s": 0.56,
+"tete": 0.02,
+"f": "tenez-59ba6e5.mp3",
+"autres": [
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-bad727a.mp3"
+},
+{
+"s": 0.5,
+"tete": 0.02,
+"f": "tenez-ca46962.mp3"
+}
+]
+},
+"dos-coussin.nom": {
+"texte": "Haut du dos sur coussin",
+"s": 1.5,
+"tete": 0.02,
+"f": "haut-du-dos-sur-coussin-59a911c.mp3"
+},
+"dos-coussin.position": {
+"texte": "Allongez-vous sur le dos, pieds à plat, mains derrière la tête.",
+"s": 5.25,
+"tete": 0.78,
+"f": "allongez-vous-sur-le-dos-pieds-a-pla-7ad0573.mp3"
+},
+"dos-coussin.action": {
+"texte": "Ouvrez le haut du dos en inspirant, refermez en soufflant.",
+"s": 4.89,
+"tete": 0.78,
+"f": "ouvrez-le-haut-du-dos-en-inspirant-r-6ddbe82.mp3"
+},
+"dos-coussin.conseil.0": {
+"texte": "Le bas du dos ne bouge pas.",
+"s": 1.78,
+"tete": 0.02,
+"f": "le-bas-du-dos-ne-bouge-pas-eb883c6.mp3"
+},
+"dos-coussin.conseil.1": {
+"texte": "Les mains portent la tête.",
+"s": 1.65,
+"tete": 0.02,
+"f": "les-mains-portent-la-tete-2728083.mp3"
+},
+"dos-coussin.phase.ouvrir": {
+"texte": "Ouvrez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "ouvrez-fdfdc15.mp3"
+},
+"dos-coussin.phase.refermer": {
+"texte": "Refermez.",
+"s": 0.81,
+"tete": 0.02,
+"f": "refermez-2792fbc.mp3"
+},
+"dos-coussin.avec.coussin": {
+"texte": "Placez le coussin en travers, sous les omoplates.",
+"s": 3.99,
+"tete": 0.53,
+"f": "placez-le-coussin-en-travers-sous-le-bd0fefe.mp3"
+},
+"burpee.nom": {
+"texte": "Burpee complet",
+"s": 1.22,
+"tete": 0.02,
+"f": "burpee-complet-9130151.mp3"
+},
+"burpee.position": {
+"texte": "Debout, de l’espace derrière vous.",
+"s": 2.42,
+"tete": 0.02,
+"f": "debout-de-lespace-derriere-vous-eb536d1.mp3"
+},
+"burpee.action": {
+"texte": "Mains au sol, sautez en planche, une pompe, ramenez les pieds d’un saut, et sautez bras au ciel.",
+"s": 7.53,
+"tete": 0.69,
+"f": "mains-au-sol-sautez-en-planche-une-p-3311753.mp3"
+},
+"burpee.conseil.0": {
+"texte": "Réceptions souples, sans bruit.",
+"s": 2.21,
+"tete": 0.02,
+"f": "receptions-souples-sans-bruit-1c41d8c.mp3"
+},
+"burpee.conseil.1": {
+"texte": "Gardez le ventre serré en planche.",
+"s": 2.31,
+"tete": 0.02,
+"f": "gardez-le-ventre-serre-en-planche-e92d73e.mp3"
+},
+"burpee.conseil.2": {
+"texte": "Mieux vaut lent et propre que rapide.",
+"s": 3.1,
+"tete": 0.52,
+"f": "mieux-vaut-lent-et-propre-que-rapide-e24888c.mp3"
+},
+"patineur-saute.nom": {
+"texte": "Patineur sauté",
+"s": 1.16,
+"tete": 0.02,
+"f": "patineur-saute-59a12e3.mp3"
+},
+"patineur-saute.position": {
+"texte": "Debout sur une jambe, genou fléchi, buste penché.",
+"s": 4.5,
+"tete": 0.61,
+"f": "debout-sur-une-jambe-genou-flechi-bu-5c05333.mp3"
+},
+"patineur-saute.action": {
+"texte": "Sautez de côté sur l’autre jambe, amortissez, puis repartez.",
+"s": 4.93,
+"tete": 0.53,
+"f": "sautez-de-cote-sur-lautre-jambe-amor-c0ec964.mp3"
+},
+"patineur-saute.conseil.0": {
+"texte": "Stabilisez avant de repartir.",
+"s": 2.06,
+"tete": 0.02,
+"f": "stabilisez-avant-de-repartir-8b8c356.mp3"
+},
+"patineur-saute.conseil.1": {
+"texte": "Le genou reste dans l’axe du pied.",
+"s": 2.31,
+"tete": 0.02,
+"f": "le-genou-reste-dans-laxe-du-pied-2644f3a.mp3"
+},
+"patineur-saute.conseil.2": {
+"texte": "Poussez loin, pas haut.",
+"s": 1.82,
+"tete": 0.02,
+"f": "poussez-loin-pas-haut-0809c23.mp3"
+},
+"fente-sautee.nom": {
+"texte": "Fentes sautées",
+"s": 1.12,
+"tete": 0.02,
+"f": "fentes-sautees-8050ce7.mp3"
+},
+"fente-sautee.position": {
+"texte": "En fente, un pied devant, l’autre derrière.",
+"s": 3.77,
+"tete": 0.5,
+"f": "en-fente-un-pied-devant-lautre-derri-ff2d7ad.mp3"
+},
+"fente-sautee.action": {
+"texte": "Sautez et changez de jambe en l’air, puis amortissez en fente.",
+"s": 4.94,
+"tete": 0.54,
+"f": "sautez-et-changez-de-jambe-en-lair-p-1e3e569.mp3"
+},
+"fente-sautee.conseil.0": {
+"texte": "Descendez droit, sans plonger.",
+"s": 2.21,
+"tete": 0.02,
+"f": "descendez-droit-sans-plonger-6d51b6e.mp3"
+},
+"fente-sautee.conseil.1": {
+"texte": "La réception est silencieuse.",
+"s": 2.06,
+"tete": 0.02,
+"f": "la-reception-est-silencieuse-186768d.mp3"
+},
+"fente-sautee.conseil.2": {
+"texte": "Les bras vous équilibrent.",
+"s": 1.64,
+"tete": 0.02,
+"f": "les-bras-vous-equilibrent-e8c98f2.mp3"
+},
+"squat-pistolet.nom": {
+"texte": "Squat, jambe devant",
+"s": 1.91,
+"tete": 0.02,
+"f": "squat-jambe-devant-338f9fa.mp3"
+},
+"squat-pistolet.position": {
+"texte": "Debout sur une jambe, l’autre tendue devant vous.",
+"s": 3.79,
+"tete": 0.33,
+"f": "debout-sur-une-jambe-lautre-tendue-d-bae2442.mp3"
+},
+"squat-pistolet.action": {
+"texte": "Descendez aussi bas que vous le contrôlez, bras devant, puis remontez.",
+"s": 5.49,
+"tete": 0.52,
+"f": "descendez-aussi-bas-que-vous-le-cont-b9a0cd3.mp3"
+},
+"squat-pistolet.conseil.0": {
+"texte": "Le talon d’appui ne décolle pas.",
+"s": 2.06,
+"tete": 0.02,
+"f": "le-talon-dappui-ne-decolle-pas-62f4622.mp3"
+},
+"squat-pistolet.conseil.1": {
+"texte": "La jambe avant reste active.",
+"s": 2.0,
+"tete": 0.02,
+"f": "la-jambe-avant-reste-active-21549ae.mp3"
+},
+"squat-pistolet.conseil.2": {
+"texte": "Gardez le genou dans l’axe du pied.",
+"s": 2.47,
+"tete": 0.02,
+"f": "gardez-le-genou-dans-laxe-du-pied-705d8e1.mp3"
+},
+"squat-pistolet.phase.descendre": {
+"texte": "Descendez.",
+"s": 0.85,
+"tete": 0.02,
+"f": "descendez-a2ddd19.mp3",
+"autres": [
+{
+"s": 0.84,
+"tete": 0.02,
+"f": "descendez-ac168e4.mp3"
+},
+{
+"s": 0.82,
+"tete": 0.02,
+"f": "descendez-738f33d.mp3"
+}
+]
+},
+"squat-pistolet.phase.monter": {
+"texte": "Montez.",
+"s": 0.58,
+"tete": 0.02,
+"f": "montez-9eab487.mp3",
+"autres": [
+{
+"s": 0.67,
+"tete": 0.02,
+"f": "montez-4aebc78.mp3"
+},
+{
+"s": 0.75,
+"tete": 0.02,
+"f": "montez-b1e723b.mp3"
+}
+]
+},
+"lateral-etoile.nom": {
+"texte": "Latéral, jambe levée",
+"s": 2.06,
+"tete": 0.02,
+"f": "lateral-jambe-levee-da3775f.mp3"
+},
+"lateral-etoile.position": {
+"texte": "En gainage latéral sur l’avant-bras, corps droit.",
+"s": 4.13,
+"tete": 0.69,
+"f": "en-gainage-lateral-sur-lavant-bras-c-a3874b5.mp3"
+},
+"lateral-etoile.action": {
+"texte": "Levez la jambe et le bras du dessus, et tenez.",
+"s": 3.97,
+"tete": 0.69,
+"f": "levez-la-jambe-et-le-bras-du-dessus-22e2841.mp3"
+},
+"lateral-etoile.conseil.0": {
+"texte": "Montez le bassin, ne le laissez pas glisser.",
+"s": 3.44,
+"tete": 0.33,
+"f": "montez-le-bassin-ne-le-laissez-pas-g-425338b.mp3"
+},
+"lateral-etoile.conseil.1": {
+"texte": "La jambe levée part de la hanche.",
+"s": 2.34,
+"tete": 0.02,
+"f": "la-jambe-levee-part-de-la-hanche-345c193.mp3"
+},
+"lateral-etoile.conseil.2": {
+"texte": "Respirez sans bloquer.",
+"s": 1.56,
+"tete": 0.02,
+"f": "respirez-sans-bloquer-2609b82.mp3"
+},
+"planche-inversee-jambe.nom": {
+"texte": "Inversée, jambe levée",
+"s": 2.1,
+"tete": 0.02,
+"f": "inversee-jambe-levee-0ecdf62.mp3"
+},
+"planche-inversee-jambe.position": {
+"texte": "En planche inversée, mains derrière vous, bassin haut, jambes longues.",
+"s": 5.5,
+"tete": 0.53,
+"f": "en-planche-inversee-mains-derriere-v-65f84cb.mp3"
+},
+"planche-inversee-jambe.action": {
+"texte": "Levez une jambe en soufflant, reposez, puis changez, sans baisser le bassin.",
+"s": 5.77,
+"tete": 0.38,
+"f": "levez-une-jambe-en-soufflant-reposez-c46f6b8.mp3"
+},
+"planche-inversee-jambe.conseil.0": {
+"texte": "Le bassin reste à la même hauteur.",
+"s": 2.17,
+"tete": 0.02,
+"f": "le-bassin-reste-a-la-meme-hauteur-3bfb85b.mp3"
+},
+"planche-inversee-jambe.conseil.1": {
+"texte": "La jambe monte longue, sans élan.",
+"s": 2.48,
+"tete": 0.02,
+"f": "la-jambe-monte-longue-sans-elan-1cbda86.mp3"
+},
+"planche-inversee-jambe.conseil.2": {
+"texte": "Repoussez le sol avec les mains.",
+"s": 2.02,
+"tete": 0.02,
+"f": "repoussez-le-sol-avec-les-mains-e812162.mp3"
+},
+"planche-inversee-jambe.phase.lever-d": {
+"texte": "Levez.",
+"s": 0.76,
+"tete": 0.02,
+"f": "levez-7fd00a9.mp3",
+"autres": [
+{
+"s": 0.7,
+"tete": 0.02,
+"f": "levez-547be28.mp3"
+},
+{
+"s": 0.65,
+"tete": 0.02,
+"f": "levez-2c373bf.mp3"
+}
+]
+},
+"planche-inversee-jambe.phase.poser-d": {
+"texte": "Reposez.",
+"s": 0.91,
+"tete": 0.02,
+"f": "reposez-a66d83a.mp3"
+},
+"pompe-plongee.nom": {
+"texte": "Pompe plongée",
+"s": 1.11,
+"tete": 0.02,
+"f": "pompe-plongee-3940f1e.mp3"
+},
+"pompe-plongee.position": {
+"texte": "Mains et pieds au sol, bassin haut.",
+"s": 2.64,
+"tete": 0.02,
+"f": "mains-et-pieds-au-sol-bassin-haut-3366a7e.mp3"
+},
+"pompe-plongee.action": {
+"texte": "Plongez la poitrine près du sol, redressez-vous bras tendus, puis reculez le bassin.",
+"s": 6.56,
+"tete": 0.69,
+"f": "plongez-la-poitrine-pres-du-sol-redr-b14fcde.mp3"
+},
+"pompe-plongee.conseil.0": {
+"texte": "Le mouvement coule, sans à-coup.",
+"s": 2.28,
+"tete": 0.02,
+"f": "le-mouvement-coule-sans-a-coup-e1556cc.mp3"
+},
+"pompe-plongee.conseil.1": {
+"texte": "Les coudes restent près du corps.",
+"s": 2.03,
+"tete": 0.02,
+"f": "les-coudes-restent-pres-du-corps-a447563.mp3"
+},
+"pompe-plongee.conseil.2": {
+"texte": "Gardez le ventre ferme en bas.",
+"s": 2.14,
+"tete": 0.02,
+"f": "gardez-le-ventre-ferme-en-bas-4dfeeeb.mp3"
+},
+"pompe-plongee.phase.plonger": {
+"texte": "Plongez.",
+"s": 0.68,
+"tete": 0.02,
+"f": "plongez-911e66d.mp3"
+},
+"pompe-plongee.phase.redresser": {
+"texte": "Redressez.",
+"s": 0.93,
+"tete": 0.02,
+"f": "redressez-5cf4762.mp3"
+},
+"pompe-plongee.phase.reculer": {
+"texte": "Reculez.",
+"s": 0.83,
+"tete": 0.02,
+"f": "reculez-0a4b2aa.mp3"
+}
+}

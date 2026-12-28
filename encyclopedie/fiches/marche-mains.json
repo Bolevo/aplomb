@@ -1,0 +1,22 @@
+{
+  "noms": ["Inchworm", "Walkout", "Raupe", "インチワーム", "尺蠖爬行"],
+  "anatomie": [
+    "L'arrière des jambes s'étire, puis les épaules et les abdominaux prennent le relais jusqu'en planche. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Plier les genoux pour poser les mains à plat. [nous]",
+    "De petits pas de mains, ventre serré à l'arrivée. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin tombe en planche.", "corriger": "S'arrêter plus tôt, les mains à peine plus loin que les épaules. [nous]" },
+    { "quoi": "Le bassin balance à chaque pas de main.", "corriger": "Écarter les pieds. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, si l'on arrive en planche bassin affaissé. [nous]"
+  ],
+  "prudence": [
+    "Vertiges en se relevant : commencer et finir à quatre pattes. [nous]"
+  ],
+  "videos": ["yt-marche-mains-cb"]
+}

@@ -1,0 +1,23 @@
+{
+  "noms": ["Donkey kick", "Quadruped hip extension", "ドンキーキック", "跪姿后踢腿"],
+  "anatomie": [
+    "Genou plié, les ischio-jambiers sont raccourcis et aident peu : le grand fessier pousse le talon. [nous]",
+    "Parmi onze exercices, c'est l'un de ceux qui font travailler les fessiers bien plus que le muscle du devant de la hanche. [selkowitz-2013]",
+    "À quatre pattes, creuser le dos fait travailler ses muscles, l'arrondir un peu fait travailler davantage le fessier et les obliques. [queiroz-2010]"
+  ],
+  "technique": [
+    "Le mouvement s'arrête quand la cuisse est à la hauteur du dos. [nous]",
+    "Rester sur les avant-bras laisse le dos plus long et repose les poignets. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos se creuse pour monter plus haut.", "corriger": "Serrer le ventre et réduire l'amplitude. [nous]" },
+    { "quoi": "Le bassin tourne.", "corriger": "Garder les deux os du bassin face au sol. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, seulement si l'on cambre. [nous]"
+  ],
+  "prudence": [
+    "Genou qui supporte mal l'appui : un coussin dessous, ou le pont sur le dos. [nous]"
+  ],
+  "videos": ["yt-talon-hinge"]
+}

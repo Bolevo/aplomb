@@ -1,0 +1,24 @@
+{
+  "voix": {
+    "modele": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "reference": "reference/voix-f.wav",
+    "reference_texte": "Allongez-vous sur le dos, les genoux pliés, les pieds à plat. Relâchez doucement, et laissez les épaules s'éloigner des oreilles.",
+    "tirage": {
+      "temperature": 0.75,
+      "top_p": 0.95
+    }
+  },
+  "traitement": {
+    "lufs": -19,
+    "crete_db": -2,
+    "seuil_db": -38,
+    "avant": 0.02,
+    "apres": 0.07,
+    "signes_s": 14,
+    "ralenti_min": 0.86,
+    "ralenti_mot": 0.92,
+    "debit": "48k",
+    "souffle_signes": 36,
+    "souffle_db": -30
+  }
+}

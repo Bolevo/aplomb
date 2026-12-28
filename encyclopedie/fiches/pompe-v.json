@@ -1,0 +1,22 @@
+{
+  "noms": ["Pike push-up", "Pike-Liegestütz", "パイクプッシュアップ", "派克俯卧撑"],
+  "anatomie": [
+    "Bassin haut, la poussée se rapproche de la verticale : l'avant de l'épaule porte plus, les pectoraux moins, les triceps finissent. [nasm-pompe-v] [nous]"
+  ],
+  "technique": [
+    "La tête descend entre les mains ou un peu devant. [nasm-pompe-v] [nous]",
+    "Les coudes restent à 45° du corps environ. [nasm-pompe-v]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin descend et c'est une pompe.", "corriger": "Rapprocher les pieds des mains. [nasm-pompe-v]" },
+    { "quoi": "Les coudes s'ouvrent.", "corriger": "Les pointer vers les pieds, et descendre moins. [nasm-pompe-v]" }
+  ],
+  "risques": [
+    "L'épaule, chargée bras vers le haut. [nous]",
+    "La nuque, si la tête touche le sol. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse au-dessus de la tête : pompes, mains sur un meuble. [nous]"
+  ],
+  "videos": ["yt-pike-nasm"]
+}

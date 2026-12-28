@@ -1,0 +1,22 @@
+{
+  "noms": ["Reverse tabletop", "Crab bridge"],
+  "anatomie": [
+    "Les fessiers montent le bassin, le haut du dos et les triceps soutiennent les bras tendus derrière. L'avant des épaules et des hanches s'ouvre. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Pousser dans les talons, genoux au-dessus des chevilles. [nous]",
+    "La nuque reste longue, le menton un peu rentré. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "La tête tombe en arrière.", "corriger": "Regarder ses genoux. [nous]" },
+    { "quoi": "Les genoux s'ouvrent.", "corriger": "Serrer un coussin entre eux. [nous]" }
+  ],
+  "risques": [
+    "L'avant de l'épaule et le poignet, en fin d'amplitude. [nous]"
+  ],
+  "prudence": [
+    "Épaule ou poignet douloureux : le pont sur le dos. [nous]"
+  ],
+  "videos": []
+}

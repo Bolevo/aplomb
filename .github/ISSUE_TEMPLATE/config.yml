@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: L’aide de l’app
+    url: https://bolevo.github.io/aplomb/aide.html
+    about: Comment l’app fonctionne, et comment demander un changement à votre IA.

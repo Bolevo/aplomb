@@ -1,0 +1,16 @@
+{
+  "noms": ["Single-leg bridge", "Single-leg glute bridge"],
+  "comme": "pont",
+  "anatomie": [
+    "Genou à angle droit, le grand fessier travaille à 51 % de sa force maximale, le moyen fessier à 58 %, mais les ischio-jambiers à 75 %, d'où les crampes. Avec le talon plus près du bassin, ceux-ci tombent à 23 % et les fessiers restent presque au même niveau. [lehecka-2017]"
+  ],
+  "technique": [
+    "Placer le talon près du bassin dès le départ, sans attendre la crampe. [lehecka-2017]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin penche du côté de la jambe tendue.", "corriger": "Monter moins haut, ou revenir au pont avec un pied levé. [nous]" }
+  ],
+  "risques": [],
+  "prudence": [],
+  "videos": []
+}

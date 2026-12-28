@@ -1,0 +1,23 @@
+{
+  "noms": ["Butterfly stretch", "Baddha konasana", "Schmetterling", "蝴蝶式"],
+  "anatomie": [
+    "Genoux pliés, les adducteurs courts s'étirent. [nasm-papillon]",
+    "La forme du bassin compte autant que la souplesse : chez certains, les genoux ne descendront jamais. [nous]"
+  ],
+  "technique": [
+    "Le dos reste droit, plantes de pieds jointes. [nhs-etirement]",
+    "Tenir 15 à 30 secondes en soufflant. [nasm-papillon] [nhs-etirement]"
+  ],
+  "erreurs": [
+    { "quoi": "On appuie sur les genoux.", "corriger": "Les laisser descendre seuls. [nasm-papillon]" },
+    { "quoi": "Le bas du dos s'arrondit.", "corriger": "S'asseoir sur un coussin. [nasm-papillon] [aol-papillon]" }
+  ],
+  "risques": [
+    "L'aine et l'intérieur du genou, si l'on force. [nasm-papillon]"
+  ],
+  "prudence": [
+    "Blessure à l'aine ou au genou : l'éviter, ou mettre un coussin sous chaque cuisse si elle est légère. [aol-papillon]",
+    "Sciatique : assis plus haut, ou s'abstenir. [aol-papillon]"
+  ],
+  "videos": ["yt-papillon-hinge"]
+}

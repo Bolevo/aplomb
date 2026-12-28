@@ -1,0 +1,21 @@
+{
+  "noms": ["Knee lifts", "Marching knee raise", "Kniehub", "もも上げ"],
+  "anatomie": [
+    "Le psoas lève la cuisse ; de l'autre côté, le moyen fessier empêche le bassin de tomber. [nous]",
+    "Un échauffement type du service de santé britannique en compte trente en trente secondes, après trois minutes de marche sur place. [nhs-echauffement]"
+  ],
+  "technique": [
+    "Se tenir grand, ventre ferme, jambe d'appui à peine pliée. [nhs-echauffement]",
+    "La main opposée peut toucher le genou. [nhs-echauffement]"
+  ],
+  "erreurs": [
+    { "quoi": "Le buste part en arrière.", "corriger": "Lever le genou moins haut. [nous]" }
+  ],
+  "risques": [
+    "L'équilibre, sur une jambe. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : une main sur un dossier. [nhs-equilibre]"
+  ],
+  "videos": []
+}

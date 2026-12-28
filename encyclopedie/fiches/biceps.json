@@ -1,0 +1,22 @@
+{
+  "noms": ["Biceps curl", "Bizepscurl", "アームカール", "二头弯举"],
+  "anatomie": [
+    "Le biceps et le brachial plient le coude. [nous]",
+    "Le biceps tourne aussi la paume vers le haut : c'est pourquoi il travaille mieux paumes devant. [nous]"
+  ],
+  "technique": [
+    "Le coude reste contre le corps ; on monte, on tient deux secondes, on descend lentement. [aaos-epaule]",
+    "Tendre presque complètement le bras en bas. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bras se balance ou l'on va vite.", "corriger": "Ralentir ou alléger. [aaos-epaule]" },
+    { "quoi": "Le coude avance.", "corriger": "Le garder contre les côtes. [aaos-epaule]" }
+  ],
+  "risques": [
+    "Le coude et le poignet, si la charge augmente vite. [nous]"
+  ],
+  "prudence": [
+    "Douleur au pli du coude ou au-dehors : paumes face à face, plus léger. [nous]"
+  ],
+  "videos": ["yt-biceps-nuffield"]
+}

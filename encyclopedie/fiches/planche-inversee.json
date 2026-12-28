@@ -1,0 +1,23 @@
+{
+  "noms": ["Reverse plank", "Purvottanasana", "リバースプランク", "反向平板"],
+  "anatomie": [
+    "Tout l'arrière du corps tient la ligne : fessiers, arrière des cuisses, dos et haut du dos. L'avant des épaules s'étire. [nous]",
+    "Après cinq tenues de 30 secondes, des épaules enroulées vers l'avant se sont un peu redressées. La mesure est immédiate ; rien ne dit que cela dure. [koo-2022]"
+  ],
+  "technique": [
+    "Les épaules tournent vers l'arrière avant de monter. [nous]",
+    "Les talons poussent dans le sol, le bassin monte à la hauteur de la ligne. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin s'affaisse.", "corriger": "Plier les genoux : c'est la table renversée. [nous]" },
+    { "quoi": "La tête tombe.", "corriger": "Regarder le plafond un peu devant soi. [nous]" }
+  ],
+  "risques": [
+    "L'épaule et le poignet, en fin d'amplitude. [nous]",
+    "Crampes derrière la cuisse. [nous]"
+  ],
+  "prudence": [
+    "Épaule qui s'est déjà déboîtée ou douloureuse : pont sur le dos, talons loin. [nous]"
+  ],
+  "videos": ["yt-inversee-hinge"]
+}

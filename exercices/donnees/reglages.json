@@ -1,0 +1,138 @@
+{
+  "positions": {
+    "debout": "Debout, pieds largeur de hanches, bras le long du corps",
+    "quatre-pattes": "Mains sous les épaules, genoux sous les hanches, dos neutre",
+    "ventre": "Allongé sur le ventre, front au sol",
+    "cote": "Allongé sur le côté, tête sur le bras",
+    "dos": "Allongé sur le dos, genoux pliés, pieds à plat, bras le long du corps",
+    "assis": "Assis, genoux pliés, pieds à plat, dos droit",
+    "tailleur": "Assis en tailleur, dos droit"
+  },
+  "materiel": [
+    {"id": "poids", "nom": "Poids légers", "court": "Poids", "s": 3},
+    {"id": "elastique", "nom": "Élastique", "court": "Élastique", "s": 5},
+    {"id": "coussin", "nom": "Coussin ou rouleau", "court": "Coussin", "s": 3, "confort": true}
+  ],
+  "duree": {"min": 5, "max": 60},
+  "zones": [
+    {"id": "poignets", "nom": "Poignets"},
+    {"id": "epaules", "nom": "Épaules"},
+    {"id": "nuque", "nom": "Nuque"},
+    {"id": "lombaires", "nom": "Bas du dos"},
+    {"id": "genoux", "nom": "Genoux"},
+    {"id": "impact", "nom": "Sans sauts"},
+    {"id": "tete-en-bas", "nom": "Sans tête en bas"}
+  ],
+  "places": {"cardio": 0.25, "cuisses": 0.2, "equilibre": 0.4, "fessiers": 0.45, "bras": 0.5, "epaules": 0.5, "dos": 0.65, "gainage": 0.7, "taille": 0.8, "ventre": 0.8},
+  "chauffe": {"part": 0.27, "max": 360, "soutenu": 0.6, "froid": 400},
+  "tempsFort": {"longueur": 3, "place": 0.55, "prudent": 5, "finir": 0.6, "zones": [["cardio", "cuisses", "fessiers"], ["bras", "epaules"], ["ventre", "taille", "gainage"], ["dos"]]},
+  "niveaux": [
+    {"id": -1, "nom": "Je m’y remets", "detail": "Peu ou pas de sport en ce moment", "dose": 0.85, "vise": 2.4, "effortMax": 4, "joursForts": 1, "avance": 0, "plafond": 2},
+    {"id": 0, "nom": "En forme", "detail": "Du sport de temps en temps", "dose": 1, "vise": 3.6, "effortMax": 5, "joursForts": 2, "avance": 0, "plafond": 3},
+    {"id": 1, "nom": "Je m’entraîne", "detail": "Du sport chaque semaine", "dose": 1.15, "vise": 4.2, "effortMax": 5, "joursForts": 2, "avance": 8, "plafond": 4},
+    {"id": 2, "nom": "Je me dépasse", "detail": "Du sport intense, presque tous les jours", "dose": 1.3, "vise": 4.7, "effortMax": 5, "joursForts": 3, "avance": 20, "plafond": 5}
+  ],
+  "themes": [
+    {"id": "force", "nom": "Force et callisthénie", "court": "Force", "parts": {"cuisses": 1.3, "bras": 1.7, "epaules": 1.5, "gainage": 1.3, "equilibre": 0.5}, "autres": 0.8, "styles": {"renfo": 0.9, "pilates": -0.6}, "mouvements": {"squat": 0.4, "pousser": 0.6, "pousser-haut": 0.6, "tirer": 0.4}},
+    {"id": "jambes", "nom": "Jambes et fessiers", "court": "Jambes", "zone": true, "groupes": {"cuisses": "Cuisses et mollets", "fessiers": "Fessiers et hanches"}, "parts": {"cuisses": 2.3, "fessiers": 2.1, "equilibre": 1.3}, "autres": 0.75, "etire": ["ischios", "quadriceps", "psoas", "fessiers", "mollets", "adducteurs"]},
+    {"id": "haut", "nom": "Haut du corps", "court": "Haut", "zone": true, "groupes": {"bras": "Poitrine et bras", "epaules": "Épaules", "dos": "Dos"}, "parts": {"bras": 3.2, "epaules": 3, "dos": 2}, "autres": 0.6, "etire": ["pectoraux", "dorsaux", "haut-dos", "cou"]},
+    {"id": "abdos", "nom": "Abdos", "court": "Abdos", "zone": true, "groupes": {"ventre": "Abdominaux", "gainage": "Gainage", "taille": "Taille"}, "parts": {"ventre": 2.2, "taille": 2.2, "gainage": 1.6}, "autres": 0.75},
+    {"id": "pilates", "nom": "Pilates", "court": "Pilates", "parts": {"ventre": 1.4, "taille": 1.3, "fessiers": 1.4, "dos": 1.2, "cuisses": 0.5, "bras": 0.5, "epaules": 0.5}, "autres": 0.8, "places": {"fessiers": 0.25, "ventre": 0.4, "gainage": 0.5, "epaules": 0.5, "taille": 0.55, "dos": 0.95}, "styles": {"pilates": 2.4}},
+    {"id": "cardio", "nom": "Cardio", "court": "Cardio", "groupes": {"sans-saut": "Sans saut", "sauts": "Avec sauts"}},
+    {"id": "mobilite", "nom": "Mobilité et souplesse", "court": "Mobilité", "groupes": {"mise-en-route": "Mise en route", "equilibre": "Équilibre", "hanches": "Hanches", "bas-corps": "Jambes", "dos-buste": "Dos et buste", "haut-corps": "Épaules et nuque", "repos": "Souffle et repos"}}
+  ],
+  "accents": [
+    {"id": "equilibre", "nom": "Complet avec cardio", "detail": "Tout le corps, un peu de cardio chaque jour", "profil": true, "recette": "complet", "rythme": "complet", "cardio": true},
+    {"id": "equilibre-sans-cardio", "nom": "Complet sans cardio", "detail": "Tout le corps, ni cardio ni saut", "profil": true, "recette": "complet", "rythme": "complet"},
+    {"id": "muscle", "nom": "Muscles et abdos", "detail": "Squats, pompes, gainage", "profil": true, "recette": "muscle", "rythme": "muscle"},
+    {"id": "cardio", "nom": "Cardio", "detail": "Du rythme, peu de pauses", "profil": true, "theme": "cardio", "recette": "cardio", "rythme": "cardio", "cardio": true},
+    {"id": "pilates", "nom": "Pilates", "detail": "Centre, contrôle, posture", "profil": true, "theme": "pilates", "recette": "pilates", "rythme": "pilates"},
+    {"id": "souplesse", "nom": "Mobilité et souplesse", "detail": "Étirements, amplitude, souffle", "profil": true, "theme": "mobilite", "recette": "souplesse"},
+    {"id": "abdos", "nom": "Abdos", "theme": "abdos", "recette": "abdos"},
+    {"id": "jambes", "nom": "Jambes et fessiers", "theme": "jambes", "recette": "jambes"},
+    {"id": "haut", "nom": "Bras et épaules", "theme": "haut", "recette": "haut"},
+    {"id": "dos", "nom": "Dos", "theme": "haut", "recette": "dos"},
+    {"id": "calme", "nom": "Calme", "theme": "mobilite", "recette": "calme"}
+  ],
+  "volume": {
+    "grand-droit": 12,
+    "obliques": 11,
+    "transverse": 11,
+    "quadriceps": 12,
+    "fessiers": 14,
+    "ischios": 9,
+    "moyen-fessier": 8,
+    "adducteurs": 6,
+    "mollets": 4,
+    "lombaires": 9,
+    "haut-dos": 10,
+    "dorsaux": 5,
+    "pectoraux": 6,
+    "triceps": 6,
+    "deltoides": 7,
+    "dentele": 5,
+    "biceps": 3,
+    "psoas": 5,
+    "coiffe": 2
+  },
+  "assidus": {"lateral": 3},
+  "suite": {"s": 120, "prix": 0.8},
+  "serie": {"tenue": 56, "mouvement": 60},
+  "souffle": {"max": 300},
+  "etirement": {
+    "ischios": 360,
+    "psoas": 300,
+    "fessiers": 240,
+    "adducteurs": 210,
+    "pectoraux": 240,
+    "dorsaux": 180,
+    "mollets": 150,
+    "quadriceps": 150,
+    "haut-dos": 120,
+    "lombaires": 180,
+    "obliques": 150,
+    "grand-droit": 60,
+    "cou": 60
+  },
+  "rythmes": {
+    "complet": {"doux": "doux", "enPlus": 1, "tour": ["force", "abdos", "haut", "jambes", "pilates"]},
+    "muscle": {"doux": "doux", "enPlus": 1, "tour": ["force", "abdos", "haut", "jambes"]},
+    "cardio": {"doux": "doux", "enPlus": 0},
+    "pilates": {"doux": "doux", "enPlus": 1}
+  },
+  "recettes": {
+    "complet": {"eveil": 0.16, "retour": 0.2, "effort": [2, 5], "cardio": 0.17, "parts": {"cuisses": 1.5, "fessiers": 1.3, "bras": 1.1, "epaules": 0.8, "dos": 1.2, "gainage": 1.1, "ventre": 1.3, "taille": 0.9, "equilibre": 0.45}, "complete": true},
+    "muscle": {"eveil": 0.15, "retour": 0.19, "effort": [2, 5], "parts": {"cuisses": 1.5, "fessiers": 1.3, "bras": 1.3, "epaules": 0.9, "dos": 1.2, "gainage": 1.3, "ventre": 1.5, "taille": 1, "equilibre": 0.35}, "complete": true, "styles": {"renfo": 0.4}, "reprises": 1},
+    "cardio": {"eveil": 0.16, "retour": 0.19, "effort": [3, 5], "cardio": 0.63, "parts": {"cuisses": 2.2, "fessiers": 0.5, "bras": 0.6, "epaules": 0.6, "dos": 0.3, "gainage": 0.8, "ventre": 0.5, "taille": 0.5}, "souffle": 0.5, "reprises": 3},
+    "pilates": {"eveil": 0.16, "retour": 0.2, "effort": [2, 5], "parts": {"ventre": 2.6, "taille": 1.1, "gainage": 1.1, "fessiers": 2.4, "dos": 1.5, "bras": 0.7, "equilibre": 0.4}, "places": {"equilibre": 0, "fessiers": 0.25, "ventre": 0.4, "gainage": 0.5, "bras": 0.55, "epaules": 0.55, "taille": 0.55, "dos": 0.95}, "styles": {"pilates": 2.6}, "mouvements": {"pousser": 1.5}},
+    "doux": {"eveil": 0.28, "retour": 0.38, "effort": [1, 3], "parts": {"gainage": 1.1, "ventre": 1, "taille": 0.6, "fessiers": 1.2, "dos": 1.2, "cuisses": 0.4, "epaules": 0.3, "equilibre": 0.7}, "styles": {"pilates": 0.5, "yoga": 0.5}},
+    "abdos": {"eveil": 0.14, "retour": 0.19, "effort": [2, 5], "parts": {"ventre": 4, "gainage": 2.6, "taille": 2.2, "dos": 0.9, "fessiers": 0.5}, "reprises": 1},
+    "jambes": {"eveil": 0.16, "retour": 0.22, "effort": [2, 5], "parts": {"cuisses": 4, "fessiers": 3.4, "gainage": 0.6, "equilibre": 0.6}, "etire": ["ischios", "quadriceps", "psoas", "fessiers", "mollets", "adducteurs"], "reprises": 1},
+    "haut": {"eveil": 0.16, "retour": 0.19, "effort": [2, 5], "parts": {"bras": 3.4, "epaules": 3.2, "dos": 1.2, "gainage": 0.6}, "etire": ["pectoraux", "dorsaux", "haut-dos", "cou"], "reprises": 6},
+    "dos": {"eveil": 0.17, "retour": 0.28, "effort": [2, 4], "toujours": ["oiseau-chien", "lateral"], "jamais": ["superman"], "parts": {"dos": 2.6, "gainage": 2.4, "fessiers": 1.8, "taille": 1.2}, "etire": ["lombaires", "haut-dos", "dorsaux"], "reprises": 4, "mouvements": {"tirer": 1.5, "extension": -1.2, "anti-rotation": 0.8, "anti-inclinaison": 1.5, "pont": 1, "charniere": 1, "flexion-genou": -1.5, "rotation": -1.5, "flexion": -1.5, "adduction": -1.5}},
+    "souplesse": {"eveil": 0.2, "retour": 0.68, "effort": [1, 3], "parts": {"gainage": 1, "fessiers": 1, "dos": 1.2, "equilibre": 0.9}, "sans": ["poids"], "styles": {"pilates": 0.5, "yoga": 0.5}, "respirer": 0.1},
+    "calme": {"eveil": 0.22, "retour": 0.68, "effort": [1, 2], "parts": {"gainage": 1, "fessiers": 0.7, "dos": 0.8, "ventre": 0.6, "equilibre": 1}, "sans": ["poids"], "styles": {"pilates": 0.5, "yoga": 0.5}, "respirer": 0.33}
+  },
+  "progression": {
+    "reussites": 2,
+    "reussitesParDifficulte": 1,
+    "calage": 5,
+    "seanceForte": 2,
+    "faitComplet": 0.85,
+    "faitPartiel": 0.2,
+    "decouverte": [0, 8, 20],
+    "cycle": {"seances": 20, "nombre": 3, "deuxSeries": 1200},
+    "auDela": {"pas": 5, "part": 0.08, "reussites": 3, "oubli": 42},
+    "ouverture": {"seances": 60, "jusqua": 4},
+    "nouveaute": {"libres": 3, "neufs": 2},
+    "pauses": [{"jours": 10, "paliers": 1}, {"jours": 21, "paliers": 2}, {"jours": 42, "paliers": 3}, {"jours": 90, "paliers": 5}]
+  },
+  "voix": {
+    "attaque": 0.4,
+    "signesParSeconde": 12.8,
+    "transition": 3,
+    "accessoire": 2,
+    "depart": 4,
+    "connu": 4
+  }
+}

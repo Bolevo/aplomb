@@ -1,0 +1,26 @@
+{
+  "noms": ["Burpee", "Liegestützsprung", "バーピー", "波比跳"],
+  "anatomie": [
+    "Squat, planche, pompe et saut à la suite : presque tous les grands muscles travaillent, et le cœur monte vite. [nous]",
+    "Des intervalles courts d'exercices au poids du corps améliorent l'endurance autant que la même chose en courant. [menz-2019]",
+    "Chez des personnes inactives, des efforts de cinq minutes au plus, deux fois par jour et trois jours par semaine, suffisent à améliorer l'endurance. [rodriguez-2026]"
+  ],
+  "technique": [
+    "Les mains se posent sous les épaules avant que les pieds partent. [nous]",
+    "Les genoux plient à la réception, et l'on se remet en place avant de recommencer. [nasm-burpee]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin s'affaisse en planche.", "corriger": "Reculer un pied après l'autre. [nasm-burpee] [nous]" },
+    { "quoi": "La pompe ou la réception se bâcle avec la vitesse.", "corriger": "Ralentir, ou enlever la pompe. [nasm-burpee]" }
+  ],
+  "risques": [
+    "Le dos et l'épaule, si l'on tombe dans la planche. [nous]",
+    "Le genou et la cheville, à la réception. [nasm-burpee]"
+  ],
+  "prudence": [
+    "Hypertension, maladie du cœur, reprise après des mois d'arrêt : version marchée, après avis. [has-hta-2018] [has-guide-2022]",
+    "Vertiges en se relevant vite : choisir un exercice debout. [nous]",
+    "Grossesse : version sans saut, puis sans appui au sol quand le ventre gêne. [nous]"
+  ],
+  "videos": ["yt-burpee-nuffield"]
+}

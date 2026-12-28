@@ -1,0 +1,23 @@
+{
+  "noms": ["Single-leg kick", "Prone hamstring curl"],
+  "anatomie": [
+    "Les ischio-jambiers plient le genou contre la seule pesanteur ; les bras et le dos tiennent la poitrine relevée. [nous]",
+    "L'effort est léger. Il vaut surtout pour le contrôle du bassin et l'étirement de l'avant de la cuisse. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice du pilates. [nous]"
+  ],
+  "technique": [
+    "Le pubis reste au sol pendant les deux coups. [nous]",
+    "Les coudes sont sous les épaules, la poitrine loin du sol. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bas du dos se creuse à chaque coup.", "corriger": "Serrer le ventre, ou poser le front sur les mains. [nous]" },
+    { "quoi": "Les épaules s'affaissent.", "corriger": "Repousser le sol avec les avant-bras. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, tenu en extension pendant toute la série. [nous]"
+  ],
+  "prudence": [
+    "Dos qui supporte mal d'être cambré : le faire à plat ventre, front sur les mains. [nous]"
+  ],
+  "videos": []
+}

@@ -1,0 +1,27 @@
+{
+  "noms": ["Relevé de bassin", "Glute bridge", "Shoulder bridge", "Beckenheben", "Setu bandha", "ヒップリフト", "臀桥"],
+  "anatomie": [
+    "Le grand fessier ouvre la hanche, les ischio-jambiers l'aident, le ventre et le bas du dos tiennent le bassin. [nous]",
+    "Plus les genoux sont pliés, plus le grand fessier travaille et moins les ischio-jambiers le remplacent : 90 à 120° valent mieux que 40 à 60°. [ho-2020]",
+    "Sans charge, c'est un travail d'endurance et de contrôle plus que de force. [ekstrom-2007]"
+  ],
+  "technique": [
+    "Avant de monter, serrer doucement le ventre et poser le bas du dos au sol. [ace-pont]",
+    "S'arrêter quand le corps fait une ligne des épaules aux genoux : plus haut, c'est le bas du dos qui cambre. [ace-pont] [aaos-dos]",
+    "Le poids porte sur les omoplates, et la nuque reste détendue. [aaos-dos]",
+    "La descente vertèbre par vertèbre vient du pilates. La version des salles de sport redescend d'un bloc, en inspirant. Les deux conviennent. [ace-pont] [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On sent l'arrière des cuisses, ou une crampe, plutôt que les fesses.", "corriger": "Rapprocher les talons du bassin. [ho-2020] [lehecka-2017]" },
+    { "quoi": "Le bas du dos se creuse en haut.", "corriger": "Monter moins haut, côtes basses, ventre ferme. [ace-pont]" },
+    { "quoi": "Les genoux s'écartent ou se touchent.", "corriger": "Les garder au-dessus des pieds. [nous]" }
+  ],
+  "risques": [
+    "Peu de risques : pas de choc, pas de charge sur les bras ni sur le genou. Le défaut à surveiller est le bas du dos qui cambre en haut. [ace-pont] [nous]"
+  ],
+  "prudence": [
+    "Nuque douloureuse : ne pas tourner la tête une fois le bassin levé. [nous]",
+    "Dos qui supporte mal d'être cambré : monter à mi-hauteur. [nous]"
+  ],
+  "videos": ["yt-pont-hinge", "yt-pont-vitaliplay"]
+}

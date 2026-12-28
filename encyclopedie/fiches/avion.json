@@ -1,0 +1,21 @@
+{
+  "noms": ["Warrior III", "Virabhadrasana III", "Standwaage", "Guerrier III"],
+  "comme": "arbre",
+  "anatomie": [
+    "Buste penché, l'arrière de la cuisse d'appui retient le corps : cette posture le fait travailler plus que les autres postures debout étudiées. [liu-2021]",
+    "Le mollet y est aussi très actif, pour l'équilibre. [kelley-2018]"
+  ],
+  "technique": [
+    "Le buste et la jambe basculent ensemble, comme une planche autour de la hanche : on s'arrête quand le dos commence à s'arrondir. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "La hanche de la jambe levée s'ouvre vers le plafond.", "corriger": "Tourner ses orteils vers le sol. [nous]" }
+  ],
+  "risques": [
+    "L'arrière de la cuisse est étiré et chargé en même temps. [nous]"
+  ],
+  "prudence": [
+    "Élongation récente derrière la cuisse, ou vertiges tête penchée : garder l'arbre. [nous]"
+  ],
+  "videos": []
+}

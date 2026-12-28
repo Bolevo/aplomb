@@ -1,0 +1,22 @@
+{
+  "noms": ["Dolphin push-up", "Delfin"],
+  "anatomie": [
+    "L'épaule et le dentelé avancent et reculent le corps, sur les avant-bras : les poignets ne portent rien. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Les coudes restent à la largeur des épaules. [nous]",
+    "Les genoux peuvent plier : le dos long passe avant les jambes droites. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les coudes s'écartent.", "corriger": "Joindre les mains, doigts croisés. [nous]" },
+    { "quoi": "Le buste s'effondre entre les épaules.", "corriger": "Repousser le sol sans arrêt. [nous]" }
+  ],
+  "risques": [
+    "L'épaule, pliée au maximum sous charge. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse au-dessus de la tête : planche sur les avant-bras. [nous]"
+  ],
+  "videos": ["yt-dauphin-winks"]
+}

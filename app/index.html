@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- the wall behind the character: the status bar continues it -->
+    <meta name="theme-color" content="#23706f" />
+    <meta name="description" content="Quinze minutes par jour : pilates, renforcement, abdominaux, souplesse." />
+    <link rel="icon" href="./icone.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Aplomb" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Aplomb</title>
+    <style>
+      html { background: linear-gradient(#23706f 62%, #e9b98c 62%); }
+      #ancien { margin: 0; padding: 20vh 24px 0; max-width: 26em; font: 500 20px/1.45 system-ui, sans-serif; color: #fff1da; }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <!-- a browser too old for the app says so, instead of an empty wall: written for the oldest ones. What is
+         looked for came with Chrome 97, Safari 15.4 and Firefox 104, the build targets of vite.config.ts -->
+    <script>
+      if (![].findLastIndex) document.body.innerHTML = '<p id="ancien">Ce navigateur est trop ancien pour Aplomb. Mettez-le à jour, ou ouvrez cette page avec un autre appareil.</p>';
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+[
+  { "quoi": "Le bas du dos, quand les jambes ou les bras sont tendus loin du corps", "ex": ["abaisse-jambes", "double-jambe", "bateau-creux", "equilibre-v", "enroulement-complet"] },
+  { "quoi": "L'épaule, quand elle porte le corps, bras en arrière", "ex": ["dips-sol", "table-inversee", "planche-inversee", "crabe"] },
+  { "quoi": "Le genou, très plié sur une seule jambe", "ex": ["squat-patineur", "squat-pistolet"] },
+  { "quoi": "La réception des sauts", "ex": ["fente-sautee", "burpee"] },
+  { "quoi": "L'amplitude et la durée des étirements profonds de la hanche et de la nuque", "ex": ["grenouille", "demi-ecart", "nuque"] }
+]

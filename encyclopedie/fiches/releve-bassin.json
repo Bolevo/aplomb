@@ -1,0 +1,24 @@
+{
+  "noms": ["Reverse crunch", "リバースクランチ", "反向卷腹"],
+  "anatomie": [
+    "Le bassin s'enroule vers les côtes : le grand droit travaille par le bas. [nous]",
+    "Sur un banc incliné, c'est l'un des exercices qui font le plus travailler les abdominaux, avec le devant de la cuisse. Au sol, l'effort est moindre. [escamilla-2006] [nous]",
+    "On ne peut pas isoler le bas du ventre : c'est un seul muscle, dont une partie travaille un peu plus. [nous]"
+  ],
+  "technique": [
+    "Le bassin se décolle de quelques centimètres, sans élan. [nous]",
+    "Les bras appuient au sol, puis de moins en moins avec l'habitude. [nous]",
+    "Souffler en montant. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les jambes se balancent.", "corriger": "Garder l'angle des genoux et bouger le bassin seul. [nous]" },
+    { "quoi": "On retombe d'un coup.", "corriger": "Reposer le dos vertèbre par vertèbre. [nous]" }
+  ],
+  "risques": [
+    "Peu de charge si le geste est lent. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos aigu : attendre. [nous]"
+  ],
+  "videos": ["yt-inverse-puregym"]
+}

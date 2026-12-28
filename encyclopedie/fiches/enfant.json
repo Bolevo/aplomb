@@ -1,0 +1,21 @@
+{
+  "noms": ["Child's pose", "Balasana", "Stellung des Kindes", "チャイルドポーズ", "婴儿式"],
+  "anatomie": [
+    "Le dos s'arrondit et s'allonge, le grand dorsal s'étire quand les bras sont devant. [nasm-enfant]",
+    "C'est une position de repos plus qu'un étirement. [nous]"
+  ],
+  "technique": [
+    "Poser le front sur un livre ou un coussin s'il n'atteint pas le sol. [nasm-enfant]",
+    "Écarter les genoux fait de la place au ventre et aux hanches. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On pousse les fesses vers les talons de force.", "corriger": "Glisser un coussin entre les deux. [nasm-enfant] [nous]" }
+  ],
+  "risques": [
+    "Le genou, plié au maximum. [nous]"
+  ],
+  "prudence": [
+    "Genou douloureux, ménisque abîmé ou prothèse de genou : sur le dos, genoux vers la poitrine. [nous]"
+  ],
+  "videos": ["yt-enfant-hinge"]
+}

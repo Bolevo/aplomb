@@ -1,0 +1,24 @@
+{
+  "noms": ["Bear hold", "Bear plank", "Bärenstand", "ベアプランク", "熊爬静态"],
+  "anatomie": [
+    "Les cuisses, les épaules et le ventre portent le corps, sur les mains et les orteils. [nous]",
+    "Le dos reste plat et soutenu, et la position est plus courte qu'une planche : l'effort passe surtout dans les cuisses. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Les genoux ne quittent le sol que de la hauteur d'une main. [nous]",
+    "Repousser le sol, le haut du dos large. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin monte.", "corriger": "Rabaisser les genoux tout près du sol. [nous]" },
+    { "quoi": "Les épaules reculent.", "corriger": "Les garder au-dessus des mains. [nous]" }
+  ],
+  "risques": [
+    "Le poignet, en extension sous charge. [polovinets-2018]"
+  ],
+  "prudence": [
+    "Poignet douloureux : la planche sur les avant-bras. [nous]",
+    "Genou douloureux plié : planche, genoux au sol. [nous]"
+  ],
+  "videos": []
+}

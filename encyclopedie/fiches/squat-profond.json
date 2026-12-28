@@ -1,0 +1,22 @@
+{
+  "noms": ["Deep squat hold", "Malasana", "Tiefe Hocke", "しゃがみ込み", "深蹲静蹲"],
+  "anatomie": [
+    "Hanches, genoux et chevilles se plient au maximum. La cheville est souvent ce qui bloque. [nous]",
+    "Assis sur les talons ou accroupi, une bonne part du monde se repose ainsi ; pour nous, c'est une position à réapprendre. [nous]"
+  ],
+  "technique": [
+    "Un livre sous les talons suffit à la rendre possible. [nous]",
+    "Se tenir à un meuble solide pour y rester. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'arrondit tout à fait.", "corriger": "Surélever les talons, ou s'asseoir sur un petit tabouret. [nous]" },
+    { "quoi": "Les genoux rentrent.", "corriger": "Les ouvrir avec les coudes. [nous]" }
+  ],
+  "risques": [
+    "Le genou, plié au maximum sous le poids du corps. [nous]"
+  ],
+  "prudence": [
+    "Genou douloureux, ménisque abîmé, prothèse de genou ou de hanche : papillon ou cheville sur le genou, sur le dos. [nous]"
+  ],
+  "videos": ["yt-accroupi-hinge"]
+}

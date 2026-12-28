@@ -1,0 +1,22 @@
+{
+  "noms": ["Frog stretch", "Mandukasana", "Froschdehnung", "青蛙趴"],
+  "anatomie": [
+    "Les adducteurs s'étirent, hanches ouvertes et genoux pliés, sous le poids du bassin : c'est le plus fort de nos étirements de l'intérieur des cuisses. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Un tapis plié sous chaque genou. [nous]",
+    "Reculer le bassin de quelques centimètres, attendre deux souffles, recommencer. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On écarte les genoux d'un coup.", "corriger": "Avancer sur les mains d'abord, puis ouvrir peu à peu. [nous]" },
+    { "quoi": "Le dos se creuse.", "corriger": "Serrer légèrement le ventre. [nous]" }
+  ],
+  "risques": [
+    "L'intérieur du genou et l'aine, chargés en fin d'amplitude. [nous]"
+  ],
+  "prudence": [
+    "Ménisque ou ligament interne du genou, douleur à l'aine, conflit de hanche : papillon, coussins sous les cuisses. [aol-papillon] [nous]"
+  ],
+  "videos": []
+}

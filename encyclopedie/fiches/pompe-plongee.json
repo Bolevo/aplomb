@@ -1,0 +1,23 @@
+{
+  "noms": ["Hindu push-up", "Dand", "ヒンズープッシュアップ", "印度俯卧撑"],
+  "anatomie": [
+    "Pectoraux, épaules et triceps travaillent d'une position tête en bas à une position cambrée : c'est l'une des pompes les plus amples. [nous]",
+    "Elle vient des lutteurs indiens, qui la font par longues séries. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "La poitrine frôle le sol entre les mains, puis monte. [nous]",
+    "Les fessiers se serrent pour protéger le bas du dos en haut. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Tout le corps pend dans le bas du dos.", "corriger": "Monter la poitrine moins haut, bassin décollé du sol. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, cambré en fin de geste. [nous]",
+    "L'épaule et le poignet, chargés sur une grande amplitude. [nous]"
+  ],
+  "prudence": [
+    "Dos qui supporte mal d'être cambré, épaule douloureuse : pompes classiques. [nous]"
+  ],
+  "videos": ["yt-hindoue-os"]
+}

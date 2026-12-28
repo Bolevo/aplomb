@@ -1,0 +1,21 @@
+{
+  "noms": ["Marching in place", "Auf der Stelle marschieren", "足踏み", "原地踏步"],
+  "anatomie": [
+    "Les fléchisseurs des hanches lèvent les genoux, les mollets repoussent, le cœur accélère doucement. [nous]",
+    "Le service de santé britannique en fait la première étape de l'échauffement, pendant trois minutes. [nhs-echauffement]"
+  ],
+  "technique": [
+    "Les bras suivent, coudes pliés et poings souples. [nhs-echauffement]",
+    "Se tenir grand, sans se pencher. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les pieds claquent.", "corriger": "Poser l'avant du pied, puis le talon. [nous]" }
+  ],
+  "risques": [
+    "Presque aucun. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : une main sur un dossier. [nous]"
+  ],
+  "videos": ["yt-marche-wah"]
+}

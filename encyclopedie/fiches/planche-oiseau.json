@@ -1,0 +1,19 @@
+{
+  "noms": ["Plank with arm and leg lift", "Bird dog plank"],
+  "comme": "planche",
+  "anatomie": [
+    "Il ne reste qu'une main et un pied, en diagonale : le tronc résiste à la fois à la chute du bassin et à sa rotation. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cette variante. [nous]"
+  ],
+  "technique": [
+    "Apprendre d'abord chaque moitié : le bras seul, puis la jambe seule. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "La jambe monte trop haut et le dos se creuse.", "corriger": "Éloigner le talon plutôt que de le lever. [nous]" }
+  ],
+  "risques": [
+    "Tout le poids du haut du corps passe par une épaule et un poignet. [nous]"
+  ],
+  "prudence": [],
+  "videos": []
+}

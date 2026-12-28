@@ -1,0 +1,25 @@
+{
+  "noms": ["Calf raise", "Heel raise", "Wadenheben", "カーフレイズ", "提踵"],
+  "anatomie": [
+    "Le mollet et son tendon, celui d'Achille, soulèvent tout le corps à chaque pas : cet exercice les entraîne genou tendu. [nous]",
+    "Repère, sur un pied : la moitié des adultes font au moins 25 montées. [visser-2025] Le nombre baisse avec l'âge ; après 60 ans, les femmes en font plus que les hommes. [hebert-2017]"
+  ],
+  "technique": [
+    "Monter aussi haut que possible, le poids sur la base du gros orteil. [aaos-genou] [nous]",
+    "Lent dans les deux sens. [nhs-force]",
+    "Une main sur un dossier de chaise si besoin. [nhs-force] [aaos-genou]"
+  ],
+  "erreurs": [
+    { "quoi": "Les chevilles partent vers l'extérieur.", "corriger": "Appuyer sur le gros orteil. [nous]" },
+    { "quoi": "On rebondit en bas.", "corriger": "Freiner la descente en trois secondes. [nous]" }
+  ],
+  "risques": [
+    "Le tendon d'Achille, si le nombre augmente trop vite. [nous]",
+    "Des crampes ou des courbatures du mollet au début. [nous]"
+  ],
+  "prudence": [
+    "Tendon d'Achille raide ou douloureux le matin : sur deux pieds, lentement, sans dépasser une gêne légère. [nous]",
+    "Mollet gonflé, chaud et douloureux d'un seul côté : ne pas faire d'exercice et consulter tout de suite, ce peut être une phlébite. [nous]"
+  ],
+  "videos": ["yt-mollets-15"]
+}

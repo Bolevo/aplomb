@@ -1,0 +1,21 @@
+{
+  "noms": ["Cobra push-up"],
+  "anatomie": [
+    "Le bassin reste au sol : les triceps ne portent que le buste. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Les coudes frôlent les côtes à la montée comme à la descente. [nous]",
+    "Les bras n'ont pas besoin d'être tendus en haut. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos fait le travail.", "corriger": "Garder la tête dans la ligne du dos et pousser avec les mains. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, si l'on monte haut. [nous]"
+  ],
+  "prudence": [
+    "Dos qui supporte mal d'être cambré : pompes serrées, genoux au sol. [nous]"
+  ],
+  "videos": ["yt-cobra-calixpert"]
+}

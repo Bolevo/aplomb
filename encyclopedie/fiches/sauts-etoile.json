@@ -1,0 +1,24 @@
+{
+  "noms": ["Jumping jacks", "Hampelmann", "ジャンピングジャック", "开合跳"],
+  "comme": "pas-ouverts",
+  "anatomie": [
+    "Les mollets et les cuisses reçoivent le corps à chaque saut. [nous]",
+    "Avec des squats et de la course sur place, trois fois par semaine, ils ont amélioré l'endurance de jeunes adultes en quatre semaines. [sian-2021]",
+    "Sauter renforce aussi l'os de la hanche chez les femmes avant la ménopause. [zhao-2014]"
+  ],
+  "technique": [
+    "Les genoux plient à chaque réception. [nasm-etoile]",
+    "Trente à soixante secondes, puis une courte récupération. [nasm-etoile]"
+  ],
+  "erreurs": [
+    { "quoi": "On atterrit jambes raides.", "corriger": "Ralentir, et chercher une réception silencieuse. [nasm-etoile] [bathe-2023]" },
+    { "quoi": "La forme se perd avec la fatigue.", "corriger": "Finir en pas de côté. [nasm-etoile] [nous]" }
+  ],
+  "risques": [
+    "Le mollet, le tendon d'Achille et le genou, sur des dizaines de réceptions. [nous]"
+  ],
+  "prudence": [
+    "Genou, cheville ou dos douloureux, grossesse : pas de côté, bras levés. [nous]"
+  ],
+  "videos": ["yt-etoile-nasm"]
+}

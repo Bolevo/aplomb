@@ -1,0 +1,33 @@
+{
+  "noms": ["Gainage ventral", "Front plank", "Prone bridge", "Unterarmstütz", "プランク", "平板支撑"],
+  "anatomie": [
+    "Rien ne bouge : les abdominaux empêchent le bassin de descendre et le bas du dos de se creuser. [nous]",
+    "Le grand droit y travaille entre 34 et 40 % de sa force maximale, l'oblique externe à 40 %, l'oblique interne à 29 %, les muscles du bas du dos à 5 % seulement. [escamilla-2016] C'est un travail d'endurance plus que de force. [ekstrom-2007]",
+    "Les bras portent beaucoup : tenue jusqu'au bout, la planche est arrêtée par la fatigue des bras aussi souvent que par celle du ventre. [devorski-2022]"
+  ],
+  "technique": [
+    "Les coudes sont juste sous les épaules, les épaules loin des oreilles. [stb-planche] [ace-planche]",
+    "On serre le ventre, un peu les fessiers, et le corps fait une seule ligne. [stb-planche] [aaos-dos]",
+    "Entre trop haut et trop bas, préférer un bassin un peu trop haut : le ventre travaille mieux. [stb-planche]",
+    "Le souffle reste régulier. [stb-planche] [ace-planche]",
+    "Tenir 10 à 60 secondes selon son niveau, sans chercher de record. [stb-planche] Repère : la moitié des étudiants tiennent au moins 110 secondes, la moitié des étudiantes au moins 72. [strand-2014]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin descend, le bas du dos se creuse.", "corriger": "Serrer le ventre et les fessiers ; si cela ne suffit plus, poser les genoux. [stb-planche] [aaos-dos]" },
+    { "quoi": "Les fesses montent en pointe.", "corriger": "Pousser les talons vers l'arrière et s'allonger. [nous]" },
+    { "quoi": "La tête pend.", "corriger": "Regarder le sol, la nuque dans le prolongement du dos. [stb-planche]" },
+    { "quoi": "La poitrine s'enfonce entre les épaules.", "corriger": "Repousser le sol avec les avant-bras. [nous]" }
+  ],
+  "risques": [
+    "La tension artérielle : chez presque tous les participants d'une étude, jeunes et en bonne santé, la minimale a dépassé 115 mmHg après 50 secondes environ ; on les arrêtait là. Les douze dont la tension était un peu élevée au repos y sont arrivés plus tôt, en 34 secondes en moyenne. Aucun incident n'a été relevé. [jones-2026]",
+    "Les auteurs n'en tirent aucune durée à ne pas dépasser : ce seuil vient des efforts d'endurance, et la hausse est peut-être la réponse normale du corps à une tenue. Ils demandent de ne pas décourager les personnes hypertendues de faire de l'exercice ; pour faire moins monter la tension, ils suggèrent la planche sur les genoux, sans l'avoir mesurée. [jones-2026]",
+    "Répétées pendant des semaines, les tenues sont le type d'exercice qui abaisse le plus la tension au repos, de 8 mmHg en moyenne pour la maximale. La posture la mieux classée est la chaise contre un mur. [edwards-2023] Nous ne savons pas si la planche en fait autant. [nous]",
+    "Le bas du dos : c'est quand le bassin descend qu'il est chargé, pas quand la ligne tient. [nous]"
+  ],
+  "prudence": [
+    "Hypertension : plusieurs tenues courtes font moins monter la tension qu'une longue. [huang-2023] Souffler sans arrêt, et poser les genoux avant de forcer. [nous]",
+    "Canal lombaire rétréci, glissement d'une vertèbre ou arthrose de l'arrière des vertèbres : les exercices sur le ventre, dos droit ou un peu creusé, peuvent ne pas convenir. [escamilla-2016] Demander un avis. [nous]",
+    "Épaule ou dos sensible : la faire sur les genoux. [stb-planche]"
+  ],
+  "videos": ["yt-planche-chco", "yt-gainage-mm"]
+}

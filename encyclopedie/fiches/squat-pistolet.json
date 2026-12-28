@@ -1,0 +1,21 @@
+{
+  "noms": ["Pistol squat", "Einbeinige Kniebeuge", "ピストルスクワット"],
+  "comme": "squat-patineur",
+  "anatomie": [
+    "La descente est complète et l'autre jambe reste tendue devant : il faut la force, mais aussi une cheville et une hanche très souples. [nous]"
+  ],
+  "technique": [
+    "S'exercer d'abord en s'asseyant sur une chaise, puis sur un appui de plus en plus bas. [nous]",
+    "Un talon surélevé de deux centimètres remplace la souplesse qui manque à la cheville. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le talon se décolle ou le dos s'arrondit en bas.", "corriger": "S'arrêter juste au-dessus. [nous]" }
+  ],
+  "risques": [
+    "Le genou au bout de sa flexion, sous tout le poids du corps, et le bas du dos s'il s'arrondit. [nous]"
+  ],
+  "prudence": [
+    "Genou douloureux ou opéré, ménisque abîmé : ne pas le faire. [nous]"
+  ],
+  "videos": ["yt-pistol-squatu"]
+}

@@ -1,0 +1,24 @@
+{
+  "noms": ["Jab-cross", "Shadow boxing", "Schattenboxen", "シャドーボクシング", "空击"],
+  "anatomie": [
+    "La force part du pied arrière, passe par le bassin et les obliques, et finit dans l'épaule. [nous]",
+    "Des entraînements de boxe de 30 à 50 minutes, bien plus longs que les nôtres, ont baissé la tension et amélioré l'endurance dans deux petits essais. [cheema-2015] [morales-2026]"
+  ],
+  "technique": [
+    "Le talon arrière se décolle et pivote avec le coup. [nous]",
+    "Le poing revient aussi vite qu'il est parti, l'autre reste au menton. [nous]",
+    "Souffler court à chaque coup. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le coude claque en extension.", "corriger": "Garder le bras à peine plié : il n'y a pas de cible pour l'arrêter. [nous]" },
+    { "quoi": "Seuls les bras travaillent.", "corriger": "Tourner la hanche d'abord. [nous]" }
+  ],
+  "risques": [
+    "Le coude, tendu dans le vide. [nous]",
+    "L'épaule, si l'on frappe fort avant d'être chaud. [nous]"
+  ],
+  "prudence": [
+    "Épaule ou coude douloureux : moitié moins vite, bras plus court. [nous]"
+  ],
+  "videos": ["yt-boxe-fightcamp"]
+}

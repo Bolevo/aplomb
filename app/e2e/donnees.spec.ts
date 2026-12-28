@@ -1,0 +1,112 @@
+// What the person has done is never lost: closed too soon, erased by mistake, or
+// written by another window at the same time.
+import { expect, test, type Page } from './essai';
+import type { EnCours } from '../src/donnees/enCours';
+import { OUVERTURE } from '../src/seance/frise';
+import { faite, garderFaites, jourDe, lireGardees } from './historique';
+
+test.use({ serviceWorkers: 'block' });
+test.beforeEach(async ({ page }) => {
+  await page.goto('./');
+  await expect(page.locator('.app.repos')).toBeVisible();
+});
+const lu = <T>(p: Page, cle: string) => p.evaluate((c) => JSON.parse(localStorage.getItem(c) ?? 'null'), cle) as Promise<T>;
+const faits = (p: Page) => p.locator('.semaine .fait');
+const ouvrirCalendrier = (p: Page) => p.locator('.semaine').click();
+const calendrier = (p: Page) => p.getByRole('dialog', { name: 'Le calendrier' });
+
+test('a session erased by mistake comes back in one touch', async ({ page }) => {
+  await garderFaites(page, [faite(await jourDe(page))]);
+  await page.reload();
+  await ouvrirCalendrier(page);
+  await calendrier(page).locator('.ligne').click();
+  await page.getByRole('button', { name: 'Effacer' }).click();
+  await expect(calendrier(page).locator('.fait')).toHaveCount(0);
+  await expect.poll(async () => (await lireGardees(page)).length).toBe(0);
+  await expect(page.getByRole('button', { name: 'Annuler' })).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(calendrier(page).locator('.fait')).toHaveCount(1);
+  await expect.poll(async () => (await lireGardees(page)).length).toBe(1);
+  // once the calendar is closed, it is really gone
+  await page.getByRole('button', { name: 'Effacer' }).click();
+  await page.keyboard.press('Escape');
+  await ouvrirCalendrier(page);
+  await expect(page.getByRole('button', { name: 'Annuler' })).toHaveCount(0);
+});
+
+test('two windows open do not undo what the other one keeps', async ({ page }) => {
+  const jour = await jourDe(page);
+  await garderFaites(page, [faite(jour)]);
+  await page.reload();
+  await expect(faits(page)).toHaveCount(1);
+  // meanwhile, in another window
+  const autre = { ...faite(jour), id: 'autre', debut: Date.parse(jour), duree: 300 };
+  await garderFaites(page, [{ ...autre, id: `autre-${autre.debut.toString(36)}` }]);
+  await ouvrirCalendrier(page);
+  await calendrier(page).locator('.ligne').click();
+  await page.getByRole('button', { name: 'Séance du jour' }).click();
+  await expect.poll(async () => (await lireGardees(page)).map((s) => [s.duree, s.compte]).sort()).toEqual([[300, true], [900, false]]);
+  // seen here too when the person comes back to this one
+  await page.evaluate(() => void document.dispatchEvent(new Event('visibilitychange')));
+  await expect(calendrier(page).locator('.liste li')).toHaveCount(2);
+});
+
+/** The session under way as it would be written down a moment before the app is closed. */
+const quitterA = async (page: Page, quand: (e: EnCours, fin: number) => Partial<EnCours>) => {
+  await page.locator('.soleil').click();
+  await expect(page.locator('.app.joue')).toBeVisible();
+  await page.locator('.soleil').click();
+  await expect(page.locator('.app.arrete')).toBeVisible();
+  const e = await lu<EnCours>(page, '/#encours');
+  const fin = OUVERTURE + e.seance.etapes.reduce((a, x) => a + x.prep + x.duree, 0);
+  await page.evaluate((e) => localStorage.setItem('/#encours', JSON.stringify(e)), { ...e, ...quand(e, fin) });
+  await page.reload();
+};
+test('closed while the last bowl rings, the session is done', async ({ page }) => {
+  await quitterA(page, (e, fin) => ({ t: fin + 1, faits: e.seance.etapes.map((x) => x.duree) }));
+  await expect(page.locator('.app.repos')).toBeVisible();
+  await expect(faits(page)).toHaveCount(1);
+  expect(await lireGardees(page)).toMatchObject([{ compte: true }]);
+  expect(await lu(page, '/#encours')).toBeNull();
+});
+test('closed just before, it waits for its end', async ({ page }) => {
+  await quitterA(page, (e, fin) => ({ t: fin - 5, faits: e.seance.etapes.map((x) => x.duree - 5) }));
+  await expect(page.locator('.app.arrete')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Quitter la séance' })).toBeVisible();
+});
+
+test('an exercise changed by hand stays so, unless an update has changed it too', async ({ page }) => {
+  type Voulue = { retouche: { seance: { etapes: { phases: { id: string }[] }[] } } };
+  const prevue = page.getByRole('button', { name: 'Revenir à la séance prévue' });
+  const ouvrir = () => page.locator('.dujour').click();
+  await ouvrir();
+  const lignes = page.locator('.liste .ligne');
+  const n = await lignes.count();
+  await lignes.nth(2).click();
+  await page.getByRole('button', { name: 'Retirer' }).click();
+  await expect(lignes).toHaveCount(n - 1);
+  await page.reload();
+  await ouvrir();
+  await expect(prevue).toBeVisible();
+  await expect(lignes).toHaveCount(n - 1);
+  const voulue = await lu<Voulue>(page, '/#aujourdhui');
+  voulue.retouche.seance.etapes[0].phases[0].id = 'ancienne';
+  await page.evaluate((d) => localStorage.setItem('/#aujourdhui', JSON.stringify(d)), voulue);
+  await page.reload();
+  await ouvrir();
+  await expect(lignes).toHaveCount(n);
+  await expect(prevue).toHaveCount(0);
+});
+
+test('a choice made in another window is seen at once, and not undone by the next one made here', async ({ page, context }) => {
+  const autre = await context.newPage();
+  await autre.goto('./');
+  await autre.getByRole('button', { name: 'Réglages' }).click();
+  await autre.getByText('Mon profil').click();
+  await autre.getByRole('group', { name: 'Minutes par jour' }).getByRole('button', { name: '25' }).click();
+  await expect(page.locator('.dujour')).toContainText('25 min');
+  await page.locator('.dujour').click();
+  await page.getByRole('group', { name: 'Accessoires sous la main' }).getByRole('button').first().click();
+  await expect(autre.getByRole('group', { name: 'Minutes par jour' }).getByRole('button', { name: '25' })).toHaveAttribute('aria-pressed', 'true');
+  expect(await lu(page, '/#reglages')).toMatchObject({ minutes: 25, materiel: [] });
+});

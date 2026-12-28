@@ -1,0 +1,22 @@
+{
+  "noms": ["Mountain climber", "Bergsteiger", "マウンテンクライマー", "登山者"],
+  "anatomie": [
+    "Le tronc et les épaules tiennent la planche, les fléchisseurs des hanches ramènent le genou. [nous]",
+    "Fait vite, c'est aussi un exercice pour le cœur : il figure dans un programme à la maison qui a amélioré l'endurance de jeunes adultes en huit semaines. [scoubeau-2023]"
+  ],
+  "technique": [
+    "Les épaules restent au-dessus des mains, le bassin à leur hauteur. [nous]",
+    "Souffler quand le genou avance. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les fesses montent.", "corriger": "Ramener le genou moins loin. [nous]" },
+    { "quoi": "Le bas du dos se creuse au retour.", "corriger": "Serrer le fessier de la jambe tendue. [nous]" }
+  ],
+  "risques": [
+    "Le poignet, en extension sous charge. [polovinets-2018]"
+  ],
+  "prudence": [
+    "Poignet douloureux : mains sur un appui haut et stable, comme le bord d'un canapé contre un mur. [nous]"
+  ],
+  "videos": ["yt-grimpeur-wellgood"]
+}

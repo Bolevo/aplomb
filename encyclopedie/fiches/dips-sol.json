@@ -1,0 +1,23 @@
+{
+  "noms": ["Floor dip", "Triceps dip", "地面臂屈伸"],
+  "anatomie": [
+    "Le triceps tend le coude, bras derrière le corps. [nous]",
+    "Sur un banc, l'épaule part loin en arrière. Au sol, l'amplitude est bien plus courte et l'épaule plus tranquille. [mckenzie-2022] [nous]"
+  ],
+  "technique": [
+    "Les doigts vers les pieds, ou un peu ouverts si le poignet tire. [nous]",
+    "Les épaules restent basses, loin des oreilles. [nasm-dips]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin monte et descend à la place des coudes.", "corriger": "Le garder à la même hauteur. [nous]" },
+    { "quoi": "Les coudes s'ouvrent.", "corriger": "Les pointer vers l'arrière. [nasm-dips]" }
+  ],
+  "risques": [
+    "L'avant de l'épaule, étiré sous charge. [mckenzie-2022] [nous]",
+    "Le poignet, en extension sous charge. [polovinets-2018]"
+  ],
+  "prudence": [
+    "Épaule douloureuse, ou qui s'est déjà déboîtée : pompes serrées ou bras tendus en arrière, debout. [nous]"
+  ],
+  "videos": []
+}

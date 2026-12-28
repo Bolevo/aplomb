@@ -1,0 +1,21 @@
+{
+  "noms": ["Standing lat pulldown", "Banded pulldown", "ラットプルダウン"],
+  "anatomie": [
+    "Le grand dorsal et le bas du trapèze descendent les coudes. Sans élastique, il n'y a rien à tirer : l'effort vient seulement de la tension que l'on se donne. [nous]"
+  ],
+  "technique": [
+    "Commencer par baisser les épaules, puis descendre les coudes. [nous]",
+    "Avec l'élastique, garder la tension même bras en haut. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "La tête avance.", "corriger": "Descendre les mains devant le visage, pas derrière la nuque. [nous]" },
+    { "quoi": "Le dos se cambre.", "corriger": "Serrer le ventre avant de tirer. [nous]" }
+  ],
+  "risques": [
+    "Très peu de charge. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse bras levés : partir de la hauteur du front. [nous]"
+  ],
+  "videos": ["yt-tirage-rwnd"]
+}

@@ -1,0 +1,24 @@
+{
+  "noms": ["Hollow body hold", "Schiffchen", "ホローボディ"],
+  "anatomie": [
+    "Tout le devant du corps se ferme et le bas du dos s'écrase au sol. C'est la position de base des gymnastes, celle de l'appui renversé et des suspensions. [nous]",
+    "Plus les bras et les jambes s'éloignent, plus l'effort monte. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Plaquer le dos d'abord, éloigner les bras et les jambes ensuite. [nous]",
+    "Mieux vaut dix secondes parfaites que trente avec le dos décollé. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bas du dos se décolle.", "corriger": "Plier les genoux ou ramener les bras le long du corps. [nous]" },
+    { "quoi": "On bloque son souffle.", "corriger": "Respirer court et régulier, sans relâcher le ventre. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, si la position s'ouvre. [nous]"
+  ],
+  "prudence": [
+    "Hypertension : tenues courtes, sans bloquer le souffle, ou l'insecte à la place. [nous]",
+    "Nuque douloureuse : tête posée. [nous]"
+  ],
+  "videos": ["yt-creux-ff"]
+}

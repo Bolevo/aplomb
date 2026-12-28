@@ -1,0 +1,21 @@
+{
+  "noms": ["Thoracic extension", "Brustwirbelsäulen-Streckung", "胸椎伸展"],
+  "anatomie": [
+    "Le haut du dos s'ouvre au-dessus du coussin, là où il est le plus raide. [nous]",
+    "Chez des personnes qui ont mal à la nuque, assouplir le haut du dos a réduit la douleur plus que des exercices de stabilité, dans un petit essai. [kim-2026]"
+  ],
+  "technique": [
+    "Les mains portent la tête, coudes ouverts. [nous]",
+    "Le mouvement est court et s'arrête aux côtes : le bas du dos ne bouge pas. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "C'est le bas du dos qui cambre.", "corriger": "Garder les côtes du bas près du bassin. [nous]" }
+  ],
+  "risques": [
+    "La nuque, si la tête tombe en arrière. [nous]"
+  ],
+  "prudence": [
+    "Ostéoporose ou fracture vertébrale : sans coussin, et après avis. [nous]"
+  ],
+  "videos": []
+}

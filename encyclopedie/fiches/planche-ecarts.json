@@ -1,0 +1,22 @@
+{
+  "noms": ["Plank step-out", "Low-impact plank jack"],
+  "anatomie": [
+    "La planche tient ; les moyens fessiers écartent les pieds, et le tronc résiste au déplacement du poids. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Poser le pied sans bruit, sans que le bassin suive. [nous]",
+    "Garder le rythme d'une marche. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin se balance.", "corriger": "Faire des pas plus petits. [nous]" },
+    { "quoi": "Le bassin s'affaisse avec la fatigue.", "corriger": "S'arrêter, ou poser les genoux. [nous]" }
+  ],
+  "risques": [
+    "Le poignet, en extension sous charge. [polovinets-2018]"
+  ],
+  "prudence": [
+    "Poignet douloureux : même exercice sur les avant-bras. [nous]"
+  ],
+  "videos": []
+}

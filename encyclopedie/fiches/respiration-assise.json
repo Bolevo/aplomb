@@ -1,0 +1,19 @@
+{
+  "noms": ["Seated slow breathing", "Sukhasana", "Ruhiges Atmen", "座位の呼吸"],
+  "comme": "respiration-allongee",
+  "anatomie": [
+    "Qu'une expiration plus longue détende mieux n'est pas démontré : après douze semaines de souffle lent, l'anxiété avait baissé, sans différence nette entre expiration égale et expiration allongée. [birdee-2023]"
+  ],
+  "technique": [
+    "Un coussin sous les fesses, ou une chaise : le dos tient droit sans effort. [nous]",
+    "Les mains posées, le visage relâché. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'affaisse.", "corriger": "S'asseoir plus haut, ou s'adosser. [nous]" }
+  ],
+  "risques": [],
+  "prudence": [
+    "Tailleur douloureux pour les genoux ou les hanches : sur une chaise. [nous]"
+  ],
+  "videos": ["yt-souffle-fortier"]
+}

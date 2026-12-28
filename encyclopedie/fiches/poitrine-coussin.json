@@ -1,0 +1,22 @@
+{
+  "noms": ["Supine chest opener", "Open book on the floor"],
+  "anatomie": [
+    "Les pectoraux et l'avant des épaules s'étirent sous le seul poids des bras. [nous]"
+  ],
+  "technique": [
+    "Les paumes regardent le plafond. [nous]",
+    "Monter ou descendre les bras change la partie étirée. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bas du dos se creuse.", "corriger": "Garder les genoux pliés. [nous]" },
+    { "quoi": "Les mains flottent.", "corriger": "Poser les avant-bras sur des coussins. [nous]" }
+  ],
+  "risques": [
+    "Aucune charge. [nous]"
+  ],
+  "prudence": [
+    "Épaule qui s'est déjà déboîtée : coudes pliés, près du corps. [nous]",
+    "Fourmillements dans les mains : descendre les bras. [nous]"
+  ],
+  "videos": []
+}

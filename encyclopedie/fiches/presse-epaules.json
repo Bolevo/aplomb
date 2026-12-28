@@ -1,0 +1,25 @@
+{
+  "noms": ["Overhead press", "Shoulder press", "Schulterdrücken", "ショルダープレス", "肩上推举"],
+  "anatomie": [
+    "Le deltoïde et le triceps poussent, le dentelé et le trapèze tournent l'omoplate, le tronc empêche de cambrer. [nous]",
+    "Debout, le ventre et les fessiers travaillent aussi pour tenir le corps droit. [nous]"
+  ],
+  "technique": [
+    "Les coudes sont un peu devant le corps, pas sur les côtés. [nous]",
+    "Serrer les fessiers avant de pousser. [nous]",
+    "En haut, les bras finissent près des oreilles. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos se cambre.", "corriger": "Alléger, un pied devant l'autre. [nous]" },
+    { "quoi": "Les poignets cassent en arrière.", "corriger": "Poing à la verticale du coude. [nous]" }
+  ],
+  "risques": [
+    "L'épaule, au-dessus de la tête. [nous]",
+    "Le bas du dos, si l'on cambre pour finir. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse bras levés : pousser devant soi, à la hauteur des yeux. [nous]",
+    "Hypertension : charge légère et souffle continu. [has-hta-2018] [nous]"
+  ],
+  "videos": ["yt-presse-pd"]
+}

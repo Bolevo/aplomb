@@ -1,0 +1,282 @@
+[
+{
+"sens": "inspire",
+"s": 1,
+"f": "inspire-1-1.mp3"
+},
+{
+"sens": "inspire",
+"s": 1,
+"f": "inspire-1-2.mp3"
+},
+{
+"sens": "inspire",
+"s": 1,
+"f": "inspire-1-3.mp3"
+},
+{
+"sens": "inspire",
+"s": 1,
+"f": "inspire-1-4.mp3"
+},
+{
+"sens": "inspire",
+"s": 1.5,
+"f": "inspire-1_5-1.mp3"
+},
+{
+"sens": "inspire",
+"s": 1.5,
+"f": "inspire-1_5-2.mp3"
+},
+{
+"sens": "inspire",
+"s": 1.5,
+"f": "inspire-1_5-3.mp3"
+},
+{
+"sens": "inspire",
+"s": 1.5,
+"f": "inspire-1_5-4.mp3"
+},
+{
+"sens": "inspire",
+"s": 2,
+"f": "inspire-2-1.mp3"
+},
+{
+"sens": "inspire",
+"s": 2,
+"f": "inspire-2-2.mp3"
+},
+{
+"sens": "inspire",
+"s": 2,
+"f": "inspire-2-3.mp3"
+},
+{
+"sens": "inspire",
+"s": 2,
+"f": "inspire-2-4.mp3"
+},
+{
+"sens": "inspire",
+"s": 3,
+"f": "inspire-3-1.mp3"
+},
+{
+"sens": "inspire",
+"s": 3,
+"f": "inspire-3-2.mp3"
+},
+{
+"sens": "inspire",
+"s": 3,
+"f": "inspire-3-3.mp3"
+},
+{
+"sens": "inspire",
+"s": 3,
+"f": "inspire-3-4.mp3"
+},
+{
+"sens": "inspire",
+"s": 4,
+"f": "inspire-4-1.mp3"
+},
+{
+"sens": "inspire",
+"s": 4,
+"f": "inspire-4-2.mp3"
+},
+{
+"sens": "inspire",
+"s": 4,
+"f": "inspire-4-3.mp3"
+},
+{
+"sens": "inspire",
+"s": 4,
+"f": "inspire-4-4.mp3"
+},
+{
+"sens": "inspire",
+"s": 5,
+"f": "inspire-5-1.mp3"
+},
+{
+"sens": "inspire",
+"s": 5,
+"f": "inspire-5-2.mp3"
+},
+{
+"sens": "inspire",
+"s": 5,
+"f": "inspire-5-3.mp3"
+},
+{
+"sens": "inspire",
+"s": 5,
+"f": "inspire-5-4.mp3"
+},
+{
+"sens": "inspire",
+"s": 6,
+"f": "inspire-6-1.mp3"
+},
+{
+"sens": "inspire",
+"s": 6,
+"f": "inspire-6-2.mp3"
+},
+{
+"sens": "inspire",
+"s": 6,
+"f": "inspire-6-3.mp3"
+},
+{
+"sens": "inspire",
+"s": 6,
+"f": "inspire-6-4.mp3"
+},
+{
+"sens": "expire",
+"s": 1,
+"f": "expire-1-1.mp3"
+},
+{
+"sens": "expire",
+"s": 1,
+"f": "expire-1-2.mp3"
+},
+{
+"sens": "expire",
+"s": 1,
+"f": "expire-1-3.mp3"
+},
+{
+"sens": "expire",
+"s": 1,
+"f": "expire-1-4.mp3"
+},
+{
+"sens": "expire",
+"s": 1.5,
+"f": "expire-1_5-1.mp3"
+},
+{
+"sens": "expire",
+"s": 1.5,
+"f": "expire-1_5-2.mp3"
+},
+{
+"sens": "expire",
+"s": 1.5,
+"f": "expire-1_5-3.mp3"
+},
+{
+"sens": "expire",
+"s": 1.5,
+"f": "expire-1_5-4.mp3"
+},
+{
+"sens": "expire",
+"s": 2,
+"f": "expire-2-1.mp3"
+},
+{
+"sens": "expire",
+"s": 2,
+"f": "expire-2-2.mp3"
+},
+{
+"sens": "expire",
+"s": 2,
+"f": "expire-2-3.mp3"
+},
+{
+"sens": "expire",
+"s": 2,
+"f": "expire-2-4.mp3"
+},
+{
+"sens": "expire",
+"s": 3,
+"f": "expire-3-1.mp3"
+},
+{
+"sens": "expire",
+"s": 3,
+"f": "expire-3-2.mp3"
+},
+{
+"sens": "expire",
+"s": 3,
+"f": "expire-3-3.mp3"
+},
+{
+"sens": "expire",
+"s": 3,
+"f": "expire-3-4.mp3"
+},
+{
+"sens": "expire",
+"s": 4,
+"f": "expire-4-1.mp3"
+},
+{
+"sens": "expire",
+"s": 4,
+"f": "expire-4-2.mp3"
+},
+{
+"sens": "expire",
+"s": 4,
+"f": "expire-4-3.mp3"
+},
+{
+"sens": "expire",
+"s": 4,
+"f": "expire-4-4.mp3"
+},
+{
+"sens": "expire",
+"s": 5,
+"f": "expire-5-1.mp3"
+},
+{
+"sens": "expire",
+"s": 5,
+"f": "expire-5-2.mp3"
+},
+{
+"sens": "expire",
+"s": 5,
+"f": "expire-5-3.mp3"
+},
+{
+"sens": "expire",
+"s": 5,
+"f": "expire-5-4.mp3"
+},
+{
+"sens": "expire",
+"s": 6,
+"f": "expire-6-1.mp3"
+},
+{
+"sens": "expire",
+"s": 6,
+"f": "expire-6-2.mp3"
+},
+{
+"sens": "expire",
+"s": 6,
+"f": "expire-6-3.mp3"
+},
+{
+"sens": "expire",
+"s": 6,
+"f": "expire-6-4.mp3"
+}
+]

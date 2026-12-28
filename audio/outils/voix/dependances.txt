@@ -1,0 +1,9 @@
+# voix.py, melange.py. Python 3.12, versions éprouvées le 28/12/2026.
+qwen-tts==0.1.1
+transformers==4.57.3
+torch==2.16.0
+faster-whisper==1.2.1
+pyloudnorm==0.2.0
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0

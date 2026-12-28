@@ -1,0 +1,26 @@
+{
+  "noms": ["Bird dog", "Quadruped arm and leg raise", "Vierfüßlerstand diagonal", "バードドッグ", "鸟狗式"],
+  "anatomie": [
+    "Le dos, les fessiers et le ventre gardent le tronc immobile pendant qu'un bras et une jambe s'allongent. [nous]",
+    "Lever une jambe seule charge peu les vertèbres et fait travailler doucement les muscles du dos ; ajouter le bras opposé augmente l'effort. Redresser le buste à plat ventre charge bien davantage. [callaghan-1998]",
+    "Le grand fessier de la jambe levée y travaille assez pour se renforcer. [ekstrom-2007]"
+  ],
+  "technique": [
+    "Les mains sont sous les épaules, les genoux sous les hanches. [aaos-dos]",
+    "Serrer le ventre, lever le bras, attendre l'équilibre, puis allonger la jambe. [aaos-dos]",
+    "Le dos reste plat, le regard au sol. [aaos-dos] [nous]",
+    "Les chirurgiens orthopédistes américains conseillent de tenir 15 secondes, cinq fois. L'app enchaîne des tenues bien plus courtes. [aaos-dos]"
+  ],
+  "erreurs": [
+    { "quoi": "La jambe monte et le dos se creuse.", "corriger": "Éloigner le talon, sans dépasser la hauteur du dos. [nous]" },
+    { "quoi": "Le bassin s'ouvre sur le côté.", "corriger": "Tourner les orteils vers le sol et lever moins haut. [nous]" }
+  ],
+  "risques": [
+    "Peu de charge sur le dos : c'est ce qui en fait un exercice de reprise courant. [callaghan-1998] [aaos-dos]"
+  ],
+  "prudence": [
+    "Genou qui supporte mal l'appui : un coussin dessous. [nous]",
+    "Équilibre difficile ou reprise après un mal de dos : la jambe seule. [callaghan-1998]"
+  ],
+  "videos": ["yt-oiseau-choosept", "yt-big3-mm"]
+}

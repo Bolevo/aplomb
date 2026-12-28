@@ -1,0 +1,28 @@
+{
+  "noms": ["Push-up", "Press-up", "Liegestütz", "腕立て伏せ", "俯卧撑"],
+  "anatomie": [
+    "Les pectoraux et les triceps repoussent le sol, l'avant de l'épaule les aide, le dentelé plaque les omoplates, et le tronc tient comme dans une planche. [nous]",
+    "La force que les bras repoussent est la plus grande pieds surélevés, la plus petite mains surélevées ou genoux au sol. [ebben-2011]",
+    "Mains serrées, les pectoraux et les triceps travaillent plus que mains écartées. [cogley-2005]",
+    "Des pompes de plus en plus difficiles, trois fois par semaine pendant quatre semaines, ont rendu plus fort au développé couché. Les muscles n'avaient pas épaissi, ce qui est attendu en si peu de temps. [kotarsky-2018] [nous]"
+  ],
+  "technique": [
+    "Le ventre, les fessiers et les cuisses se serrent avant de descendre : le corps ne plie nulle part. [ace-pompe]",
+    "La poitrine descend jusqu'à toucher presque le sol. [ace-pompe]",
+    "Les coudes : à 45° du buste environ dans l'app, un réglage courant chez les coachs. D'autres les laissent s'ouvrir. [nous] [ace-pompe]",
+    "On inspire en descendant, on souffle en poussant. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin s'affaisse.", "corriger": "Serrer le ventre et les fessiers ; dès que la ligne se perd, poser les genoux. [nous]" },
+    { "quoi": "La tête plonge avant la poitrine.", "corriger": "Regarder le sol un peu en avant des mains. [nous]" },
+    { "quoi": "On ne descend qu'à moitié.", "corriger": "Choisir une version plus facile, mains surélevées ou genoux au sol, et descendre jusqu'en bas. [ebben-2011] [nous]" }
+  ],
+  "risques": [
+    "L'épaule, surtout coudes en croix et mains très écartées. [nous]",
+    "Le bas du dos, quand le bassin descend avant la poitrine. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse : mains sur une table ou un mur, coudes près du corps, et ne descendre que jusqu'où elle reste calme. [nous]"
+  ],
+  "videos": ["yt-pompe-e3"]
+}

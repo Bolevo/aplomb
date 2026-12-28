@@ -1,0 +1,118 @@
+{
+  "tous": [
+    {
+      "quoi": "Arrêter et consulter",
+      "texte": "Douleur dans la poitrine, essoufflement anormal, palpitations ou malaise, pendant l'effort ou juste après : à signaler à un médecin, quel que soit l'âge ou l'entraînement. [has-guide-2022]"
+    },
+    {
+      "quoi": "Avant de commencer",
+      "texte": "Une personne inactive commence doucement et augmente par paliers. Un questionnaire d'aptitude, le Q-AAP+, aide à savoir s'il faut d'abord un avis médical. [has-guide-2022]"
+    },
+    {
+      "quoi": "Échauffement",
+      "texte": "La Haute Autorité de santé demande au moins 5 à 10 minutes d'activité progressive avant l'effort. [has-guide-2022] Celui d'une séance de 15 minutes de l'app est plus court, |echauffement| selon le niveau, et l'effort monte ensuite par étapes : marcher ou s'échauffer quelques minutes avant est une bonne idée. [nous]"
+    },
+    {
+      "quoi": "Fièvre",
+      "texte": "Pas d'effort intense avec de la fièvre, ni dans les huit jours qui suivent un épisode grippal. [has-guide-2022]"
+    },
+    {
+      "quoi": "Douleur",
+      "texte": "Dans les douleurs chroniques des muscles et des articulations, avoir un peu mal pendant l'exercice n'empêche pas de progresser. [smith-2017] Une douleur vive, nouvelle, ou qui augmente d'une série à l'autre demande d'arrêter le geste. [nous]"
+    },
+    {
+      "quoi": "Souffle",
+      "texte": "Bloquer sa respiration pendant l'effort fait monter davantage la tension, même dans un squat sans charge. Chez des femmes jeunes et en bonne santé, cette hausse est restée sans danger. [hummelmann-2026] [linsenbardt-1992]"
+    },
+    {
+      "quoi": "Hypertension",
+      "texte": "Un effort léger n'est jamais contre-indiqué, un renforcement modéré non plus. À partir de 180/110 mmHg au repos, voir son médecin avant de commencer ou de poursuivre un effort modéré ou intense. Quand l'hypertension n'est pas équilibrée et donne des symptômes, surtout à l'effort, la contre-indication est relative à partir de 180/105 mmHg et absolue à partir de 200/115, le temps de la traiter. [has-hta-2018]"
+    },
+    {
+      "quoi": "Grossesse",
+      "texte": "Le renforcement modéré est recommandé ; en cas de maladie ou de complication, un avis médical vient d'abord. S'échauffer 10 à 15 minutes. Éviter les longues tenues, le souffle bloqué, les exercices où l'on peut perdre l'équilibre et, à partir de la 24e semaine d'aménorrhée, la position allongée sur le dos. Arrêter et consulter en cas de saignement, de perte de liquide, de contractions régulières et douloureuses, de douleur dans la poitrine, d'essoufflement qui ne cède pas au repos, de vertige, de malaise, de maux de tête, de faiblesse musculaire, ou de mollet douloureux ou gonflé. [has-grossesse-2022]"
+    },
+    {
+      "quoi": "Après un accouchement",
+      "texte": "Reprise progressive après avis médical : le plus souvent 4 à 6 semaines après un accouchement par voie basse, 8 à 10 après une césarienne. Les sauts attendent la fin de la rééducation du périnée. [has-grossesse-2022]"
+    },
+    {
+      "quoi": "Ostéoporose",
+      "texte": "Renforcement et équilibre sont conseillés. Éviter les flexions du dos poussées, répétées ou chargées, comme les enroulements et les relevés de buste. Après une fracture vertébrale, demander conseil à un kinésithérapeute. [brooke-wavell-2022]"
+    },
+    {
+      "quoi": "Opération ou blessure récente",
+      "texte": "Attendre l'accord de l'équipe qui suit la personne. [nous]"
+    }
+  ],
+  "zones": {
+    "poignets": "Main à plat au sol, le poignet est en extension complète et ses ligaments sont sollicités. Un poignet sensible préfère rester droit : sur les poings, sur des poignées, ou sur les avant-bras. [polovinets-2018] Une douleur sur le dos du poignet qui revient à chaque appui mérite une consultation : chez des patients d'un service spécialisé, l'IRM en a montré la cause huit fois sur dix, le plus souvent un petit kyste. [nance-2017]",
+    "genoux": "Arthrose du genou : l'exercice fait partie du premier traitement. Il s'arrête pendant une poussée, quand le genou gonfle, chauffe ou réveille la nuit, ce qui demande une consultation ; il reprend dès qu'elle est passée, même s'il reste des douleurs. [has-arthrose-2022] [oarsi-2019]",
+    "epaules": "Épaule douloureuse : une rééducation active, faite d'exercices, est recommandée. [lafrance-2022] Réduire l'amplitude pour rester sous la douleur, surtout bras au-dessus de la tête. [nous]",
+    "lombaires": "Mal de dos ordinaire : bouger est le principal traitement. Pendant une crise aiguë ou une sciatique, suspendre l'exercice le moins longtemps possible et garder l'activité que l'on tolère. [has-lombalgie-2024] Consulter en urgence si une jambe perd de la force, si la région entre les cuisses s'engourdit ou fourmille, ou si l'on ne contrôle plus sa vessie ou ses intestins. [has-lombalgie-2019]",
+    "nuque": "Nuque douloureuse : garder la tête posée, ou la porter dans les mains sans tirer, et raccourcir la série. [nous]",
+    "impact": "Après une fracture due à l'ostéoporose, rester à l'intensité de la marche rapide. [brooke-wavell-2022] Les fuites urinaires sont plus fréquentes chez les femmes qui pratiquent des sports à impact. [lourenco-2018] La version sans saut les évite mieux, et une rééducation du périnée aide : en parler à un médecin ou à une sage-femme. [nous]",
+    "tete-en-bas": "Tête en bas, la pression dans l'œil monte vite : de 17 à près de 30 mmHg en deux minutes de chien tête en bas, avec ou sans glaucome, puis elle retombe en deux minutes. [jasien-2015] Avec un glaucome, une rétine fragile ou une hypertension mal équilibrée, demander un avis et préférer une version où la tête reste plus haut que le cœur. [nous] Se pencher en avant est aussi l'un des gestes qui déclenchent le vertige positionnel, comme se retourner couché ou basculer la tête en arrière. [msd-vertige] Le service de santé britannique conseille alors de s'accroupir plutôt que de se pencher. [nhs-vertige] Des vertiges nouveaux, ou qui reviennent, demandent un avis médical. [nous]",
+    "equilibre": "Risque de chute : se placer près d'un mur ou d'une chaise solide, une main prête à s'y tenir. [nhs-equilibre]"
+  },
+  "groupes": [
+    {
+      "quoi": "Dos enroulé",
+      "ex": [
+        "enroulement-debout",
+        "marche-mains",
+        "elephant",
+        "pince-assise",
+        "cent-genoux",
+        "cent",
+        "demi-enroulement",
+        "enroulement-complet",
+        "equilibre-v",
+        "criss-cross",
+        "jambe-simple",
+        "ciseaux",
+        "double-jambe",
+        "releve-bassin",
+        "bateau-creux"
+      ],
+      "texte": "Ostéoporose : à modifier ou à remplacer, car des fractures de vertèbres ont été décrites après des flexions du dos poussées, répétées ou chargées. [brooke-wavell-2022] La planche et l'oiseau-chien font travailler les abdominaux, dos droit. [nous]"
+    },
+    {
+      "quoi": "Relevés de buste",
+      "ex": [
+        "cent-genoux",
+        "cent",
+        "demi-enroulement",
+        "enroulement-complet",
+        "equilibre-v",
+        "criss-cross",
+        "jambe-simple",
+        "ciseaux",
+        "double-jambe",
+        "bateau-creux"
+      ],
+      "texte": "Ventre écarté après une grossesse (diastasis) : dans un essai mené de 6 à 12 mois après l'accouchement, douze semaines de relevés de buste n'ont ni aggravé ni réduit l'écart, et ont renforcé les abdominaux. [gluppe-2023] Plus tôt, ou si le ventre bombe pendant l'effort, prendre l'avis d'une sage-femme ou d'un kinésithérapeute. [nous]"
+    },
+    {
+      "quoi": "Étirements : ce que l'on en sait",
+      "famille": "souplesse",
+      "partie": "anatomie",
+      "texte": "Tous les étirements : s'étirer assouplit, mais ne corrige pas la posture, ne protège pas de toutes les blessures et n'accélère pas la récupération. [warneke-2025] Au-delà de dix minutes par semaine, on ne gagne rien de plus. [ingram-2025] Se renforcer avec des poids assouplit autant ; avec le seul poids du corps, ce n'est pas démontré. [alizadeh-2023] Un effet sur la souplesse des artères est possible, et reste à confirmer. [logan-2026] [warneke-2025]"
+    },
+    {
+      "quoi": "Étirements : jusqu'où",
+      "famille": "souplesse",
+      "texte": "S'arrêter à une tension nette, avant la douleur : étirer plus fort n'assouplit pas davantage. [ingram-2025] Sans à-coup, et en respirant. [nous]"
+    },
+    {
+      "quoi": "Sur le ventre",
+      "position": "ventre",
+      "texte": "Grossesse : dès que le ventre gêne, choisir un exercice à quatre pattes ou debout. [nous]"
+    },
+    {
+      "quoi": "Sur le dos",
+      "position": "dos",
+      "texte": "Grossesse : position à éviter à partir de la 24e semaine d'aménorrhée ; choisir un exercice sur le côté ou debout. [has-grossesse-2022]"
+    }
+  ]
+}

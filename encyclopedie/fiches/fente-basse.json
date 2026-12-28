@@ -1,0 +1,27 @@
+{
+  "noms": ["Étirement du psoas", "Kneeling hip flexor stretch", "Low lunge", "Anjaneyasana", "Hüftbeuger-Dehnung"],
+  "anatomie": [
+    "La hanche arrière s'ouvre : le psoas-iliaque s'étire, et avec lui le droit fémoral, la partie du quadriceps qui passe devant la hanche. [nous]",
+    "Étirée cinq minutes par jour, une hanche raide gagne environ 6° en six semaines ; sans étirement, 2 à 3°. [ehresman-2025]",
+    "Étirer l'avant de la hanche jusqu'à deux minutes ne fait pas perdre de force pour l'effort qui suit. [konrad-2021]"
+  ],
+  "technique": [
+    "Le bassin reste rentré et le ventre ferme pendant qu'on avance. Serrer le fessier de la jambe arrière accentue l'étirement. [ace-psoas]",
+    "Lever le bras du côté du genou posé et s'incliner un peu de l'autre côté étire davantage. [ace-psoas]",
+    "Le conseil des coachs : 30 à 45 secondes, deux à cinq fois par côté. [ace-psoas]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bas du dos se creuse et l'étirement disparaît.", "corriger": "Reculer, rentrer le bassin, puis avancer sans perdre ce placement. [ace-psoas]" },
+    { "quoi": "Le genou avant part vers l'intérieur.", "corriger": "Le garder au-dessus du pied. [nous]" }
+  ],
+  "risques": [
+    "Le genou posé : l'appui peut être douloureux sur un sol dur. Un coussin ou une serviette pliée le soulage. [ace-psoas]",
+    "Le bas du dos, si l'on cambre pour aller plus loin. [ace-psoas]"
+  ],
+  "prudence": [
+    "Prothèse de hanche : selon l'opération, ouvrir la hanche vers l'arrière peut être déconseillé. Demander à l'équipe qui a opéré. [nous]",
+    "Genou qui ne supporte pas d'être posé : s'étirer debout, en grande fente, jambe arrière tendue. [nous]",
+    "Pincement à l'aine de la jambe avant : avancer le pied ou descendre moins. [nous]"
+  ],
+  "videos": ["yt-psoas-hss"]
+}

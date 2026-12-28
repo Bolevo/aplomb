@@ -1,0 +1,16 @@
+{
+  "noms": ["Knee push-up", "Modified push-up", "膝つき腕立て伏せ"],
+  "comme": "pompe",
+  "anatomie": [
+    "Les bras repoussent nettement moins que dans la pompe ordinaire. [ebben-2011] La charge augmente en descendant, et plus encore sur les genoux que sur les pieds. [suprak-2011]"
+  ],
+  "technique": [
+    "L'appui se prend au-dessus de la rotule, sur le bas de la cuisse, un tapis plié dessous. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les fesses restent en arrière.", "corriger": "Avancer le bassin jusqu'à une ligne droite des épaules aux genoux. [nous]" }
+  ],
+  "risques": [],
+  "prudence": [],
+  "videos": ["yt-pompe-genoux"]
+}

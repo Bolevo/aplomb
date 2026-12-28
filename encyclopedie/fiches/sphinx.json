@@ -1,0 +1,22 @@
+{
+  "noms": ["Sphinx pose", "Salamba bhujangasana", "スフィンクスのポーズ", "人面狮身式"],
+  "anatomie": [
+    "Les avant-bras portent le buste : le dos se cambre sans forcer, le ventre s'étire. [nous]",
+    "Les kinés s'en servent souvent pour les maux de dos soulagés par l'extension. Si cela marche, ce n'est pas en déplaçant l'eau du disque : l'IRM ne montre presque rien. [abdollah-2018] [nous]"
+  ],
+  "technique": [
+    "Tirer la poitrine vers l'avant, comme pour glisser entre les bras. [nous]",
+    "Les fessiers restent souples. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les épaules s'affaissent.", "corriger": "Repousser le sol des avant-bras. [nous]" },
+    { "quoi": "Le bas du dos pince.", "corriger": "Avancer les coudes. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, si l'on y reste malgré un pincement. [nous]"
+  ],
+  "prudence": [
+    "Canal lombaire étroit, ou dos soulagé en se penchant : préférer la posture de l'enfant. [nous]"
+  ],
+  "videos": []
+}

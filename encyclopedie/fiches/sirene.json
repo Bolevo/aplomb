@@ -1,0 +1,23 @@
+{
+  "noms": ["Mermaid", "Seated side bend", "Meerjungfrau", "マーメイド"],
+  "anatomie": [
+    "Tout un côté s'allonge, de la hanche à la main : les obliques, le grand dorsal et les muscles entre les côtes. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Les deux fesses restent au sol. [nous]",
+    "Grandir, puis s'incliner ; le souffle ouvre les côtes. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On s'écrase sur la main d'appui.", "corriger": "Plier le coude et éloigner l'épaule de l'oreille. [nous]" },
+    { "quoi": "Le buste tourne vers le sol.", "corriger": "Garder la poitrine de face. [nous]" }
+  ],
+  "risques": [
+    "Très peu de charge. [nous]"
+  ],
+  "prudence": [
+    "Assis en tailleur difficile : sur une chaise. [nous]",
+    "Épaule douloureuse bras levé : main sur la hanche. [nous]"
+  ],
+  "videos": ["yt-sirene-howcast"]
+}

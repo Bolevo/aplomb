@@ -1,0 +1,19 @@
+{
+  "noms": ["Jab-cross-duck"],
+  "comme": "directs",
+  "anatomie": [
+    "Chaque esquive est un petit squat : les cuisses s'ajoutent aux épaules, et le souffle monte. [nous]"
+  ],
+  "technique": [
+    "Descendre avec les genoux, buste droit, regard devant soi. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On se penche au lieu de descendre.", "corriger": "Garder les poings au menton et plier les genoux. [nous]" }
+  ],
+  "risques": [],
+  "prudence": [
+    "Genou sensible : petite esquive. [nous]",
+    "Vertiges : garder les directs seuls. [nous]"
+  ],
+  "videos": ["yt-esquive-howcast"]
+}

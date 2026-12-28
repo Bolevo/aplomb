@@ -1,0 +1,21 @@
+{
+  "noms": ["Pelvic tilt", "Beckenkippen", "骨盤傾斜", "骨盆倾斜"],
+  "anatomie": [
+    "Le grand droit et les obliques enroulent le bassin ; le bas du dos s'aplatit au sol. [nous]",
+    "L'effort est faible. On y apprend à sentir et à placer son bassin, ce que demandent tous les abdominaux. [nous]"
+  ],
+  "technique": [
+    "Tenir jusqu'à cinq secondes dos plaqué, puis relâcher. [arthrite-dos]",
+    "Les fessiers et les pieds restent détendus : c'est le ventre qui travaille. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les fesses se décollent.", "corriger": "Penser à rapprocher le pubis du nombril, sans pousser dans les pieds. [nous]" }
+  ],
+  "risques": [
+    "Aucune charge : c'est souvent le premier exercice repris après un mal de dos. [arthrite-dos] [nous]"
+  ],
+  "prudence": [
+    "Grossesse avancée : à quatre pattes ou debout contre un mur. [nous]"
+  ],
+  "videos": ["yt-bascule-hinge"]
+}

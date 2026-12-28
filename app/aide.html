@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#23706f" />
+    <meta name="description" content="Aplomb, mode d’emploi : la séance, les réglages, le son, l’installation, vos données, signaler ou proposer, licences." />
+    <link rel="icon" href="./icone.svg" type="image/svg+xml" />
+    <title>Aplomb, mode d’emploi</title>
+    <link rel="stylesheet" href="./src/themes.css" />
+    <link rel="stylesheet" href="./src/aide/aide.css" />
+    <script type="module" src="./src/retour.ts"></script>
+    <script type="module" src="./src/aide/aide.ts"></script>
+  </head>
+  <body>
+    <p class="retour"><a href="./"><img src="./icone.svg" alt="" /><span class="installee">Retour à l’app</span><span class="ailleurs">Ouvrir Aplomb</span></a></p>
+    <header>
+      <div class="tete">
+        <h1>Aplomb, mode d’emploi</h1>
+        <p>Une séance d’exercices est prête chaque jour. Touchez le soleil pour la commencer, et suivez Nanou, le personnage.</p>
+      </div>
+    </header>
+    <nav aria-label="Sommaire">
+      <a href="#seance">La séance</a>
+      <a href="#pause">En pause</a>
+      <a href="#changer">Personnaliser</a>
+      <a href="#exercices">Les exercices</a>
+      <a href="#quitter">Quitter, reprendre</a>
+      <a href="#son">Le son</a>
+      <a href="#profil">Votre profil</a>
+      <a href="#progresser">Progresser</a>
+      <a href="#installer">Installer</a>
+      <a href="#donnees">Vos données</a>
+      <a href="#proposer">Signaler, proposer</a>
+      <a href="#apropos">À propos</a>
+    </nav>
+    <main>
+      <div class="vues">
+        <figure>
+          <img src="./src/aide/img/accueil.webp" width="576" height="1170" alt="L’écran d’accueil : le personnage assis, le soleil jaune, la durée et le type de la séance." />
+          <figcaption>Le soleil lance la séance.</figcaption>
+        </figure>
+        <figure>
+          <img src="./src/aide/img/seance.webp" width="576" height="1170" alt="En séance : le compte à rebours, le nom de l’exercice, le personnage qui le fait." />
+          <figcaption>Le soleil, ou les mots du bas, met en pause.</figcaption>
+        </figure>
+        <figure>
+          <img src="./src/aide/img/pause.webp" width="576" height="1170" alt="En pause : l’exercice expliqué, plus facile ou plus dur, passer, changer la durée, puis les boutons Reprendre et Quitter la séance." />
+          <figcaption>En pause : comprendre, changer, reprendre ou quitter.</figcaption>
+        </figure>
+        <figure>
+          <img src="./src/aide/img/liste.webp" width="576" height="1170" alt="La séance ouverte : durée, type de séance, accessoires et liste des exercices." />
+          <figcaption>« Personnaliser » ouvre toute la séance.</figcaption>
+        </figure>
+        <figure>
+          <img src="./src/aide/img/exercices.webp" width="576" height="1170" alt="Les exercices : Nanou montre celui qui est choisi, au-dessus de ses explications, de ses variantes et du bouton Lancer." />
+          <figcaption>Le livre ouvre tous les exercices.</figcaption>
+        </figure>
+      </div>
+      <section id="seance">
+        <h2>La séance</h2>
+        <p>Quand vous touchez le soleil, il monte et devient le compte à rebours.</p>
+        <dl class="soleils">
+          <div>
+            <dt><i class="s creux">5</i></dt>
+            <dd><b>Cercle vide</b> : la mise en place. Nanou montre la position, la voix la décrit. Trois notes annoncent le départ.</dd>
+          </div>
+          <div>
+            <dt><i class="s">32</i></dt>
+            <dd><b>Cercle plein</b> : l’effort. Le nombre est le temps qui reste, en secondes. Cinq notes comptent les cinq dernières.</dd>
+          </div>
+          <div>
+            <dt><i class="s halo"></i></dt>
+            <dd><b>Le halo</b> donne la respiration : il grandit à l’inspiration, se resserre à l’expiration.</dd>
+          </div>
+        </dl>
+        <p>La bande du bas montre l’avancée de la séance : un morceau par exercice, dans la couleur de ce qu’il travaille. Glissez un doigt sur l’image pour voir Nanou sous un autre angle.</p>
+      </section>
+
+      <section id="pause">
+        <h2>En pause</h2>
+        <p><b>Touchez le soleil, ou les mots du bas.</b> La fiche de l’exercice s’ouvre : comment le faire, à quoi il sert, ce qu’il faut éviter.</p>
+        <ul>
+          <li><b>Plus facile</b> et <b>Plus dur</b> gardent le mouvement et changent sa version ou sa durée, écrite sur le bouton. L’app s’en souvient les fois suivantes.</li>
+          <li><b>Autre exercice</b> le remplace par un autre du même genre.</li>
+          <li><b>Passer</b> va à l’exercice suivant ; la flèche à gauche revient au précédent.</li>
+          <li><b>−</b> et <b>+</b> raccourcissent ou allongent de cinq minutes la suite de la séance.</li>
+          <li><b>Annuler les changements</b> remet la séance comme elle était avant la pause.</li>
+          <li><b>Reprendre</b> continue avec ce que la fiche montre, après cinq secondes pour vous replacer. Tirer la fiche vers le bas, ou le bouton Retour du téléphone, fait de même.</li>
+          <li><b>Quitter la séance</b> l’arrête là. Vous choisissez si elle compte comme séance du jour.</li>
+        </ul>
+        <p class="clavier">Au clavier : <kbd>Espace</kbd> pause et reprise, <kbd>F</kbd> plein écran, <kbd>Échap</kbd> pause, puis reprise. Au clavier ou à la télécommande : pendant l’exercice, <kbd>←</kbd> <kbd>→</kbd> passent au précédent ou au suivant ; partout ailleurs, les flèches vont d’un bouton à l’autre et <kbd>Entrée</kbd> choisit.</p>
+      </section>
+
+      <section id="changer">
+        <h2>Personnaliser une séance</h2>
+        <p>« Personnaliser », en bas de l’accueil, ouvre la séance du jour. <b>Ce que vous y changez ne vaut que pour cette séance</b> : la suivante reprend votre profil. Pour un changement durable, passez par « Mon profil », dans les réglages.</p>
+        <ul>
+          <li><b>Les minutes</b> : de 5 à 40.</li>
+          <li><b>Le type de séance</b> : tout le corps, une partie, du cardio, de la souplesse, du calme.</li>
+          <li><b>Les accessoires</b> : cochez ceux que vous avez sous la main. Ceux de votre profil le sont déjà.</li>
+          <li><b>Les exercices</b> : touchez-en un pour le rendre plus facile ou plus dur, le remplacer ou le retirer.</li>
+        </ul>
+        <p>« Revenir à la séance prévue » annule tous ces changements.</p>
+        <p>Un accessoire ajoute des exercices au choix ou en durcit certains ; il ne change pas le type de séance. Sans aucun, un tapis suffit. Pendant la séance, la voix et l’écran disent ce qu’il faut prendre, garder ou poser.</p>
+        <p>Une fois la séance finie, une autre est prête, qui tient compte de la première.</p>
+      </section>
+
+      <section id="exercices">
+        <h2>Tous les exercices</h2>
+        <p>Le livre, en haut de l’accueil, ouvre la liste de tous les exercices, rangés par genre, puis par groupe. Touchez-en un : Nanou le montre, avec ses explications.</p>
+        <ul>
+          <li><b>Du plus facile au plus dur</b> : les variantes du même mouvement.</li>
+          <li><b>Accessoires</b> : avec ou sans, quand l’exercice le permet.</li>
+          <li><b>Lancer</b> le fait faire une fois, seul, avec la voix et le tempo d’une séance. Rien n’en est gardé : ni dans le calendrier, ni dans vos progrès.</li>
+          <li><b>Souvent, Normal, Jamais</b> règle ce qui revient dans vos séances, pour un genre entier, un groupe ou un seul exercice. « Variable » : ses exercices n’ont pas tous le même réglage.</li>
+        </ul>
+        <p>L’<a href="./encyclopedie.html">encyclopédie</a> détaille chaque exercice : muscles, technique, précautions, sources. Elle se lit en ligne.</p>
+      </section>
+
+      <section id="quitter">
+        <h2>Quitter, reprendre</h2>
+        <p>Fermer l’app pendant une séance n’en perd rien. Rouverte le même jour, elle est en pause au même endroit. Le lendemain, une nouvelle séance est prête, et celle de la veille est rangée dans le calendrier.</p>
+        <p>Un jour sans séance ne décale rien. Après dix jours d’arrêt, les exercices reprennent un peu plus doucement.</p>
+      </section>
+
+      <section id="son">
+        <h2>Le son</h2>
+        <p>La voix, le tempo et la musique ont chacun leur volume, dans les réglages. Pendant la séance, le haut-parleur en haut à droite les ouvre sans rien arrêter. La voix en dit moins à mesure que vous connaissez un exercice ; ses phrases restent écrites à l’écran, même quand elle est coupée.</p>
+        <ul>
+          <li><b>La musique</b> change d’ambiance chaque jour, ou reste sur Source, Temple ou Rivage. Elle suit le tempo des mouvements, un temps par seconde.</li>
+          <li><b>Respiration</b> : pendant l’effort, la voix inspire et expire tout bas, au rythme du mouvement.</li>
+          <li><b>Souffle grave</b> : un bruit très bas et régulier, sous la musique.</li>
+          <li><b>Battements</b> : deux notes graves presque pareilles, une par oreille. Au casque, elles semblent onduler ; sur une enceinte, on entend une note qui tremble un peu. Les études sur leur effet apaisant ne sont pas concluantes.</li>
+        </ul>
+        <p>L’écran éteint, la séance continue au son. La notification du téléphone et le bouton du casque la mettent en pause.</p>
+      </section>
+
+      <section id="profil">
+        <h2>Votre profil</h2>
+        <p>Demandé à la première ouverture, il se change dans les réglages, « Mon profil ». Il vaut pour toutes les séances à venir ; celles déjà faites restent.</p>
+        <ul>
+          <li><b>Où en êtes-vous ?</b> Le niveau de départ, et jusqu’où l’app va d’elle-même.</li>
+          <li><b>Ce que vous voulez faire</b> : la routine, le genre de séance préparé chaque jour.</li>
+          <li><b>Minutes par jour</b> et <b>Vous avez</b> : la durée et les accessoires habituels.</li>
+          <li><b>À ménager</b> : les séances évitent les exercices qui sollicitent les zones cochées, les sauts, ou ceux où la tête passe plus bas que le cœur.</li>
+        </ul>
+        <p>« Complet avec cardio » travaille tout le corps, avec un exercice de cardio à l’échauffement et au moins un ensuite : une à deux minutes sur quinze. « Complet sans cardio » est la même séance, sans cardio ni saut.</p>
+      </section>
+
+      <section id="progresser">
+        <h2>Progresser</h2>
+        <p>L’app augmente la difficulté d’après ce que vous avez fait, sans dépasser ce qui convient à votre niveau. À la fin d’une séance, vous pouvez dire si elle était trop facile, juste ou trop dure : la suite en tient compte. « Plus dur », « Trop facile » et, dans la liste des exercices, « Souvent » vont au-delà du niveau.</p>
+        <p>Chaque séance met l’accent sur un thème, choisi d’après les précédentes. Il est écrit dans « Personnaliser » et dans le calendrier, et garde partout la même couleur :</p>
+        <ul class="themes">
+          <li><i class="point" data-theme="force"></i>Force et callisthénie</li>
+          <li><i class="point" data-theme="jambes"></i>Jambes et fessiers</li>
+          <li><i class="point" data-theme="haut"></i>Haut du corps</li>
+          <li><i class="point" data-theme="abdos"></i>Abdos</li>
+          <li><i class="point" data-theme="pilates"></i>Pilates</li>
+          <li><i class="point" data-theme="cardio"></i>Cardio</li>
+          <li><i class="point" data-theme="mobilite"></i>Mobilité et souplesse</li>
+        </ul>
+        <p>En haut à gauche, votre semaine : un jour fait prend la couleur de son thème, aujourd’hui est entouré. Touchez-la pour ouvrir le calendrier : ce que chaque séance a travaillé, ce qui est prévu ensuite, les exercices qui ont avancé. La plante s’étoffe avec les séances des trente derniers jours.</p>
+        <p class="attention">Arrêtez un exercice qui provoque une douleur vive, dans une articulation ou dans le dos. Les séances ne sont pas prévues pour une grossesse. Après une blessure, une opération ou un accouchement, ou avec une hypertension non soignée, demandez d’abord l’avis d’un médecin ou d’un kinésithérapeute. En cas de glaucome, d’hypertension ou de vertiges, « Sans tête en bas », dans « À ménager », écarte les positions déconseillées.</p>
+      </section>
+
+      <section id="installer">
+        <h2>Installer</h2>
+        <dl class="appareils">
+          <div><dt>Android</dt><dd>Dans Chrome, menu ⋮, puis « Ajouter à l’écran d’accueil » et « Installer ».</dd></div>
+          <div><dt>iPhone, iPad</dt><dd>Dans Safari, bouton Partager, puis « Sur l’écran d’accueil ». L’app installée ne reprend pas les séances faites dans Safari, et Safari peut effacer celles-ci après sept jours sans visite : mieux vaut l’installer dès le début.</dd></div>
+          <div><dt>Ordinateur</dt><dd>Dans Chrome ou Edge, l’icône d’installation à droite de l’adresse.</dd></div>
+          <div><dt>Télévision</dt><dd>Ouvrez l’adresse dans Chrome, puis le plein écran, en haut à droite. Ou diffusez l’écran du téléphone.</dd></div>
+        </dl>
+        <p>Après quelques minutes ouverte en Wi-Fi, l’app marche sans connexion. Les mises à jour se font toutes seules, à l’ouverture, jamais pendant une séance. La version est écrite tout en bas des réglages.</p>
+      </section>
+
+      <section id="donnees">
+        <h2>Vos données</h2>
+        <p>Ni compte, ni publicité, ni mesure d’audience. Vos réglages et vos séances restent sur votre appareil. L’app et ses sons se téléchargent depuis GitHub Pages, qui voit l’adresse IP de l’appareil, comme tout hébergeur ; aucun autre site n’est contacté.</p>
+        <ul>
+          <li><b>Exporter</b>, dans les réglages, enregistre vos réglages et vos séances dans un fichier. <b>Importer</b>, sur un autre appareil, y ajoute ces séances, sans doublon, et reprend ces réglages.</li>
+          <li><b>Réinitialiser</b> propose deux choix : revenir aux réglages du départ en gardant vos séances, ou tout effacer. Tout effacer est définitif, sauf si vous avez exporté avant.</li>
+          <li>Effacer les données du site dans le navigateur efface aussi vos séances.</li>
+        </ul>
+      </section>
+
+      <section id="proposer">
+        <h2>Signaler, proposer</h2>
+        <p>Un défaut, un exercice à corriger ou à ajouter, une fonction, une question : votre IA (Claude, ChatGPT ou une autre) peut s’en charger. Copiez ce texte, collez-le-lui, et ajoutez votre demande à la fin, avec vos mots.</p>
+        <div class="prompt">
+          <p id="demande">Lis https://raw.githubusercontent.com/|depot|/main/docs/IA.md et suis ce guide. Il concerne Aplomb, une app de séances d’exercices. Voici ma demande : </p>
+          <button type="button" data-copier="demande">Copier</button>
+        </div>
+        <p>Selon la demande, elle vous répond, prépare un signalement que vous n’avez plus qu’à envoyer, ou fait le changement et le propose. Une proposition est relue avant d’entrer dans l’app.</p>
+        <table class="table">
+          <thead>
+            <tr><th scope="col">Pour</th><th scope="col">Quelle IA</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Une question, un signalement</th><td>Toute IA qui sait lire une page web</td></tr>
+            <tr><th scope="row">Corriger, ajouter un exercice ou une fonction</th><td>Une IA qui exécute du code, avec son modèle le plus puissant (Opus ou Fable chez Claude, Sol ou Astra chez ChatGPT) et un effort de réflexion élevé</td></tr>
+          </tbody>
+        </table>
+        <p class="clavier">Noms de décembre 2026 : ils changent souvent.</p>
+        <p><b>Sans IA</b>, écrivez sur <a href="https://github.com/|depot|/issues">GitHub</a> (il faut un compte, gratuit, et ce qu’on y écrit est public) ou à <a href="mailto:bolevo.contact@gmail.com">bolevo.contact@gmail.com</a>. Pour un défaut : ce qui s’est passé, l’appareil, la version, tout en bas des réglages, et une capture d’écran.</p>
+
+        <h3 id="reprendre">Faire votre propre version</h3>
+        <p>Le code est public et libre : vous pouvez publier votre Aplomb à vous et le changer comme vous voulez. Il faut un compte GitHub et une IA qui travaille dans un dossier, comme Claude Code ou Codex, avec son modèle le plus puissant et un effort élevé. Elle installe le reste : Git et Node ; Python pour refaire la voix ou le personnage.</p>
+        <div class="prompt">
+          <p id="version">Lis https://raw.githubusercontent.com/|depot|/main/docs/IA.md et suis la partie « Reprendre l’app de son côté ». Aide-moi à publier ma propre version d’Aplomb depuis mon compte GitHub, puis à la changer. Ce que je veux changer : </p>
+          <button type="button" data-copier="version">Copier</button>
+        </div>
+      </section>
+
+      <section id="apropos">
+        <h2>À propos</h2>
+        <p>Aplomb a été créé par Alexis Michenaud-Rague. Il a été développé avec Claude, l’intelligence artificielle d’Anthropic, et ses agents : ils ont écrit le code, les exercices et leur documentation, modelé et animé Nanou, composé la musique, produit la voix et mené les essais. L’app elle-même ne fait appel à aucune intelligence artificielle : tout se passe sur votre appareil.</p>
+        <p>Aplomb est gratuit et sans but commercial. Tout est public, sous licence MIT : <a href="https://github.com/|depot|">github.com/|depot|</a>.</p>
+        <h3>Comment c’est fait</h3>
+        <p>Une page web qui s’installe, sans serveur, en quatre parties qui évoluent séparément. <b>Les exercices</b> sont des fiches ; des règles fixes en composent les séances, d’après vos choix et vos séances passées. <b>Nanou</b> est un modèle 3D dont chaque mouvement est décrit par quelques poses ; l’app calcule le reste, passages d’un exercice à l’autre compris. <b>Le son</b> est enregistré d’avance ; la voix est une voix de synthèse, qui n’imite personne. <b>L’app</b> tient l’horloge, l’écran et vos données.</p>
+        <p>Les exercices s’appuient sur la pratique des coachs et sur la recherche, citées dans l’<a href="./encyclopedie.html">encyclopédie</a>. Aucun professionnel de santé ou du sport ne les a encore relus.</p>
+        <h3>Bibliothèques et licences</h3>
+        <p>Des fichiers livrés avec l’app et utilisés sur votre appareil, pas des services en ligne :</p>
+        <table class="table">
+          <thead>
+            <tr><th scope="col">Bibliothèque ou fichier</th><th scope="col">Sert à</th><th scope="col">Licence</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">three.js</th><td>Dessiner la 3D</td><td>MIT</td></tr>
+            <tr><th scope="row">Preact, Preact Signals</th><td>L’interface</td><td>MIT</td></tr>
+            <tr><th scope="row">idb-keyval</th><td>Garder les données sur l’appareil</td><td>Apache 2.0</td></tr>
+            <tr><th scope="row">Workbox (vite-plugin-pwa)</th><td>Le fonctionnement hors ligne</td><td>MIT</td></tr>
+            <tr><th scope="row">Gabarito</th><td>La police de caractères</td><td>SIL OFL 1.1</td></tr>
+            <tr><th scope="row">Human Base Meshes (Blender Studio)</th><td>Le corps d’où Nanou est modelée</td><td>CC0</td></tr>
+            <tr><th scope="row">Qwen3-TTS (Alibaba Cloud)</th><td>La voix, enregistrée d’avance</td><td>Apache 2.0</td></tr>
+            <tr><th scope="row">Versilian Community Sample Library</th><td>Les instruments</td><td>CC0</td></tr>
+            <tr><th scope="row">Freesound 18631, 65619 et 398944</th><td>Les respirations de départ</td><td>CC0</td></tr>
+            <tr><th scope="row">react-native-body-highlighter (Hicham Elabbassi)</th><td>Le dessin des muscles, dans l’encyclopédie</td><td>MIT</td></tr>
+          </tbody>
+        </table>
+        <p class="clavier"><a href="./licences.txt">Texte des licences</a>. Le site est hébergé par GitHub Pages (GitHub, Inc.).</p>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "noms": ["Shoulder taps", "Plank shoulder tap"],
+  "comme": "planche",
+  "anatomie": [
+    "Une main quitte le sol : le tronc doit empêcher le bassin de tourner, un travail pour les obliques. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cette variante. [nous]"
+  ],
+  "technique": [
+    "Plus les pieds sont écartés, plus c'est facile. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin se balance à chaque main.", "corriger": "Écarter les pieds, ralentir, et serrer les fessiers avant de lever la main. [nous]" }
+  ],
+  "risques": [],
+  "prudence": [],
+  "videos": []
+}

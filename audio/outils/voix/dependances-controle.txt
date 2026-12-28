@@ -1,0 +1,12 @@
+# controler.py, à part : il lui faut une version de transformers que qwen-tts refuse. Python 3.12.
+transformers==5.27.1
+torch==2.9.1
+torchaudio==2.9.1       # la même version que torch, sans quoi rien ne démarre
+distillmos==0.9.1
+phonemizer-fork==3.3.2
+espeakng-loader==0.2.4
+praat-parselmouth==0.4.7
+pyloudnorm==0.2.0
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0

@@ -1,0 +1,16 @@
+name: Une idée ou une question
+description: Une fonction à ajouter ou à changer, ou une question sur l’app.
+title: "Idée : "
+labels: ["idée"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ce message sera **public** : n’y mettez rien de personnel, ni sur votre santé.
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Votre idée ou votre question
+      description: Pour une idée, dites ce que vous voudriez pouvoir faire.
+    validations:
+      required: true

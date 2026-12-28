@@ -1,0 +1,22 @@
+{
+  "noms": ["Standing bicycle crunch", "Standing cross-body crunch"],
+  "anatomie": [
+    "Le genou monte, le buste tourne vers lui : fléchisseurs des hanches et obliques. Debout, les abdominaux forcent moins qu'au sol ; le cœur et l'équilibre, plus. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Amener l'épaule vers le genou, sans tirer sur la tête. [nous]",
+    "Se redresser complètement entre deux. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'arrondit pour toucher.", "corriger": "Le coude et le genou n'ont pas besoin de se toucher. [nous]" }
+  ],
+  "risques": [
+    "L'équilibre, sur une jambe. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : une main sur un mur. [nous]",
+    "Ostéoporose : monter le genou, buste droit. [brooke-wavell-2022] [nous]"
+  ],
+  "videos": ["yt-velo-debout"]
+}

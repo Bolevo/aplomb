@@ -1,0 +1,22 @@
+{
+  "noms": ["Upper trapezius stretch", "Nackendehnung", "首のストレッチ", "颈部拉伸"],
+  "anatomie": [
+    "Le haut du trapèze et les muscles du côté du cou s'étirent. [nous]",
+    "Chez des employés de bureau qui avaient mal, quatre semaines d'étirements de la nuque et des épaules ont réduit la douleur ; la gêne a diminué davantage à partir de trois fois par semaine. [tunwattanapong-2016] Renforcer est mieux démontré. [louw-2017]"
+  ],
+  "technique": [
+    "Garder l'épaule opposée basse, avec la main si besoin. [nhs-souplesse]",
+    "La tête penche de son propre poids. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "L'épaule monte.", "corriger": "S'asseoir sur sa main. [nous]" },
+    { "quoi": "On tire la tête avec la main.", "corriger": "Laisser la main posée sur le genou. [nous]" }
+  ],
+  "risques": [
+    "La nuque, si l'on tire ou si l'on va vite. [nous]"
+  ],
+  "prudence": [
+    "Douleur ou fourmillements dans le bras, vertiges, choc récent à la tête ou au cou : arrêter et consulter. [nous]"
+  ],
+  "videos": ["yt-nuque-emerge"]
+}

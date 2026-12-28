@@ -1,0 +1,21 @@
+{
+  "noms": ["Jump lunge", "Split jump", "Scissor jump"],
+  "comme": "fente-arriere",
+  "anatomie": [
+    "Une jambe pousse, l'autre amortit : la force se donne et se freine à chaque saut. [nous]"
+  ],
+  "technique": [
+    "Chercher une réception douce : la consigne suffit à faire plier davantage les genoux. [bathe-2023]",
+    "Réussir d'abord dix fentes lentes de chaque côté, sans vaciller. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les réceptions deviennent dures ou les pieds se croisent.", "corriger": "Arrêter la série : la fatigue a gagné. [nous]" }
+  ],
+  "risques": [
+    "Le genou et la cheville, qui reçoivent le corps dans une position étroite. [nous]"
+  ],
+  "prudence": [
+    "Genou, cheville ou tendon douloureux : garder la fente arrière. [nous]"
+  ],
+  "videos": []
+}

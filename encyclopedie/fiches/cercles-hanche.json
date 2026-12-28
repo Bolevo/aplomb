@@ -1,0 +1,22 @@
+{
+  "noms": ["Quadruped hip CARs", "Fire hydrant circles", "Hüftkreisen"],
+  "anatomie": [
+    "Le moyen fessier ouvre la cuisse, le grand fessier l'emmène en arrière, les muscles profonds guident la tête du fémur. [nous]",
+    "Ces cercles actifs donnent sur le moment autant de rotation de hanche qu'un étirement tenu. [head-2026]"
+  ],
+  "technique": [
+    "Le genou dessine le plus grand cercle possible sans que le dos bouge. [nous]",
+    "Serrer le ventre comme pour garder un verre d'eau sur le dos. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Tout le corps penche de l'autre côté.", "corriger": "Faire un cercle plus petit, bras tendus. [nous]" }
+  ],
+  "risques": [
+    "Le genou et le poignet d'appui. [nous]"
+  ],
+  "prudence": [
+    "Prothèse de hanche : demander à l'équipe qui a opéré quels mouvements éviter. [nous]",
+    "Genou qui supporte mal l'appui : debout, une main au mur. [nous]"
+  ],
+  "videos": ["yt-hanche-physiofitness"]
+}

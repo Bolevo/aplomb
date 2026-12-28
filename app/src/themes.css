@@ -1,0 +1,36 @@
+/* The colour of each theme (THEMES, exercices/): here and nowhere else. An element that carries
+   data-theme gives it to what it holds as --c.
+   Chosen by calculation (OKLab): any two can be told apart, also by someone colour-blind, none is
+   the yellow of the buttons, and dark figures are read on each of them (4.5 to 1). Beside a colour there is
+   always a word, or the name of the exercise: it never says something alone. */
+[data-theme='jambes'] {
+  --c: #f59155;
+}
+[data-theme='haut'] {
+  --c: #769de4;
+}
+[data-theme='abdos'] {
+  --c: #cae489;
+}
+[data-theme='cardio'] {
+  --c: #f370a7;
+}
+[data-theme='mobilite'] {
+  --c: #7ccfcf;
+}
+[data-theme='pilates'] {
+  --c: #d8bafe;
+}
+[data-theme='force'] {
+  --c: #f2eadb;
+}
+/* a drop of it, before a word */
+.point {
+  display: inline-block;
+  flex: none;
+  width: 0.62em;
+  height: 0.62em;
+  margin-right: 0.42em;
+  border-radius: 50%;
+  background: var(--c);
+}

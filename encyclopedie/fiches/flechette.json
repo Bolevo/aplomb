@@ -1,0 +1,25 @@
+{
+  "noms": ["Dart", "Prone back extension", "Pfeil", "バックエクステンション", "俯卧挺身"],
+  "anatomie": [
+    "Les muscles qui longent la colonne décollent la poitrine, le haut du dos rapproche les omoplates. [nous]",
+    "Redresser le buste à plat ventre les fait travailler fort, mais charge aussi les vertèbres plus que lever une jambe à quatre pattes. [callaghan-1998]",
+    "Renforcer progressivement le corps, extenseurs du dos compris, a réduit les rechutes de mal de dos chez des patients : 8 % contre 33 %. [calatayud-2020]"
+  ],
+  "technique": [
+    "Allonger la nuque, regard au sol. [nous]",
+    "Monter de la hauteur d'une main : plus haut n'apporte rien. [nous]",
+    "Les épaules s'éloignent des oreilles. [aaos-epaule]"
+  ],
+  "erreurs": [
+    { "quoi": "La tête part en arrière.", "corriger": "Fixer un point au sol devant le tapis. [nous]" },
+    { "quoi": "Les fessiers se crispent et le bas du dos pince.", "corriger": "Appuyer le pubis au sol et monter moins. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, si l'on monte haut et vite. [callaghan-1998] [nous]"
+  ],
+  "prudence": [
+    "Dos qui supporte mal d'être cambré, canal lombaire étroit : l'oiseau-chien à la place. [callaghan-1998] [nous]",
+    "Ostéoporose : c'est un des exercices conseillés, sans forcer la hauteur. [brooke-wavell-2022] [nous]"
+  ],
+  "videos": []
+}

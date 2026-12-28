@@ -1,0 +1,17 @@
+{
+  "noms": ["Reverse lunge with knee drive", "Knee-drive lunge"],
+  "comme": "fente-arriere",
+  "anatomie": [
+    "La remontée se finit sur une seule jambe : le moyen fessier et la cheville stabilisent, les fléchisseurs de l'autre hanche lèvent le genou. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cette variante. [nous]"
+  ],
+  "technique": [
+    "Marquer un temps d'arrêt en haut, genou à la hauteur de la hanche, avant de repartir. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos se cambre quand le genou monte.", "corriger": "Lever moins haut et garder les côtes basses. [nous]" }
+  ],
+  "risques": [],
+  "prudence": [],
+  "videos": []
+}

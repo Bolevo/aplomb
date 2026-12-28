@@ -1,0 +1,20 @@
+{
+  "noms": ["Sumo squat", "Plié squat", "Wide-stance squat", "ワイドスクワット", "相扑深蹲"],
+  "comme": "squat",
+  "anatomie": [
+    "Pieds écartés, le genou plie moins et la hanche travaille relativement plus que pieds serrés. [lahti-2019] [hopkins-2024]",
+    "L'intérieur des cuisses s'étire, mais y travaille moins qu'on ne le dit : l'effort demandé aux adducteurs ne change pas avec l'écart des pieds. [hopkins-2024] De six exercices, le squat large arrive dernier pour le long adducteur. [delmore-2014]"
+  ],
+  "technique": [
+    "Ouvrir les pointes autant que les genoux, pas davantage. [nous]",
+    "Trouver l'écart où les tibias sont verticaux en bas. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les genoux rentrent.", "corriger": "Rapprocher un peu les pieds, et pousser les genoux au-dessus des orteils. [nous]" }
+  ],
+  "risques": [],
+  "prudence": [
+    "Douleur à l'aine : resserrer les pieds et descendre moins. [nous]"
+  ],
+  "videos": ["yt-sumo-hinge"]
+}

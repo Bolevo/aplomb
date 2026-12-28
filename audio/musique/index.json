@@ -1,0 +1,192 @@
+[
+ {
+  "id": "source-eveil",
+  "nom": "Source",
+  "ambiance": "source",
+  "bloc": "eveil",
+  "s": 134.0,
+  "f": "source-eveil.mp3",
+  "boucle": [
+   2,
+   130.0
+  ]
+ },
+ {
+  "id": "source-corps",
+  "nom": "Source",
+  "ambiance": "source",
+  "bloc": "corps",
+  "s": 198.0,
+  "f": "source-corps.mp3",
+  "boucle": [
+   2,
+   194.0
+  ]
+ },
+ {
+  "id": "source-elan",
+  "nom": "Source",
+  "ambiance": "source",
+  "bloc": "elan",
+  "s": 134.0,
+  "f": "source-elan.mp3",
+  "boucle": [
+   2,
+   130.0
+  ]
+ },
+ {
+  "id": "source-retour",
+  "nom": "Source",
+  "ambiance": "source",
+  "bloc": "retour",
+  "s": 326.0,
+  "f": "source-retour.mp3",
+  "boucle": [
+   2,
+   322.0
+  ]
+ },
+ {
+  "id": "temple-eveil",
+  "nom": "Temple",
+  "ambiance": "temple",
+  "bloc": "eveil",
+  "s": 134.0,
+  "f": "temple-eveil.mp3",
+  "boucle": [
+   2,
+   130.0
+  ]
+ },
+ {
+  "id": "temple-corps",
+  "nom": "Temple",
+  "ambiance": "temple",
+  "bloc": "corps",
+  "s": 198.0,
+  "f": "temple-corps.mp3",
+  "boucle": [
+   2,
+   194.0
+  ]
+ },
+ {
+  "id": "temple-elan",
+  "nom": "Temple",
+  "ambiance": "temple",
+  "bloc": "elan",
+  "s": 134.0,
+  "f": "temple-elan.mp3",
+  "boucle": [
+   2,
+   130.0
+  ]
+ },
+ {
+  "id": "temple-retour",
+  "nom": "Temple",
+  "ambiance": "temple",
+  "bloc": "retour",
+  "s": 326.0,
+  "f": "temple-retour.mp3",
+  "boucle": [
+   2,
+   322.0
+  ]
+ },
+ {
+  "id": "rivage-eveil",
+  "nom": "Rivage",
+  "ambiance": "rivage",
+  "bloc": "eveil",
+  "s": 134.0,
+  "f": "rivage-eveil.mp3",
+  "boucle": [
+   2,
+   130.0
+  ]
+ },
+ {
+  "id": "rivage-corps",
+  "nom": "Rivage",
+  "ambiance": "rivage",
+  "bloc": "corps",
+  "s": 198.0,
+  "f": "rivage-corps.mp3",
+  "boucle": [
+   2,
+   194.0
+  ]
+ },
+ {
+  "id": "rivage-elan",
+  "nom": "Rivage",
+  "ambiance": "rivage",
+  "bloc": "elan",
+  "s": 134.0,
+  "f": "rivage-elan.mp3",
+  "boucle": [
+   2,
+   130.0
+  ]
+ },
+ {
+  "id": "rivage-retour",
+  "nom": "Rivage",
+  "ambiance": "rivage",
+  "bloc": "retour",
+  "s": 326.0,
+  "f": "rivage-retour.mp3",
+  "boucle": [
+   2,
+   322.0
+  ]
+ },
+ {
+  "id": "brun",
+  "nom": "Bruit brun",
+  "couche": "brun",
+  "blocs": [
+   "eveil",
+   "corps",
+   "elan",
+   "retour"
+  ],
+  "gain": 0,
+  "s": 46.0,
+  "f": "brun.mp3",
+  "boucle": [
+   2,
+   42.0
+  ]
+ },
+ {
+  "id": "battements-alpha",
+  "nom": "Battements 10 Hz",
+  "couche": "battements",
+  "blocs": [
+   "eveil",
+   "corps",
+   "elan"
+  ],
+  "notes": [
+   242,
+   252
+  ],
+  "gain": -39.8
+ },
+ {
+  "id": "battements-theta",
+  "nom": "Battements 6 Hz",
+  "couche": "battements",
+  "blocs": [
+   "retour"
+  ],
+  "notes": [
+   244,
+   250
+  ],
+  "gain": -37.8
+ }
+]

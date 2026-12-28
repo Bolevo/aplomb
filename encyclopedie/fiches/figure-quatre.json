@@ -1,0 +1,23 @@
+{
+  "noms": ["Figure-four stretch", "Supine piriformis stretch", "仰卧4字拉伸"],
+  "anatomie": [
+    "Le grand fessier et les rotateurs profonds de la hanche, dont le piriforme, s'étirent. [nous]"
+  ],
+  "technique": [
+    "Attraper derrière la cuisse et tirer vers la poitrine. [nhs-etirement]",
+    "Le service de santé britannique conseille de tenir 15 à 20 secondes. [nhs-etirement]",
+    "La tête et le bassin restent au sol. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin se décolle.", "corriger": "Tirer moins, ou poser le pied contre un mur. [nous]" },
+    { "quoi": "La cheville tord.", "corriger": "Fléchir le pied croisé. [nous]" }
+  ],
+  "risques": [
+    "Le genou croisé, si l'on appuie dessus. [nous]"
+  ],
+  "prudence": [
+    "Prothèse de hanche : croiser la jambe peut être interdit. Demander à l'équipe qui a opéré. [nous]",
+    "Genou douloureux en torsion : tirer simplement le genou vers l'épaule opposée. [nous]"
+  ],
+  "videos": ["yt-quatre-ccgi"]
+}

@@ -1,0 +1,23 @@
+{
+  "noms": ["Superman", "スーパーマン", "超人式"],
+  "anatomie": [
+    "Les bras et les jambes se lèvent ensemble : les muscles du dos et les fessiers travaillent aux deux bouts. [nous]",
+    "Tenu plus longtemps, l'effort des muscles du dos s'accumule. [kim-2016]",
+    "Une posture de yoga voisine active les muscles du dos à 42 % de leur force maximale. [dewan-2023]"
+  ],
+  "technique": [
+    "Allonger avant de lever : les doigts et les orteils s'éloignent. [nous]",
+    "Quelques centimètres suffisent. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On se jette vers le haut.", "corriger": "Monter en deux secondes, sans élan. [nous]" },
+    { "quoi": "La nuque casse.", "corriger": "Front vers le sol, tête entre les bras. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos : buste et jambes levés, c'est la position la plus lourde pour les vertèbres parmi nos exercices à plat ventre. [callaghan-1998] [nous]"
+  ],
+  "prudence": [
+    "Mal de dos, ou dos qui supporte mal d'être cambré : l'oiseau-chien. [callaghan-1998]"
+  ],
+  "videos": ["yt-superman-chco"]
+}

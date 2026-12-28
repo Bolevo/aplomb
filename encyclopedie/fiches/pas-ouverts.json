@@ -1,0 +1,21 @@
+{
+  "noms": ["Step jack", "Low-impact jumping jack"],
+  "anatomie": [
+    "Les moyens fessiers écartent la jambe, les épaules lèvent les bras, le cœur accélère sans impact. [nous]",
+    "Des coachs américains la conseillent pour débuter, avant les sauts en étoile. [nasm-etoile]"
+  ],
+  "technique": [
+    "Le pied se pose sans bruit, genou souple. [nous]",
+    "Accélérer plutôt que sauter si l'on veut plus d'effort. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les épaules se haussent.", "corriger": "Lever les bras un peu devant soi. [nous]" }
+  ],
+  "risques": [
+    "Presque aucun. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse : bras à mi-hauteur. [nous]"
+  ],
+  "videos": ["yt-pas-weshape"]
+}

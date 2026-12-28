@@ -1,0 +1,23 @@
+{
+  "noms": ["Cobra pose", "Bhujangasana", "Kobra", "コブラのポーズ", "眼镜蛇式"],
+  "anatomie": [
+    "Les muscles du dos lèvent la poitrine, les bras aident. L'avant du corps s'étire. [nous]",
+    "Chez des personnes de 70 ans au dos voûté, six mois d'exercices du dos et de posture l'ont redressé de 3°. Le programme était bien plus complet que ce seul geste. [katzman-2017]"
+  ],
+  "technique": [
+    "Monter avec le dos d'abord, puis ajouter un peu de bras. [nous]",
+    "Le pubis reste au sol. [nous]",
+    "Les épaules sont basses, la nuque longue. [nasm-cobra] [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On pousse fort dans les bras.", "corriger": "Décoller les mains un instant : c'est la bonne hauteur. [nasm-cobra] [nous]" },
+    { "quoi": "La tête part en arrière.", "corriger": "Regarder devant soi, au sol. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, si l'on force la cambrure. [nasm-cobra]"
+  ],
+  "prudence": [
+    "Canal lombaire étroit ou douleur en se cambrant : le buste décollé de quelques centimètres, sans les bras. [nous]"
+  ],
+  "videos": ["yt-cobra-adriene"]
+}

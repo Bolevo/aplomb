@@ -1,0 +1,22 @@
+{
+  "noms": ["Plank walk-up", "Up-down plank", "Commando plank"],
+  "anatomie": [
+    "Le triceps et l'épaule montent le corps un bras après l'autre ; les abdominaux et les obliques l'empêchent de tourner. [nasm-montante] [nous]"
+  ],
+  "technique": [
+    "Écarter les pieds pour stabiliser le bassin. [nous]",
+    "Poser la main là où était le coude. [nous]",
+    "Changer de bras de départ. [nasm-montante]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin tourne ou s'affaisse.", "corriger": "Ralentir, pieds plus écartés, ou genoux au sol. [nasm-montante] [nous]" },
+    { "quoi": "On se jette d'un appui à l'autre.", "corriger": "Marquer l'arrêt sur chaque position. [nasm-montante]" }
+  ],
+  "risques": [
+    "Le poignet et l'épaule, chargés d'un seul côté à chaque passage. [nous]"
+  ],
+  "prudence": [
+    "Épaule ou poignet douloureux : planche sur les avant-bras, sans bouger. [nous]"
+  ],
+  "videos": []
+}

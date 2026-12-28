@@ -1,0 +1,1032 @@
+/* L'encyclopédie : une page à lire, à parcourir et à imprimer. Les couleurs des thèmes viennent de app/src/themes.css. */
+:root {
+  --fond: #fdf8ef;
+  --plaque: #f6ecdb;
+  --texte: #17364a;
+  --doux: #4b6473;
+  --trait: #e4d4bc;
+  --lien: #1d5f5e;
+  /* la carte des muscles : ce qui travaille est chaud, ce qui s'étire est froid */
+  --principal: #d4502a;
+  --secondaire: #f0ab86;
+  --etire: #3e9a98;
+  --repos: #e6dac6;
+  color-scheme: light;
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    --fond: #122b3a;
+    --plaque: #1b394a;
+    --texte: #f6ead6;
+    --doux: #bcc5c0;
+    --trait: #2b4c5e;
+    --lien: #f2c45f;
+    --principal: #ee7046;
+    --secondaire: #a9624a;
+    --etire: #63c0be;
+    --repos: #35566a;
+    color-scheme: dark;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  /* --barre : ce qui reste collé en haut, mesuré par ecran.ts ; --haut : la bande de retour (app/src/retour.css) */
+  scroll-padding-top: calc(var(--barre, 104px) + 8px);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font: 450 17px/1.5 'Gabarito Variable', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+[hidden] {
+  display: none !important;
+}
+a {
+  color: var(--lien);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+small {
+  color: var(--doux);
+  font-size: 15px;
+}
+th small {
+  font-weight: 450;
+}
+h1,
+h2,
+h3,
+h4,
+h5 {
+  margin: 0;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+p,
+ul,
+ol,
+dl {
+  margin: 0 0 12px;
+}
+dd {
+  margin: 0;
+}
+ul,
+ol {
+  padding-left: 1.15em;
+}
+li {
+  margin-bottom: 5px;
+}
+b,
+dt,
+th {
+  font-weight: 650;
+}
+code {
+  font-size: 0.92em;
+}
+:focus-visible {
+  outline: 3px solid #e46f4a;
+  outline-offset: 2px;
+}
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+}
+button,
+.outils a {
+  padding: 7px 14px;
+  border: 1px solid var(--trait);
+  border-radius: 10px;
+  background: var(--plaque);
+  color: var(--texte);
+  text-decoration: none;
+  cursor: pointer;
+}
+button:hover,
+.outils a:hover {
+  border-color: var(--doux);
+}
+
+/* ---- le haut */
+header {
+  padding: 20px max(20px, calc((100vw - 1240px) / 2)) 0;
+  background: #23706f;
+  color: #fff1da;
+}
+header h1 {
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 700;
+}
+header p {
+  max-width: 42em;
+  margin: 12px 0 0;
+  font-size: 19px;
+}
+header .avertir {
+  font-size: 16px;
+}
+header a {
+  color: inherit;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  padding: 20px 0 16px;
+}
+nav a {
+  padding: 6px 0;
+  font-weight: 600;
+}
+
+/* ---- la liste et ce qui la réduit */
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 0 44px;
+  max-width: 1280px;
+  min-height: 100vh; /* même vide, la liste laisse la barre où elle est */
+  margin: 0 auto;
+  padding: 0 20px 60px;
+}
+aside {
+  position: sticky;
+  top: var(--haut);
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 -20px;
+  padding: 10px 20px;
+  background: var(--fond);
+  border-bottom: 1px solid var(--trait);
+}
+/* chercher et filtrer sur une ligne ; dessous, le nombre et le reste */
+aside [type='search'] {
+  flex: 1 1 calc(100% - 7em);
+}
+aside output {
+  flex: 1 0 auto;
+}
+aside form {
+  display: contents;
+}
+aside p {
+  margin: 0;
+}
+aside button {
+  padding: 5px 12px;
+  font-size: 16px;
+}
+form > .ouvre {
+  align-self: stretch;
+}
+aside output {
+  color: var(--doux);
+  font-size: 16px;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+}
+.actions [data-ouvrir] {
+  min-width: 7.2em; /* « Tout déplier » et « Tout replier » n'ont pas la même largeur */
+}
+[data-tout-imprimer] {
+  display: none;
+}
+/* les filtres actifs : une ligne, qui défile s'il y en a beaucoup */
+.actifs {
+  flex: 1 0 100%;
+  display: flex;
+  gap: 8px;
+  margin: 0 -20px;
+  padding: 0 20px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.actifs button {
+  flex: none;
+  border-color: var(--lien);
+  color: var(--lien);
+}
+input[type='search'],
+select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 7px 10px;
+  border: 1px solid var(--trait);
+  border-radius: 10px;
+  background: var(--plaque);
+  color: var(--texte);
+  font-size: 17px;
+}
+[data-actif] {
+  border-color: var(--lien);
+  box-shadow: inset 0 0 0 1px var(--lien);
+}
+.panneau label {
+  display: grid;
+  grid-template-columns: 8.4em 1fr;
+  align-items: center;
+  margin-bottom: 8px;
+  color: var(--doux);
+  font-size: 16px;
+}
+.panneau .tete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  font-size: 19px;
+}
+form:not(.filtre) [type='reset'] {
+  visibility: hidden;
+}
+@media (max-width: 999px) {
+  /* filtres et sommaire montent du bas de l'écran, par-dessus une liste qui ne bouge pas */
+  .panneau:popover-open {
+    position: fixed;
+    inset: auto 0 0;
+    width: 100%;
+    max-width: 560px;
+    max-height: 85dvh;
+    margin: 0 auto;
+    padding: 8px 20px calc(env(safe-area-inset-bottom, 0px) + 16px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border: 0;
+    border-radius: 18px 18px 0 0;
+    background: var(--fond);
+    color: var(--texte);
+  }
+  .panneau::backdrop {
+    background: rgb(10 30 42 / 0.55);
+  }
+  .pied button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px;
+    border: 0;
+    background: #23706f;
+    color: #fff1da;
+    font-size: 18px;
+    font-weight: 650;
+  }
+}
+/* un exercice, seul à l'écran : où l'on est, et par où en sortir */
+.seul {
+  position: sticky;
+  top: var(--haut);
+  z-index: 2;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 8px;
+  margin: 0 -20px;
+  padding: 10px 20px;
+  background: var(--fond);
+  border-bottom: 1px solid var(--trait);
+}
+.seul p {
+  margin: 0 4px;
+  outline: 0;
+  line-height: 1.2;
+}
+.seul b {
+  display: block;
+  overflow: hidden;
+  font-size: 19px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.seul small {
+  font-size: 14px;
+}
+.seul [data-saut] {
+  width: 44px;
+  padding: 3px 0;
+  font-size: 22px;
+}
+.seul button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+@media screen {
+  [data-vue='un'] :is(header, .partie, footer, #tableau, main h2, main h3) {
+    display: none;
+  }
+  [data-vue='un'] article {
+    border: 0;
+    scroll-margin-top: 100vh; /* le navigateur, qui suit le # à son tour, laisse la page en haut */
+  }
+  /* le nom est dans la barre, Nanou juste dessous */
+  [data-vue='un'] article > details > summary {
+    display: none;
+  }
+  [data-vue='un'] .fiche {
+    padding-top: 18px;
+  }
+  /* dépliés à la suite, chaque nom reste en haut tant qu'on est dans sa fiche */
+  [data-vue='tout'] details[open] > summary:has(h4) {
+    position: sticky;
+    top: var(--barre, 0px);
+    z-index: 1;
+    background: var(--fond);
+    border-bottom: 1px solid var(--trait);
+  }
+  [data-vue='tout'] details[open] > summary > :is(img, .resume) {
+    display: none;
+  }
+  [data-vue='tout'] details[open] > summary:has(h4) {
+    grid-template-columns: 1fr auto;
+  }
+  [data-vue='tout'] details[open] > summary > .titre {
+    grid-area: 1 / 1 / auto / -1;
+  }
+  [data-vue='tout'] details[open] > summary > .jauge {
+    grid-area: 1 / 2;
+  }
+  /* celui qu'on vient de quitter */
+  [data-dernier] {
+    margin: 0 -10px;
+    padding: 0 10px;
+    border-radius: 10px;
+    background: var(--plaque);
+  }
+}
+@media (max-width: 999px) {
+  [data-vue='un'] aside {
+    display: none;
+  }
+}
+#sommaire ul {
+  padding: 0;
+  list-style: none;
+}
+#sommaire ul ul {
+  padding: 4px 0 8px 1.05em;
+}
+#sommaire a {
+  color: var(--texte);
+  text-decoration: none;
+}
+#sommaire a:hover {
+  text-decoration: underline;
+}
+main {
+  min-width: 0;
+}
+h2 {
+  padding: 30px 0 0;
+  font-size: 30px;
+  font-weight: 700;
+}
+h3 {
+  padding: 26px 0 10px;
+  font-size: 20px;
+  font-weight: 650;
+}
+main h3 {
+  border-bottom: 1px solid var(--trait);
+}
+
+/* ---- un exercice, fermé : une ligne */
+article {
+  border-bottom: 1px solid var(--trait);
+}
+article > details > summary {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1px 14px;
+  padding: 7px 0;
+  list-style: none;
+  cursor: pointer;
+}
+article > details > summary::-webkit-details-marker {
+  display: none;
+}
+summary img {
+  grid-row: 1 / span 2;
+  display: block;
+  width: 80px;
+  height: 60px;
+  border-radius: 8px;
+  background: #2f8580;
+  object-fit: cover;
+}
+h4 {
+  font-size: 19px;
+  font-weight: 650;
+}
+summary:hover h4 {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+.titre {
+  grid-area: 1 / 2 / auto / -1;
+  align-self: end;
+  min-width: 0;
+}
+.titre h4 {
+  padding-right: 70px; /* la difficulté */
+}
+.titre small {
+  display: block;
+  overflow: hidden;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.resume {
+  grid-column: 2 / -1;
+  align-self: start;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--doux);
+  font-size: 15px;
+  line-height: 1.3;
+}
+.jauge {
+  display: inline-flex;
+  gap: 3px;
+}
+.jauge i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.5px var(--doux);
+}
+.jauge i.oui {
+  background: var(--texte);
+  box-shadow: none;
+}
+summary > .jauge {
+  grid-area: 1 / 3;
+  align-self: start;
+  margin-top: 8px;
+}
+
+/* ---- ouvert : la fiche */
+.fiche {
+  padding: 6px 0 40px;
+}
+.but {
+  max-width: 44em;
+  font-size: 19px;
+}
+.but small {
+  display: block;
+}
+h5 {
+  margin: 22px 0 6px;
+  font-size: 17px;
+  font-weight: 700;
+}
+h5 small {
+  font-weight: 450;
+}
+.poses {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(46%, 220px), 1fr));
+  gap: 18px 16px;
+}
+figure {
+  margin: 0;
+}
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  background: #2f8580;
+}
+img.absente {
+  visibility: hidden;
+}
+figure img.absente {
+  display: none;
+}
+figcaption small {
+  font-size: inherit;
+}
+figcaption {
+  margin-top: 7px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.outils {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 0;
+}
+.theatre {
+  max-width: 720px;
+  margin-top: 18px;
+}
+.theatre canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  background: #2f8580;
+  touch-action: pan-y;
+  cursor: grab;
+}
+.theatre p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+  margin: 10px 0 0;
+}
+.theatre .pause {
+  min-width: 6.4em;
+}
+/* une ligne, quelle que soit la phase : ce qui suit ne bouge pas */
+.phase {
+  flex: 1 1 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.colonnes {
+  display: grid;
+  gap: 0 48px;
+}
+.colonnes > div {
+  min-width: 0;
+}
+.lignee {
+  padding: 0;
+  list-style: none;
+  counter-reset: rang;
+}
+.lignee li {
+  position: relative;
+  padding-left: 1.7em;
+  counter-increment: rang;
+}
+.lignee li::before {
+  content: counter(rang) '.';
+  position: absolute;
+  left: 0;
+  color: var(--doux);
+}
+.lignee small {
+  display: block;
+  line-height: 1.35;
+}
+.anatomie {
+  display: grid;
+  grid-template-columns: 78px 78px 1fr;
+  gap: 0 12px;
+  align-items: start;
+}
+.anatomie svg {
+  width: 100%;
+  height: auto;
+}
+.anatomie dl {
+  margin: 0 0 0 8px;
+}
+.anatomie dl > div {
+  margin-bottom: 8px;
+}
+.anatomie dt i {
+  display: inline-block;
+  width: 0.72em;
+  height: 0.72em;
+  margin-right: 0.4em;
+  border-radius: 3px;
+}
+.reglages {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.reglages > div {
+  display: grid;
+  grid-template-columns: 7.2em 1fr;
+  gap: 0 10px;
+  padding: 5px 0;
+  border-top: 1px solid var(--trait);
+}
+.reglages dt {
+  font-weight: 450;
+  color: var(--doux);
+}
+.doc {
+  max-width: 46em;
+}
+.doc table {
+  width: 100%;
+}
+table {
+  border-collapse: collapse;
+  font-size: 16px;
+  line-height: 1.4;
+}
+th,
+td {
+  padding: 7px 14px 7px 0;
+  border-top: 1px solid var(--trait);
+  text-align: left;
+  vertical-align: top;
+}
+thead th {
+  border: 0;
+}
+sup {
+  line-height: 0;
+}
+sup a {
+  padding: 0 0.15em;
+  text-decoration: none;
+}
+.avis {
+  padding: 0 7px;
+  border: 1px solid var(--trait);
+  border-radius: 7px;
+  color: var(--doux);
+  font-size: 14px;
+  white-space: nowrap;
+}
+.sources {
+  padding-left: 1.9em;
+  font-size: 15px;
+}
+.attente,
+.relu {
+  margin-top: 22px;
+  color: var(--doux);
+}
+.relecture {
+  display: none;
+}
+
+/* ---- la carte des muscles */
+.m-corps {
+  fill: var(--repos);
+}
+.m-quadriceps { fill: var(--quadriceps, var(--repos)); }
+.m-ischios { fill: var(--ischios, var(--repos)); }
+.m-fessiers { fill: var(--fessiers, var(--repos)); }
+.m-moyen-fessier { fill: var(--moyen-fessier, var(--repos)); }
+.m-adducteurs { fill: var(--adducteurs, var(--repos)); }
+.m-psoas { fill: var(--psoas, var(--repos)); }
+.m-mollets { fill: var(--mollets, var(--repos)); }
+.m-grand-droit { fill: var(--grand-droit, var(--repos)); }
+.m-obliques { fill: var(--obliques, var(--repos)); }
+.m-carre-lombes { fill: var(--carre-lombes, var(--repos)); }
+.m-lombaires { fill: var(--lombaires, var(--repos)); }
+.m-haut-dos { fill: var(--haut-dos, var(--repos)); }
+.m-dorsaux { fill: var(--dorsaux, var(--repos)); }
+.m-pectoraux { fill: var(--pectoraux, var(--repos)); }
+.m-dentele { fill: var(--dentele, var(--repos)); }
+.m-deltoides { fill: var(--deltoides, var(--repos)); }
+.m-coiffe { fill: var(--coiffe, var(--repos)); }
+.m-biceps { fill: var(--biceps, var(--repos)); }
+.m-triceps { fill: var(--triceps, var(--repos)); }
+.m-avant-bras { fill: var(--avant-bras, var(--repos)); }
+.m-cou { fill: var(--cou, var(--repos)); }
+.m-intercostaux { fill: var(--intercostaux, var(--repos)); }
+/* en profondeur : rien tant qu'ils ne travaillent pas */
+.m-transverse { fill: var(--transverse, transparent); stroke: var(--transverse, transparent); }
+.m-plancher-pelvien { fill: var(--plancher-pelvien, transparent); stroke: var(--plancher-pelvien, transparent); }
+.profond {
+  fill-opacity: 0.45;
+  stroke-width: 6;
+  stroke-dasharray: 14 9;
+}
+
+/* ---- le tableau d'ensemble */
+#tableau summary {
+  width: fit-content;
+  margin: 16px 0;
+  padding: 5px 12px;
+  border: 1px solid var(--trait);
+  border-radius: 10px;
+  background: var(--plaque);
+  cursor: pointer;
+}
+#tableau h2 {
+  display: inline;
+  padding: 0;
+  font-size: 16px;
+  font-weight: 450;
+}
+#tableau table {
+  width: 100%;
+  font-size: 14px;
+}
+#tableau th,
+#tableau td {
+  padding: 5px 10px 5px 0;
+  vertical-align: middle;
+}
+#tableau tbody th {
+  position: relative;
+  height: 50px;
+  min-width: 170px;
+  padding-left: 62px;
+  font-size: 15px;
+}
+#tableau thead a {
+  color: inherit;
+  text-decoration: none;
+}
+#tableau [aria-sort='ascending'] a::after {
+  content: ' ↑';
+}
+#tableau [aria-sort='descending'] a::after {
+  content: ' ↓';
+}
+#tableau img {
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 52px;
+  height: 39px;
+  border-radius: 5px;
+}
+#tableau .point {
+  width: 9px;
+  height: 9px;
+  margin-right: 6px;
+}
+
+/* ---- muscles, méthode */
+.partie {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  border-top: 1px solid var(--trait);
+}
+.partie > p,
+.partie > ul {
+  max-width: 46em;
+}
+.precautions {
+  max-width: 58em;
+}
+.precautions > div {
+  display: grid;
+  gap: 0 24px;
+  padding: 10px 0;
+  border-top: 1px solid var(--trait);
+}
+.precautions dt {
+  font-weight: 650;
+}
+.muscle {
+  padding: 0 0 8px;
+}
+.muscle p {
+  max-width: 62em;
+  margin-bottom: 6px;
+}
+.muscle h3 {
+  padding: 18px 0 4px;
+}
+.large {
+  overflow-x: auto;
+  margin-bottom: 18px;
+}
+.partie h4 {
+  margin: 18px 0 8px;
+}
+footer {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 20px calc(env(safe-area-inset-bottom, 0px) + 40px);
+  border-top: 1px solid var(--trait);
+  color: var(--doux);
+  font-size: 15px;
+}
+
+@media (min-width: 1000px) {
+  .precautions > div {
+    grid-template-columns: 14em 1fr;
+  }
+  .page {
+    grid-template-columns: 250px 1fr;
+  }
+  aside {
+    display: block;
+    max-height: calc(100vh - var(--haut));
+    overflow-y: auto;
+    margin: 0;
+    padding: 30px 4px 30px 0;
+    border: 0;
+  }
+  /* il y a la place : tout reste ouvert à côté de la liste */
+  .panneau {
+    position: static;
+    display: block;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    background: none;
+    color: inherit;
+  }
+  .panneau label {
+    display: block;
+    font-size: 15px;
+  }
+  .panneau select {
+    margin-top: 2px;
+  }
+  .ouvre,
+  .pied,
+  .actifs {
+    display: none;
+  }
+  [data-tout-imprimer] {
+    display: block;
+  }
+  aside > *,
+  aside form > * {
+    margin-bottom: 12px;
+  }
+  aside output {
+    display: block;
+  }
+  .seul {
+    margin: 0;
+    padding: 24px 0 14px;
+  }
+  .seul b {
+    font-size: 28px;
+  }
+  article > details > summary {
+    grid-template-columns: 80px minmax(0, 5fr) minmax(0, 4fr) auto;
+  }
+  summary img,
+  .titre,
+  .resume,
+  summary > .jauge {
+    grid-row: 1;
+    align-self: center;
+  }
+  .titre {
+    grid-column: 2;
+  }
+  .titre h4 {
+    padding: 0;
+  }
+  .resume {
+    grid-column: 3;
+    white-space: normal;
+  }
+  summary > .jauge {
+    grid-column: 4;
+    align-self: center;
+    margin: 0;
+  }
+  .colonnes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ---- sur le papier : un exercice par feuille, avec la place d'une remarque */
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  body {
+    background: none;
+    font-size: 10.5pt;
+  }
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  small,
+  figcaption,
+  .reglages,
+  .sources,
+  .resume,
+  table {
+    font-size: 9pt;
+  }
+  aside,
+  .seul,
+  nav,
+  .outils,
+  .theatre,
+  .attente,
+  h2,
+  main h3,
+  .partie,
+  footer {
+    display: none;
+  }
+  header {
+    padding: 0 0 6mm;
+    background: none;
+    color: inherit;
+  }
+  header h1 {
+    font-size: 20pt;
+  }
+  header p,
+  header .avertir {
+    font-size: 10.5pt;
+  }
+  .page {
+    display: block;
+    padding: 0;
+  }
+  article,
+  #tableau {
+    border: 0;
+    break-after: page;
+  }
+  #tableau h2 {
+    display: block;
+  }
+  #tableau p {
+    display: none;
+  }
+  .large {
+    overflow: visible;
+  }
+  #tableau tbody th {
+    min-width: 130px;
+  }
+  #tableau table,
+  #tableau tbody th {
+    font-size: 8pt;
+  }
+  [data-seul] article,
+  [data-seul] #tableau,
+  .theme:last-child .groupe:last-child article:last-child {
+    break-after: auto;
+  }
+  .poses {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .colonnes {
+    grid-template-columns: 1fr 1fr;
+  }
+  figure,
+  .anatomie,
+  .reglages > div,
+  tr,
+  li {
+    break-inside: avoid;
+  }
+  h5 {
+    break-after: avoid;
+  }
+  .relecture {
+    display: block;
+    margin-top: 6mm;
+    padding: 3mm 4mm 26mm;
+    border: 1px solid var(--trait);
+    line-height: 2;
+    break-inside: avoid;
+  }
+  /* les précautions communes ferment la liste imprimée */
+  #precautions {
+    display: block;
+    break-before: page;
+    padding: 0;
+    border: 0;
+  }
+  #precautions h2 {
+    display: block;
+  }
+  [data-seul] #precautions,
+  [data-seul] header,
+  [data-seul] article:not([data-choisi]),
+  [data-seul] #tableau:not([data-choisi]) {
+    display: none;
+  }
+}

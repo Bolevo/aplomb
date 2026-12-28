@@ -1,0 +1,28 @@
+{
+  "noms": ["Crunch", "Relevé de buste partiel", "Partial curl-up", "Bauchpresse", "クランチ", "卷腹"],
+  "anatomie": [
+    "Les abdominaux rapprochent les côtes du bassin. Le haut du grand droit travaille à 53 % de sa force maximale, le bas à 39 %, et le droit fémoral, qui plie la hanche, à 6 %. [escamilla-2016]",
+    "Parmi douze exercices d'abdominaux, les relevés partiels demandent en général le plus aux muscles pour la charge imposée aux vertèbres. Aucun exercice ne suffit à lui seul. [axler-1997]",
+    "Le bas du dos plie peu : 3° environ, contre 30° dans un relevé complet. [escamilla-2016]"
+  ],
+  "technique": [
+    "Les pieds, les fesses et le bas du dos restent au sol ; seules la tête et les omoplates se décollent. [ace-crunch] [aaos-dos]",
+    "Les coudes restent ouverts et le cou détendu ; le menton rentre à peine. [ace-crunch] [aaos-dos]",
+    "On souffle en montant, on inspire en redescendant. [ace-crunch]",
+    "Le mouvement est lent. Trop vite, les fléchisseurs de la hanche prennent la place du ventre et tirent sur le bas du dos. [ace-crunch]"
+  ],
+  "erreurs": [
+    { "quoi": "Les mains tirent sur la tête.", "corriger": "Ouvrir les coudes et garder la place d'un poing sous le menton, ou croiser les bras sur la poitrine. [nous]" },
+    { "quoi": "Les pieds ou le bas du dos se décollent.", "corriger": "Monter moins haut et plus lentement. [ace-crunch]" },
+    { "quoi": "Le ventre bombe.", "corriger": "Souffler avant de monter, et monter moins haut. [nous]" }
+  ],
+  "risques": [
+    "La nuque, si l'on tire dessus ou si la série est trop longue. [nous]",
+    "Les disques du bas du dos : plier la colonne peut être déconseillé avec une hernie discale ou une ostéoporose. [escamilla-2016]"
+  ],
+  "prudence": [
+    "Hernie discale ou sciatique : préférer la planche ou l'oiseau-chien, dos droit, et demander un avis. [nous]",
+    "Canal lombaire rétréci ou arthrose de l'arrière des vertèbres : ici, au contraire, plier la colonne peut soulager. [escamilla-2016]"
+  ],
+  "videos": ["yt-crunch-puregym", "yt-crunch-mm"]
+}

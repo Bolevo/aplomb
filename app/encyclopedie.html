@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#23706f" />
+    <meta name="description" content="Tous les exercices d’Aplomb : comment ils se font, ce qu’ils travaillent, leurs variantes, les précautions et les sources." />
+    <link rel="icon" href="./icone.svg" type="image/svg+xml" />
+    <title>Aplomb, encyclopédie des exercices</title>
+    <link rel="stylesheet" href="./src/themes.css" />
+    <script type="module" src="./src/encyclopedie.ts"></script>
+    <script type="module" src="./src/retour.ts"></script>
+  </head>
+  <body>
+    <!-- what is between two bars is written by encyclopedie/page.ts each time the site is built -->
+    |silhouette|
+    <p class="retour"><a href="./"><img src="./icone.svg" alt="" /><span class="installee">Retour à l’app</span><span class="ailleurs">Ouvrir Aplomb</span></a></p>
+    <header>
+      <h1>Encyclopédie des exercices</h1>
+      <p>Les |nombre| exercices d’Aplomb : comment ils se font, ce qu’ils travaillent, leurs variantes, et tous les réglages que l’app en tire.</p>
+      <p class="avertir">|etat| Ce qui porte la mention « notre jugement » ou « avis de l’équipe » n’a pas de source et peut se discuter. Cette page ne remplace pas l’avis d’un médecin ou d’un kinésithérapeute.</p>
+      <p class="avertir">Vous êtes professionnel de santé ou du sport ? <a href="#relire">Par où commencer une relecture</a>.</p>
+      <nav aria-label="Parties de la page"><a href="#tableau">Tableau d’ensemble</a><a href="#exercices">Exercices</a><a href="#precautions">Précautions</a><a href="#muscles">Muscles</a><a href="#methode">Méthode et sources</a></nav>
+    </header>
+    <div class="page" id="exercices">
+      <aside>
+        <form role="search">
+          <input type="search" name="q" aria-label="Chercher un exercice, un muscle" placeholder="Exercice, muscle…" autocomplete="off" />
+          <button type="button" class="ouvre" popovertarget="filtres">Filtrer</button>
+          <div class="panneau" id="filtres" popover>
+            <p class="tete"><b>Filtrer</b> <button type="reset">Tout effacer</button></p>
+            |filtres|
+            <p class="pied"><button type="button" popovertarget="filtres" popovertargetaction="hide" data-resultat>Voir les |nombre| exercices</button></p>
+          </div>
+          <output name="compte">|nombre| exercices</output>
+        </form>
+        <p class="actions"><button type="button" class="ouvre" popovertarget="sommaire">Sommaire</button><button type="button" data-ouvrir>Tout déplier</button><button type="button" data-tout-imprimer>Imprimer</button></p>
+        <p class="actifs" hidden></p>
+        <div class="panneau" id="sommaire" popover><p class="tete"><b>Sommaire</b></p><ul>|sommaire|</ul></div>
+      </aside>
+      <main>
+        <div class="seul" hidden><button type="button" data-retour>← Liste</button><p tabindex="-1"><b></b><small></small></p><button type="button" data-saut="-1" aria-label="Exercice précédent">‹</button><button type="button" data-saut="1" aria-label="Exercice suivant">›</button></div>
+        <section id="tableau">
+          <details><summary><h2>Tableau d’ensemble</h2></summary>
+            <p>Difficulté et effort sur 5, souffle sur 3 : notre jugement. Un clic sur un titre de colonne trie. <button type="button" data-imprimer-tableau>Imprimer ce tableau</button></p>
+            <div class="large">|tableau|</div>
+          </details>
+        </section>
+        |exercices|
+      </main>
+    </div>
+    <section class="partie" id="precautions">
+      <h2>Précautions communes</h2>
+      <p>Elles valent pour tous les exercices. Celles d’une zone du corps ou d’un seul exercice sont dans sa fiche.</p>
+      |precautions|
+    </section>
+    <section class="partie" id="muscles">
+      <h2>Muscles</h2>
+      <p>Les noms courants employés dans l’app, ce qu’ils recouvrent, et les exercices où on les retrouve. Dans les fiches, un pourcentage de la force maximale est une moyenne sur quelques dizaines d’adultes : d’une personne à l’autre, il varie beaucoup.</p>
+      |muscles|
+    </section>
+    <section class="partie" id="methode">
+      <h2>Méthode et sources</h2>
+      <h3 id="relire">Par où commencer une relecture</h3>
+      <p>D’abord là où une erreur coûterait le plus, à notre avis :</p>
+      <ol>
+        <li><a href="#niveaux">À qui l’app propose quoi</a> : jusqu’à quelle difficulté, selon le niveau de la personne.</li>
+        <li>La difficulté et l’effort de chaque exercice : dans le <a href="#tableau">tableau d’ensemble</a>, qui se trie et s’imprime, d’après <a href="#echelle">cette échelle</a>.</li>
+        |relire|
+        <li>Les <a href="#precautions">précautions communes</a> : grossesse, suites d’accouchement, hypertension.</li>
+      </ol>
+      <p>« Copier le lien », dans une fiche, permet de dire de laquelle on parle.</p>
+      <h3 id="niveaux">À qui l’app propose quoi</h3>
+      <p>L’app sait qu’un exercice a duré jusqu’au bout, pas qu’il a été bien fait. D’elle-même, elle ne dépasse donc pas la difficulté ci-dessous (entre parenthèses, le nombre d’exercices que cela permet). La personne va plus loin si elle le demande : « Plus dur » pendant l’exercice, « Trop facile » après la séance, ou « Souvent » dans la liste des exercices. Chaque fiche le détaille, à la ligne « Proposé » de ses réglages.</p>
+      |niveaux|
+      <h3 id="echelle">Difficulté et effort</h3>
+      |echelle|
+      <h3>Une séance « Complet » de 15 minutes, mesurée</h3>
+      <p>Moyennes de six mois simulés à chaque niveau, avec tous les accessoires.</p>
+      |seances|
+      |methode|
+    </section>
+    <footer>
+      <p>Page refaite à chaque mise à jour de l’app, à partir de ses <a href="https://github.com/|depot|/tree/main/exercices">données</a>. Dessin des muscles d’après react-native-body-highlighter, © 2022 Hicham ELABBASSI, licence MIT.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "noms": ["Bicycle crunch", "Criss-cross", "Fahrrad-Crunch", "バイシクルクランチ", "空中蹬车"],
+  "anatomie": [
+    "L'oblique externe d'un côté et l'oblique interne de l'autre tournent le buste, le grand droit le tient enroulé. [nous]",
+    "Aucun exercice d'abdominaux ne fait tout travailler avec peu de charge sur le dos : mieux vaut en varier plusieurs. [axler-1997]"
+  ],
+  "technique": [
+    "C'est l'épaule qui va vers le genou, pas le coude. [nous]",
+    "Marquer un temps d'arrêt de chaque côté. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On pédale vite et seuls les coudes bougent.", "corriger": "Deux secondes par côté, coudes ouverts. [nous]" },
+    { "quoi": "La nuque tire.", "corriger": "Poser la tête, ou la porter d'une main, et continuer avec les jambes. [nous]" }
+  ],
+  "risques": [
+    "La nuque, si les mains tirent la tête. [nous]",
+    "Le dos, enroulé et tourné en même temps. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos : la planche latérale fait travailler les mêmes muscles, dos droit. [nous]"
+  ],
+  "videos": ["yt-velo-hinge"]
+}

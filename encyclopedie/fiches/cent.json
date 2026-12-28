@@ -1,0 +1,25 @@
+{
+  "noms": ["The Hundred", "Hundert", "ハンドレッド", "百次拍击"],
+  "anatomie": [
+    "Les abdominaux tiennent la tête et les épaules décollées pendant cent battements ; les fléchisseurs des hanches portent les jambes. [nous]",
+    "Jambes tendues, le tronc travaille plus que genoux pliés. [kim-2021]"
+  ],
+  "technique": [
+    "Le menton reste un peu rentré, avec la place d'un poing entre lui et la poitrine. [peloton-cent]",
+    "Cinq battements en inspirant, cinq en soufflant, dix fois. [peloton-cent]",
+    "Les jambes sont à 45° au plus bas ; plus haut si le dos se décolle. [peloton-cent]"
+  ],
+  "erreurs": [
+    { "quoi": "La nuque tire.", "corriger": "Poser la tête, ou la porter d'une main, et continuer avec les jambes. [nous]" },
+    { "quoi": "Le ventre se bombe.", "corriger": "Remonter les jambes et souffler plus fort. [nous]" }
+  ],
+  "risques": [
+    "La nuque, qui porte la tête longtemps. [peloton-cent]",
+    "Le bas du dos, si les jambes descendent trop. [peloton-cent]"
+  ],
+  "prudence": [
+    "Nuque douloureuse : la tête reste au sol, l'exercice garde son intérêt. [peloton-cent]",
+    "Grossesse : à éviter après le premier trimestre. [peloton-cent]"
+  ],
+  "videos": ["yt-cent-howcast"]
+}

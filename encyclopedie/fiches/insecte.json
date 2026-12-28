@@ -1,0 +1,24 @@
+{
+  "noms": ["Dead bug", "Toter Käfer", "デッドバグ", "死虫式"],
+  "anatomie": [
+    "Le grand droit et le transverse empêchent le dos de se creuser pendant que les bras et les jambes s'éloignent. [nasm-insecte]",
+    "Le dos est soutenu par le sol, qui sert aussi de témoin : s'il se décolle, le ventre a lâché. [nous]",
+    "Les mesures d'activité musculaire sur cet exercice sont rares et ne permettent pas de le classer. [nous]"
+  ],
+  "technique": [
+    "Hanches et genoux à angle droit, bras à la verticale, bas du dos appuyé au sol. [nasm-insecte]",
+    "Le bras et la jambe s'arrêtent juste avant de toucher le sol. [nasm-insecte]",
+    "Souffler longuement en allongeant aide le ventre à tenir. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bas du dos se décolle.", "corriger": "Raccourcir le geste : descendre moins, ou garder le genou plié. [nasm-insecte] [nous]" },
+    { "quoi": "On va trop vite.", "corriger": "Compter trois secondes à l'aller. [nasm-insecte] [nous]" }
+  ],
+  "risques": [
+    "Peu de charge. Le bas du dos se plaint seulement s'il se creuse. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos : commencer par un talon à la fois. [nous]"
+  ],
+  "videos": ["yt-insecte-hinge"]
+}

@@ -1,0 +1,24 @@
+{
+  "noms": ["Pigeon pose", "Eka pada rajakapotasana", "Taube", "鳩のポーズ", "鸽子式"],
+  "anatomie": [
+    "La hanche avant tourne et se plie sous le poids du corps : les fessiers et les rotateurs profonds s'étirent. La hanche arrière s'ouvre. [nous]",
+    "Quand la hanche ne tourne pas assez, c'est le genou qui tord. [nous]",
+    "Dans deux enquêtes, les lésions du ménisque sont plus fréquentes chez les pratiquants de yoga, sans que l'on sache quelles postures sont en cause, ni même si le yoga l'est. [cramer-2018] [zhu-2012]"
+  ],
+  "technique": [
+    "Un coussin sous la fesse avant garde le bassin de niveau. [nous]",
+    "Ramener le talon vers le bassin soulage le genou. [nous]",
+    "Fléchir le pied avant. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On s'effondre sur une fesse.", "corriger": "Rehausser le bassin. [nous]" },
+    { "quoi": "Le genou avant tire.", "corriger": "Sortir de la posture et choisir la cheville sur le genou, sur le dos. [nous]" }
+  ],
+  "risques": [
+    "Le genou avant, en torsion sous charge. [nous]"
+  ],
+  "prudence": [
+    "Genou ou hanche blessés ou opérés, prothèse, douleur du sacro-iliaque : une école de yoga la contre-indique. [aol-pigeon] La cheville sur le genou, sur le dos, étire les mêmes muscles. [nous]"
+  ],
+  "videos": ["yt-pigeon-hinge"]
+}

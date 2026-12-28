@@ -1,0 +1,24 @@
+{
+  "noms": ["Double-leg lowering", "Leg lowers", "Beinsenken", "レッグレイズ"],
+  "anatomie": [
+    "Les abdominaux empêchent le bassin de basculer pendant que les fléchisseurs des hanches freinent les jambes. [nous]",
+    "Bassin maintenu enroulé, ils y travaillent plus que dans un relevé de buste partiel. [shields-1997]",
+    "Mais le bassin bascule presque tout de suite, dès 4° de descente en moyenne, même chez des jeunes qui essaient de l'empêcher. [zannotti-2002]"
+  ],
+  "technique": [
+    "La fin de la descente n'est pas le sol : c'est l'endroit où le dos commence à se creuser. [nous]",
+    "Plier un peu les genoux allège beaucoup. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos se creuse.", "corriger": "S'arrêter plus haut, ou descendre une jambe à la fois. [nous]" },
+    { "quoi": "Les jambes tombent.", "corriger": "Compter quatre secondes. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos : les jambes sont lourdes et tirent sur lui dès que le ventre lâche. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos : préférer un talon au sol à la fois. [nous]",
+    "Après un accouchement, si une bosse apparaît au milieu du ventre : version plus facile. Les abdominaux réduisent peu l'écartement, sans l'aggraver dans l'essai qui l'a mesuré avec des relevés de buste. [gluppe-2023] [benjamin-2023] [nous]"
+  ],
+  "videos": ["yt-abaisse-mobility"]
+}

@@ -1,0 +1,23 @@
+{
+  "noms": ["Cat-cow", "Marjaryasana-bitilasana", "Katze-Kuh", "キャットアンドカウ", "猫牛式"],
+  "anatomie": [
+    "La colonne se plie et se déplie tout entière, sans porter le poids du buste. Les muscles y travaillent à moins de 20 % de leur maximum. [dewan-2023]"
+  ],
+  "technique": [
+    "Le mouvement part du bassin et arrive à la tête en dernier. [nous]",
+    "Suivre son souffle : creuser en inspirant, arrondir en soufflant. [nous]",
+    "Rester dans une amplitude agréable, sans pousser au bout. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Seule la nuque bouge.", "corriger": "Regarder le sol et ne bouger que le bassin pendant quelques tours. [nous]" },
+    { "quoi": "Les coudes plient.", "corriger": "Repousser le sol. [nous]" }
+  ],
+  "risques": [
+    "Très peu de charge. [nous]"
+  ],
+  "prudence": [
+    "Hernie discale en crise, nuque blessée : très petite amplitude, sans douleur. [nous]",
+    "Poignets sensibles : sur les poings ou sur les avant-bras. [polovinets-2018]"
+  ],
+  "videos": ["yt-chat-hinge"]
+}

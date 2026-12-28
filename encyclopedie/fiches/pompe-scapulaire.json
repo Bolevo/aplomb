@@ -1,0 +1,23 @@
+{
+  "noms": ["Scapular push-up", "Push-up plus", "肩胛俯卧撑"],
+  "anatomie": [
+    "Le dentelé antérieur plaque l'omoplate et l'écarte de la colonne. Il travaille beaucoup quand on repousse le sol bras tendus. [kang-2019]",
+    "Il guide l'omoplate quand le bras se lève : c'est pourquoi les kinés le renforcent si souvent. [escamilla-2009] [nous]"
+  ],
+  "technique": [
+    "Mains à la largeur des épaules, sur un sol stable. [kang-2019]",
+    "Le mouvement fait quelques centimètres ; les coudes ne plient pas. [nous]",
+    "Repousser jusqu'à arrondir un peu le haut du dos. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les coudes plient.", "corriger": "Imaginer la poitrine qui descend entre les épaules. [nous]" },
+    { "quoi": "Les épaules montent vers les oreilles.", "corriger": "Éloigner les épaules des oreilles avant de commencer. [nous]" }
+  ],
+  "risques": [
+    "Peu de charge. Le poignet est en extension. [polovinets-2018]"
+  ],
+  "prudence": [
+    "Poignet ou épaule sensible : contre un mur, ou à quatre pattes. [nous]"
+  ],
+  "videos": []
+}

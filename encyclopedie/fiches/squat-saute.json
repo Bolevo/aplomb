@@ -1,0 +1,27 @@
+{
+  "noms": ["Jump squat", "Squat jump", "ジャンプスクワット"],
+  "comme": "squat",
+  "anatomie": [
+    "Les cuisses et les fessiers poussent, les mollets finissent le geste. À la réception, les mêmes muscles freinent. [nous]",
+    "S'entraîner à sauter améliore la détente et le rebond, surtout après sept semaines. [ramirez-2023]",
+    "Après 60 ans aussi, les essais n'ont pas relevé plus de blessures. [vetrovsky-2019]"
+  ],
+  "technique": [
+    "Savoir d'abord faire un squat et se réceptionner, puis de petits sauts. La hauteur vient en dernier. [ace-squat-saute]",
+    "Toucher le sol par le milieu ou l'avant du pied, puis poser le talon, sans bruit : genoux souples, hanches en arrière. [ace-squat-saute] [nous]",
+    "Chercher une réception douce suffit : une seule séance de consignes fait déjà plier davantage les genoux. [bathe-2023]"
+  ],
+  "erreurs": [
+    { "quoi": "La réception est raide ou bruyante.", "corriger": "Plier les hanches et les genoux dès que le pied touche le sol, et sauter moins haut. [ace-squat-saute]" },
+    { "quoi": "Les genoux rentrent à la réception.", "corriger": "Revenir au squat, genoux dans l'axe des pieds, avant de sauter de nouveau. [nous]" }
+  ],
+  "risques": [
+    "Le genou : chez de jeunes joueuses, celles qui atterrissaient en pliant peu les hanches se sont plus souvent rompu le ligament croisé. Le test prédit mal qui se blessera. [leppanen-2017]",
+    "Les tendons d'Achille et de la rotule, et le tibia, quand on saute beaucoup d'un coup après une longue pause. [nous]"
+  ],
+  "prudence": [
+    "Tendon douloureux, entorse récente ou genou qui gonfle : garder le squat, sans saut. [nous]",
+    "En surpoids ou après une longue inactivité : monter sur la pointe des pieds à la place du saut. [nous]"
+  ],
+  "videos": ["yt-saut-hss"]
+}

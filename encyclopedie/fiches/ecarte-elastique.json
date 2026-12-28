@@ -1,0 +1,22 @@
+{
+  "noms": ["Band pull-apart", "バンドプルアパート"],
+  "anatomie": [
+    "L'arrière de l'épaule, les rhomboïdes et le milieu du trapèze ouvrent les bras. [nous]",
+    "À plat ventre, c'est l'un des deux gestes qui font le plus travailler le milieu du trapèze, bras tournés vers l'extérieur. [ekstrom-2003]"
+  ],
+  "technique": [
+    "Paumes vers le haut, l'épaule a plus de place. [ekstrom-2003] [nous]",
+    "Les côtes restent basses quand les bras s'ouvrent. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos se cambre.", "corriger": "Écarter moins, un pied devant l'autre. [nous]" },
+    { "quoi": "L'élastique ramène les bras d'un coup.", "corriger": "Freiner trois secondes. [nous]" }
+  ],
+  "risques": [
+    "Peu de charge. Un élastique usé peut casser. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse : bras un peu plus bas que l'horizontale. [nous]"
+  ],
+  "videos": ["yt-ecarte-hinge"]
+}

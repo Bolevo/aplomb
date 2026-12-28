@@ -1,0 +1,23 @@
+{
+  "noms": ["Half split", "Ardha hanumanasana", "半神猴式"],
+  "anatomie": [
+    "Les ischio-jambiers de la jambe avant s'étirent, bassin basculé vers l'avant ; pointe levée, le mollet aussi. [nous]"
+  ],
+  "technique": [
+    "C'est le nombril qui avance, pas la tête. [nous]",
+    "Plier un peu le genou avant déplace l'étirement vers le milieu de la cuisse. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'arrondit pour descendre.", "corriger": "Poser les mains sur deux livres. [nous]" },
+    { "quoi": "La hanche avant part devant.", "corriger": "Reculer la hanche de la jambe tendue. [nous]" }
+  ],
+  "risques": [
+    "Le nerf sciatique, qui n'aime pas être tiré longtemps : des fourmillements demandent de plier le genou. [nous]"
+  ],
+  "prudence": [
+    "Sciatique : l'étirement des ischio-jambiers peut l'aggraver. [arthrite-dos]",
+    "Genou posé douloureux : un coussin dessous. [nous]",
+    "Élongation récente derrière la cuisse : attendre. [nous]"
+  ],
+  "videos": ["yt-demi-ecart-rise"]
+}

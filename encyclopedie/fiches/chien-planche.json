@@ -1,0 +1,21 @@
+{
+  "noms": ["Downward dog to plank", "Dog to plank flow"],
+  "anatomie": [
+    "Les épaules passent du bras tendu au-dessus de la tête à l'appui sous le corps ; le ventre freine l'arrivée en planche, l'arrière des jambes s'étire au retour. [nous]",
+    "Dans ces deux postures, l'oblique externe travaille assez pour se renforcer. [ni-2014]"
+  ],
+  "technique": [
+    "Les mains et les pieds ne bougent pas. [nous]",
+    "Le ventre se serre avant l'arrivée en planche. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin tombe en planche.", "corriger": "S'arrêter quand la ligne est droite. [nous]" }
+  ],
+  "risques": [
+    "Le poignet, en extension sous charge. [polovinets-2018]"
+  ],
+  "prudence": [
+    "Poignet douloureux : mains sur un meuble bas et stable. [nous]"
+  ],
+  "videos": []
+}

@@ -1,0 +1,23 @@
+{
+  "noms": ["World's greatest stretch", "Lunge with rotation", "最伟大拉伸"],
+  "anatomie": [
+    "La hanche arrière s'ouvre, la hanche avant se plie à fond, le haut du dos tourne : c'est pourquoi les coachs l'aiment tant avant un effort. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "Le coude descend le long du tibia, sans chercher le sol à tout prix. [nous]",
+    "Repousser le sol de la main d'appui pour ouvrir l'autre bras. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le genou avant tombe en dedans.", "corriger": "Le pousser contre le bras. [nous]" },
+    { "quoi": "Seul le bras bouge.", "corriger": "Tourner la poitrine vers le genou avant. [nous]" }
+  ],
+  "risques": [
+    "L'aine de la jambe avant, si l'on plonge d'un coup. [nous]"
+  ],
+  "prudence": [
+    "Hanche qui pince à l'aine : avancer le pied davantage, ou poser le genou arrière. [nous]",
+    "Poignet sensible : la main sur un livre épais ou un bloc. [nous]"
+  ],
+  "videos": ["yt-fente-rotation-squatu"]
+}

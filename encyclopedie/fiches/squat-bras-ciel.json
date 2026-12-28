@@ -1,0 +1,21 @@
+{
+  "noms": ["Squat to calf raise with reach", "Squat to overhead reach"],
+  "comme": "squat",
+  "anatomie": [
+    "Au squat s'ajoutent la montée sur la pointe des pieds et les bras levés : plus de muscles en mouvement, et le cœur accélère davantage. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet enchaînement. [nous]"
+  ],
+  "technique": [
+    "Les bras montent devant soi, puis au-dessus de la tête, sans cambrer. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'arrondit pour toucher le sol.", "corriger": "Laisser les mains s'arrêter plus haut. [nous]" }
+  ],
+  "risques": [
+    "L'équilibre, quand on monte vite sur la pointe des pieds. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse : les bras s'arrêtent devant soi. [nous]"
+  ],
+  "videos": []
+}

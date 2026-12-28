@@ -87,7 +87,7 @@ jobs:
   # the app in real browsers: Chrome's engine, and Safari's
   navigateur:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30 # five usually; some days what Safari needs from Ubuntu takes fifteen to arrive
     strategy:
       fail-fast: false
       matrix:

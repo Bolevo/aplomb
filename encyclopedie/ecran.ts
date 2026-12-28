@@ -56,18 +56,20 @@ function trier() {
     if (nombre) nombre.textContent = String(m);
   }
 }
+/** La hauteur où la liste commence, sous la barre ; un demi-pixel plus haut, la barre se décolle. */
+const debut = () => Math.ceil($('.page').getBoundingClientRect().top + scrollY) - haut();
 /** Un champ vient de changer : la liste repart de son début, sous la barre, qui ne bouge pas. */
 function filtrer() {
   const p = new URLSearchParams(champs.filter((c) => c.value.trim()).map((c) => [c.name, c.value.trim()]));
   if (vue === 'tout') p.set(TOUT, '1');
-  aller(adresse(p), true, () => {
-    const debut = Math.ceil($('.page').getBoundingClientRect().top + scrollY) - haut(); // un demi-pixel plus haut, la barre se décolle
-    if (scrollY > debut) scrollTo(0, debut);
-  });
+  aller(adresse(p), true, () => scrollY > debut() && scrollTo(0, debut()));
 }
+/** On demande à voir le résultat : depuis le haut de la page, il est encore plus bas que l'écran. */
+const voirListe = () => scrollY < debut() && scrollTo(0, debut());
 formulaire.addEventListener('input', filtrer);
 formulaire.addEventListener('reset', () => setTimeout(filtrer));
-formulaire.addEventListener('submit', (e) => { e.preventDefault(); (document.activeElement as HTMLElement).blur(); }); // le clavier se range
+formulaire.addEventListener('submit', (e) => { e.preventDefault(); (document.activeElement as HTMLElement).blur(); voirListe(); }); // le clavier se range
+$('[data-resultat]').addEventListener('click', voirListe);
 
 // ───────────── Où l'on est. Tout se lit dans l'adresse, et la page s'y conforme : les filtres et « tout déplié » avant
 // le #, un exercice ou un endroit après. Un lien s'envoie donc tel quel, et le bouton Retour ramène où l'on était.

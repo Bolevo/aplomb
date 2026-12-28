@@ -95,6 +95,22 @@ test('the filters say what they do, and what they did', async ({ page }) => {
   expect(await page.locator('main article:visible').count()).toBeGreaterThan(n);
 });
 
+test('from the top of the page, asking for the result shows it', async ({ page }) => {
+  await page.goto('./encyclopedie.html');
+  const premier = page.locator('main article:visible').first(), barre = page.locator('aside');
+  const filtrer = page.getByRole('button', { name: 'Filtrer' });
+  await filtrer.scrollIntoViewIfNeeded(); // on a short screen, the title and what it says take all of it
+  await toucher(page, filtrer);
+  await page.getByLabel('Zone à ménager').selectOption('genoux');
+  await toucher(page, page.locator('[data-resultat]'));
+  await expect(premier).toBeInViewport({ ratio: 1 });
+  await expect.poll(async () => Math.abs((await barre.boundingBox())!.y)).toBeLessThan(1); // just under the top, not further
+  await page.goto('./encyclopedie.html');
+  await page.getByRole('searchbox').fill('squat');
+  await page.keyboard.press('Enter');
+  await expect(premier).toBeInViewport({ ratio: 1 });
+});
+
 test('everything unfolds and folds again around the exercise one was looking at', async ({ page }) => {
   await page.goto('./encyclopedie.html?position=debout');
   const ligne = page.locator('#chaise summary'), haut = async () => Math.round((await ligne.boundingBox())!.y);

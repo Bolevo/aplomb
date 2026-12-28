@@ -98,7 +98,9 @@ test('the filters say what they do, and what they did', async ({ page }) => {
 test('from the top of the page, asking for the result shows it', async ({ page }) => {
   await page.goto('./encyclopedie.html');
   const premier = page.locator('main article:visible').first(), barre = page.locator('aside');
-  await toucher(page, page.getByRole('button', { name: 'Filtrer' }));
+  const filtrer = page.getByRole('button', { name: 'Filtrer' });
+  await filtrer.scrollIntoViewIfNeeded(); // on a short screen, the title and what it says take all of it
+  await toucher(page, filtrer);
   await page.getByLabel('Zone à ménager').selectOption('genoux');
   await toucher(page, page.locator('[data-resultat]'));
   await expect(premier).toBeInViewport({ ratio: 1 });

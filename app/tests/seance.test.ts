@@ -227,7 +227,7 @@ describe('the sessions of exercices/', async () => {
       const dits = e.filter((x) => x.type === 'voix').map((x) => texteDe(x.cle)!);
       expect(dits[0]).toBe(texteDe(tapis ? 'app.debut' : 'app.debut.debout'));
       expect(dits.at(-1)).toBe(texteDe(tapis ? 'app.fin' : 'app.fin.debout'));
-      if (!tapis) expect(dits.filter((x) => /tapis|relever|allonge/i.test(x))).toEqual([]);
+      if (!tapis) expect(dits.filter((x) => /tapis|relever|allongez-vous/i.test(x))).toEqual([]);
       expect(f.segments.length).toBeGreaterThan(1);
       expect(Math.abs(f.total / 60 - minutes)).toBeLessThan(1.5);
       for (const g of f.segments) {

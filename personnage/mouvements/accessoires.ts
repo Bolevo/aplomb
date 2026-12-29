@@ -16,11 +16,11 @@ const coussin = (en: [number, number, number], sens: 'long' | 'travers', long: n
 export const OPTIONS: Record<string, Partial<Record<'poids' | 'elastique' | 'coussin', Option>>> = {
   insecte: { poids: deux }, 'insecte-double': { poids: deux }, squat: { poids: deux }, 'squat-pause': { poids: deux },
   'fente-arriere': { poids: cotes }, 'fente-statique': { poids: cotes },
-  'fente-genou': { poids: deux }, 'charniere-une-jambe': { poids: deux }, 'pointes-pieds': { poids: deux }, 'pointe-une-jambe': { poids: deux }, 'cercles-bras': { poids: deux }, 'battements-bras': { poids: deux },
+  'fente-genou': { poids: deux }, 'charniere-une-jambe': { poids: deux }, 'pointes-pieds': { poids: deux }, 'pointe-une-jambe': { poids: deux }, 'cercles-bras': { poids: deux }, 'battements-bras': { poids: deux }, 'envol-penche': { poids: deux },
   charniere: { poids: { ...deux, pose: pendus }, elastique: { ...entre('mainG', 'pieds', 'mainD'), pose: pendus } },
   'squat-sumo': { poids: ensemble }, 'rotation-assise': { poids: ensemble },
   'lateral-rotation': { poids: { objets: [{ quoi: 'poids', mains: 'G' }], pose: { brasG: { poing: 1 } } } }, // the arm on top, when lying on the right
-  pont: { elastique: genoux }, coquillage: { elastique: genoux }, 'jambe-cote': { elastique: genoux }, 'talon-ciel': { elastique: genoux },
+  pont: { elastique: genoux }, coquillage: { elastique: genoux }, 'jambe-cote': { elastique: genoux }, 'talon-ciel': { elastique: genoux }, 'jambe-arriere': { elastique: genoux }, 'jambe-ecartee': { elastique: genoux },
   'enroulement-complet': { elastique: entre('mainG', 'pieds', 'mainD') }, 'pince-assise': { elastique: entre('mainG', 'pieds', 'mainD') },
   'tirage-ventre': { elastique: entre('mainG', 'mainD') }, 'ischios-dos': { elastique: { ...entre('mainG', 'piedD', 'mainD'), pose: { brasD: { lev: 62, plan: 4, coude: 40, paume: 0, poing: 0.9 }, brasG: { lev: 62, plan: 4, coude: 40, paume: 0, poing: 0.9 } } } },
   'figure-quatre': { elastique: entre('mainG', 'cuisseG', 'mainD') }, 'fente-quadriceps': { elastique: entre('mainG', 'piedG') }, 'quadriceps-cote': { elastique: entre('mainD', 'piedD') },

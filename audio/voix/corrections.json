@@ -17,6 +17,9 @@
  "Allongez-vous sur le dos, pieds à plat, mains derrière la tête.": {
   "graine": 124
  },
+ "Approchez le bras de la poitrine, épaule basse, et respirez.": {
+  "graine": 142
+ },
  "Appuyez surtout sur la jambe avant.": {
   "graine": 111,
   "autres": [
@@ -36,11 +39,23 @@
  "Avancez le bassin, levez les bras, et respirez dans l’avant de la hanche.": {
   "graine": 108
  },
+ "Avancez le genou avant pour aller plus loin.": {
+  "graine": 142
+ },
  "Avant-bras, genoux et pieds au sol, coudes sous les épaules.": {
   "graine": 124
  },
+ "Bras croisé devant": {
+  "graine": 142
+ },
+ "Bras en V, buste penché": {
+  "graine": 142
+ },
  "Bras et jambes levés": {
   "graine": 106
+ },
+ "Bras tirés au genou": {
+  "graine": 142
  },
  "Burpee avec pompe": {
   "dire": "Beurpi avec pompe"
@@ -57,6 +72,9 @@
  "Buste penché, dos plat, coudes contre les côtes.": {
   "graine": 118
  },
+ "C'est terminé. Prenez un instant avant de repartir.": {
+  "graine": 144
+ },
  "C'est terminé. Prenez votre temps pour vous relever.": {
   "autres": [
    127,
@@ -69,14 +87,38 @@
  "Chaise": {
   "graine": 110
  },
+ "Chaise, cheville croisée": {
+  "graine": 142
+ },
  "Changez de jambe à chaque souffle, l’autre s’allonge loin devant, sans se poser.": {
   "graine": 125
  },
  "Chat et vache": {
   "graine": 113
  },
+ "Coude vers le ciel": {
+  "graine": 142
+ },
  "Course en planche": {
   "graine": 108
+ },
+ "De l’autre main, amenez doucement le coude vers la tête, et respirez.": {
+  "graine": 142
+ },
+ "Debout sur une jambe, attrapez l’autre pied derrière vous.": {
+  "graine": 142
+ },
+ "Debout sur une jambe, l’autre genou levé.": {
+  "graine": 142
+ },
+ "Debout sur une jambe, l’autre genou à hauteur de hanche, les deux mains dessus.": {
+  "graine": 142
+ },
+ "Debout sur une jambe, mains sur les hanches, buste un peu penché.": {
+  "graine": 142
+ },
+ "Debout sur une jambe, mains sur les hanches.": {
+  "graine": 142
  },
  "Debout, bras le long du corps, coudes souples.": {
   "graine": 118
@@ -84,8 +126,20 @@
  "Debout, bras le long du corps, paumes vers l’avant.": {
   "graine": 118
  },
+ "Debout, bras ouverts à hauteur d’épaules.": {
+  "graine": 142
+ },
+ "Debout, bras ouverts, coudes pliés, mains vers le ciel.": {
+  "graine": 142
+ },
+ "Debout, bras relâchés.": {
+  "graine": 144
+ },
  "Debout, bras tendus devant, à hauteur d’épaules.": {
   "graine": 118
+ },
+ "Debout, bras vers le ciel, mains jointes.": {
+  "graine": 142
  },
  "Debout, bras vers le ciel.": {
   "graine": 110,
@@ -99,6 +153,24 @@
  "Debout, de l’espace derrière vous.": {
   "graine": 103
  },
+ "Debout, doigts croisés derrière le dos, bras longs.": {
+  "graine": 143
+ },
+ "Debout, genoux souples, doigts croisés devant la poitrine.": {
+  "graine": 142
+ },
+ "Debout, genoux souples, mains sur le ventre.": {
+  "graine": 142
+ },
+ "Debout, mains derrière la tête, coudes ouverts.": {
+  "graine": 142
+ },
+ "Debout, paumes l’une contre l’autre devant la poitrine, coudes hauts.": {
+  "graine": 142
+ },
+ "Debout, pieds bien écartés.": {
+  "graine": 142
+ },
  "Debout, pieds presque joints.": {
   "graine": 127
  },
@@ -108,8 +180,38 @@
  "Debout, pieds sous les hanches, genoux souples.": {
   "graine": 118
  },
+ "Debout, pieds sous les hanches.": {
+  "graine": 142
+ },
+ "Debout, pieds écartés, mains jointes en haut, sur le côté.": {
+  "graine": 142
+ },
+ "Debout, planche, épaules": {
+  "graine": 142
+ },
+ "Debout, un bras en travers de la poitrine, l’autre le tient.": {
+  "graine": 142
+ },
+ "Debout, un bras vers le ciel, l’autre main sur la hanche.": {
+  "graine": 142
+ },
+ "Debout, un talon posé devant, jambe tendue, l’autre genou plié.": {
+  "graine": 142
+ },
+ "Debout, une cheville posée sur l’autre cuisse, au-dessus du genou.": {
+  "graine": 142
+ },
+ "Debout, une main entre les omoplates, coude vers le ciel.": {
+  "graine": 142
+ },
+ "Demi-lune": {
+  "graine": 144
+ },
  "Descendez les coudes vers les côtes en écartant les mains, puis remontez lentement.": {
   "graine": 107
+ },
+ "Descendez les mains en diagonale vers la hanche opposée en soufflant, puis remontez.": {
+  "graine": 142
  },
  "Descendez tant que les talons restent au sol.": {
   "graine": 136
@@ -155,8 +257,17 @@
    116
   ]
  },
+ "Enroulé croisé debout": {
+  "graine": 142
+ },
+ "Enroulé de côté debout": {
+  "graine": 142
+ },
  "Enroulé debout": {
   "graine": 105
+ },
+ "Envol, buste penché": {
+  "graine": 142
  },
  "Envoyez le talon loin devant.": {
   "graine": 103
@@ -167,12 +278,24 @@
  "Fente arrière": {
   "graine": 106
  },
+ "Fente haute": {
+  "graine": 142
+ },
+ "Flexion de côté debout": {
+  "graine": 142
+ },
+ "Fléchissez le pied posé sur la cuisse.": {
+  "graine": 142
+ },
  "Gardez l'élastique.": {
   "graine": 111,
   "autres": [
    112,
    110
   ]
+ },
+ "Gardez la pression jusqu’au bout.": {
+  "graine": 142
  },
  "Gardez le coussin.": {
   "graine": 112,
@@ -193,11 +316,17 @@
  "Gardez les talons au sol.": {
   "graine": 140
  },
+ "Genou contre mains": {
+  "graine": 142
+ },
  "Genou souple plutôt que bassin décollé.": {
   "dire": "Genou souple plutau que bassin décollé."
  },
  "Grenouille": {
   "graine": 115
+ },
+ "Haut du dos arrondi": {
+  "graine": 142
  },
  "Inspirez en allongeant bras et jambes en diagonale, soufflez en revenant.": {
   "graine": 125
@@ -218,17 +347,29 @@
  "Intérieur de cuisse": {
   "graine": 103
  },
+ "Jambe arrière, debout": {
+  "graine": 142
+ },
+ "Jambe de côté, debout": {
+  "graine": 142
+ },
  "Jambe vers le ciel": {
   "graine": 103
  },
  "La nage": {
   "graine": 116
  },
+ "La pointe du pied revient vers vous.": {
+  "graine": 142
+ },
  "La réception est silencieuse.": {
   "graine": 129
  },
  "La sirène": {
   "graine": 103
+ },
+ "La tête reste droite.": {
+  "graine": 142
  },
  "Laissez l'élastique de côté.": {
   "graine": 111,
@@ -247,6 +388,15 @@
  "Le bas du dos ne décolle pas.": {
   "graine": 101
  },
+ "Le buste et les bras tournent ensemble.": {
+  "graine": 142
+ },
+ "Le buste reste de face.": {
+  "graine": 142
+ },
+ "Le bûcheron": {
+  "graine": 142
+ },
  "Le cent": {
   "dire": "Le sang",
   "graine": 115
@@ -256,6 +406,15 @@
  },
  "Le corps descend d’un bloc.": {
   "graine": 109
+ },
+ "Le dos reste long, le ventre rentré.": {
+  "graine": 142
+ },
+ "Le dos reste long, même si la jambe monte moins.": {
+  "graine": 142
+ },
+ "Le genou d’appui reste souple.": {
+  "graine": 142
  },
  "Le mouvement coule, sans à-coup.": {
   "graine": 128
@@ -269,11 +428,20 @@
  "Le talon mène, pas les orteils.": {
   "graine": 109
  },
+ "Les bras prolongent le dos.": {
+  "graine": 142
+ },
+ "Les deux pieds pointent devant.": {
+  "graine": 142
+ },
  "Les fesses restent au sol.": {
   "graine": 127
  },
  "Les fessiers restent souples.": {
   "graine": 128
+ },
+ "Les genoux restent côte à côte.": {
+  "graine": 142
  },
  "Les genoux restent immobiles.": {
   "graine": 127
@@ -287,6 +455,18 @@
  "Les hanches restent au-dessus des genoux.": {
   "graine": 126
  },
+ "Les mains restent en arrière, dans le plan du dos.": {
+  "graine": 142
+ },
+ "Les omoplates se rapprochent.": {
+  "graine": 142
+ },
+ "Les omoplates s’écartent.": {
+  "graine": 142
+ },
+ "Les pouces vers le ciel.": {
+  "graine": 142
+ },
  "Les talons restent au sol.": {
   "graine": 124
  },
@@ -296,11 +476,23 @@
  "Levez la jambe et le bras du dessus, et tenez.": {
   "graine": 107
  },
+ "Levez les bras devant vous, ouverts en V, tenez, puis redescendez.": {
+  "graine": 142
+ },
+ "Levez l’autre jambe sur le côté en soufflant, redescendez sans la poser.": {
+  "graine": 142
+ },
+ "Levez l’autre jambe tendue derrière vous, puis redescendez sans la poser.": {
+  "graine": 142
+ },
  "Levez un bras et la jambe opposée, tenez, reposez, puis changez.": {
   "graine": 101
  },
  "Levez une jambe en soufflant, reposez, puis changez, sans baisser le bassin.": {
   "graine": 106
+ },
+ "Levez une jambe tendue devant, la main opposée va vers le pied, puis changez.": {
+  "graine": 142
  },
  "Levez.": {
   "graine": 106,
@@ -308,6 +500,9 @@
    112,
    110
   ]
+ },
+ "L’ange, debout": {
+  "graine": 142
  },
  "L’arbre": {
   "graine": 135
@@ -318,14 +513,44 @@
  "L’autre jambe reste tendue.": {
   "graine": 109
  },
+ "Main au pied opposé": {
+  "graine": 143
+ },
+ "Mains au sol, avancez jusqu’à la planche, faites deux pompes, reculez et remontez.": {
+  "graine": 142
+ },
+ "Mains au sol, avancez jusqu’à la planche, tenez deux souffles, reculez et remontez.": {
+  "graine": 142
+ },
+ "Mains au sol, avancez jusqu’à la planche, touchez chaque épaule, reculez et remontez.": {
+  "graine": 142
+ },
  "Mains un peu plus larges que les épaules, genoux et pieds au sol.": {
   "graine": 124
  },
  "Marche des mains": {
   "graine": 101
  },
+ "Mettez-vous debout. On commence.": {
+  "graine": 145
+ },
  "Mieux vaut lent et propre que rapide.": {
   "graine": 108
+ },
+ "Mollet étiré": {
+  "graine": 142
+ },
+ "Montez les bras en soufflant, puis tirez les coudes vers les côtes.": {
+  "graine": 142
+ },
+ "Montez un genou et tirez les mains de chaque côté en soufflant, puis grandissez-vous.": {
+  "graine": 142
+ },
+ "Montez un genou et tournez le buste vers lui en soufflant, tenez, puis changez.": {
+  "graine": 142
+ },
+ "Montez un genou par le côté, vers le coude du même côté, reposez, puis changez.": {
+  "graine": 142
  },
  "Montez une main après l’autre, bras tendus, puis redescendez. Changez de main à chaque tour.": {
   "graine": 108
@@ -342,6 +567,12 @@
    127,
    130
   ]
+ },
+ "Nuque, debout": {
+  "graine": 144
+ },
+ "Oiseau-chien debout": {
+  "graine": 142
  },
  "On est à la moitié.": {
   "graine": 112,
@@ -362,6 +593,9 @@
    113
   ]
  },
+ "Ouvrez les bras de chaque côté en soufflant, tenez, puis redescendez.": {
+  "graine": 142
+ },
  "Pas de côté, bras levés": {
   "graine": 101
  },
@@ -370,6 +604,9 @@
  },
  "Passez l’élastique sous vos pieds, une extrémité dans chaque main.": {
   "graine": 118
+ },
+ "Paumes pressées": {
+  "graine": 142
  },
  "Penchez le buste pendant que l’autre jambe s’allonge derrière, puis remontez.": {
   "dire": "Panchez le buste pendant que l’autre jambe s’allonge derrière, puis remontez."
@@ -389,8 +626,27 @@
  "Penchez-vous depuis les hanches, et relâchez un peu plus à chaque souffle.": {
   "dire": "Panchez-vous depuis les hanches, et relâchez un peu plus à chaque souffle."
  },
+ "Penchez-vous depuis les hanches, mains au sol ou sur les tibias, et respirez.": {
+  "graine": 148,
+  "dire": "Panchez-vous depuis les hanches, mains au sol ou sur les tibias, et respirez."
+ },
+ "Penchez-vous lentement d’un côté, revenez au centre en soufflant, puis changez.": {
+  "graine": 146,
+  "dire": "Panchez-vous lentement d’un côté, revenez au centre en soufflant, puis changez."
+ },
+ "Penchez-vous vers la main sur la hanche, et respirez dans les côtes.": {
+  "graine": 148,
+  "dire": "Panchez-vous vers la main sur la hanche, et respirez dans les côtes."
+ },
+ "Penchez-vous, allongez cette jambe derrière et le bras opposé devant, puis revenez.": {
+  "graine": 148,
+  "dire": "Panchez-vous, allongez cette jambe derrière et le bras opposé devant, puis revenez."
+ },
  "Penchez.": {
   "dire": "Panchez."
+ },
+ "Penché, jambes écartées": {
+  "graine": 142
  },
  "Pigeon": {
   "graine": 113
@@ -420,11 +676,20 @@
  "Planche": {
   "graine": 114
  },
+ "Planche depuis debout": {
+  "graine": 142
+ },
  "Planche, bras et jambe": {
   "graine": 132
  },
  "Planche, main à l’épaule": {
   "graine": 101
+ },
+ "Pliez les genoux en descendant.": {
+  "graine": 142
+ },
+ "Pliez les genoux pour poser les mains.": {
+  "graine": 142
  },
  "Pliez un genou, deux petits coups vers la fesse, reposez la jambe, puis changez.": {
   "graine": 125
@@ -432,8 +697,14 @@
  "Pliez.": {
   "graine": 105
  },
+ "Poitrine ouverte, debout": {
+  "graine": 142
+ },
  "Pompe": {
   "graine": 77
+ },
+ "Pompe depuis debout": {
+  "graine": 144
  },
  "Pompe plongée": {
   "graine": 107
@@ -454,8 +725,20 @@
    110
   ]
  },
+ "Poussez fort, sans bloquer le souffle.": {
+  "graine": 142
+ },
+ "Poussez le talon arrière dans le sol, et respirez.": {
+  "graine": 142
+ },
  "Poussez les hanches vers l’avant.": {
   "dire": "Poussez les hanches, vers l’avant."
+ },
+ "Poussez les mains contre la cuisse et la cuisse contre les mains, sans bouger.": {
+  "graine": 142
+ },
+ "Poussez les mains loin devant, arrondissez le haut du dos, et respirez.": {
+  "graine": 142
  },
  "Poussez.": {
   "graine": 116,
@@ -474,6 +757,18 @@
  "Prenez un seul poids, à deux mains, devant la poitrine.": {
   "graine": 118
  },
+ "Pressez fort les paumes, tendez les bras devant vous, puis ramenez sans relâcher.": {
+  "graine": 142
+ },
+ "Quadriceps, debout": {
+  "graine": 142
+ },
+ "Reculez les hanches comme pour vous asseoir, dos long, et respirez.": {
+  "graine": 142
+ },
+ "Reculez les hanches, buste penché, dos long, et respirez.": {
+  "graine": 142
+ },
  "Refermez plus lentement que vous n’ouvrez.": {
   "graine": 127
  },
@@ -490,6 +785,12 @@
    114
   ]
  },
+ "Rentrez le bassin, montez les bras, et respirez.": {
+  "graine": 142
+ },
+ "Rentrez le menton.": {
+  "graine": 142
+ },
  "Revenez.": {
   "autres": [
    117,
@@ -503,8 +804,17 @@
   "dire": "Serrez, en haut.",
   "graine": 103
  },
+ "Souffle calme, debout": {
+  "graine": 142
+ },
  "Soufflez en allongeant bras et jambes ensemble, sans les poser, inspirez en revenant.": {
   "graine": 124
+ },
+ "Soufflez en levant la jambe.": {
+  "graine": 142
+ },
+ "Soufflez quand la taille se raccourcit.": {
+  "graine": 142
  },
  "Soufflez.": {
   "graine": 110,
@@ -588,6 +898,9 @@
  "Sur le ventre, pieds au sol, poitrine décollée, bras devant.": {
   "graine": 125
  },
+ "Talon devant": {
+  "graine": 143
+ },
  "Tendez les bras jusqu’au bout.": {
   "graine": 126
  },
@@ -605,6 +918,9 @@
    115
   ]
  },
+ "Tenez au-dessus du coude.": {
+  "graine": 142
+ },
  "Tenez les chevilles si c’est plus simple.": {
   "graine": 109
  },
@@ -614,6 +930,9 @@
    112,
    110
   ]
+ },
+ "Tirez comme si l’air résistait.": {
+  "graine": 142
  },
  "Tirez les coudes en arrière en soufflant, tenez, puis redescendez.": {
   "graine": 109
@@ -635,6 +954,12 @@
  },
  "Tout le poids sur la jambe avant.": {
   "graine": 107
+ },
+ "Un pied loin derrière, jambe tendue, mains sur la cuisse avant.": {
+  "graine": 142
+ },
+ "Un pied loin derrière, talon levé, genou avant plié.": {
+  "graine": 142
  },
  "Une dernière.": {
   "graine": 113,
@@ -660,5 +985,8 @@
  },
  "À quatre pattes, orteils retournés.": {
   "graine": 129
+ },
+ "Éloignez les mains du dos, ouvrez la poitrine, et respirez.": {
+  "graine": 142
  }
 }

@@ -51,11 +51,16 @@ test('a hand that turns over rolls, it does not flip in one image', () => {
     avant = main;
   }
 });
+/** Those that follow one another: with a mat, half of them, in six lots; without one, each of those that only come then. */
+const debout = new Set(exercices.filter((e) => e.position === 'debout').map((e) => e.id)), sansTapis = new Set(exercices.filter((e) => 'sansTapis' in e && e.sansTapis).map((e) => e.id));
+const suivant = (l: string[], i: number): [string, string | null] => [l[i], i % 3 ? l[(i * 37 + 11) % l.length] : null];
+const avec = noms.filter((n) => !sansTapis.has(n)), sans = noms.filter((n) => debout.has(n));
+const PAIRES = [...Array.from({ length: 6 }, (_, lot) => avec.flatMap((_, i) => (i % 12 === lot ? [suivant(avec, i)] : []))), sans.flatMap((n, i) => (sansTapis.has(n) ? [suivant(sans, i)] : []))];
 /** The way a body goes, between two exercises. */
-test.each(Array.from({ length: 6 }, (_, i) => i))('between two exercises, the body stays whole and on the floor (%i)', (lot) => {
+test.each(PAIRES.map((l, i) => [i, l] as const))('between two exercises, the body stays whole and on the floor (%i)', (_, l) => {
   const E = new Etat(), F = new Etat();
-  for (let i = lot; i < noms.length; i += 12) {
-    const a = bout(noms[i], 'D', true), b = i % 3 ? bout(noms[(i * 37 + 11) % noms.length], 'D', false) : bout(noms[i], 'G', false), titre = `${noms[i]} > ${i % 3 ? noms[(i * 37 + 11) % noms.length] : 'other side'}`;
+  for (const [de, vers] of l) {
+    const a = bout(de, 'D', true), b = vers ? bout(vers, 'D', false) : bout(de, 'G', false), titre = `${de} > ${vers ?? 'other side'}`;
     const ch = chemin(a, b), N = Math.round(ch.s * 30); let sous = 0, leve: Record<string, number> | null = null, y0 = 0;
     for (let k = 0; k <= N; k++) {
       const q = surChemin(ch, k / N); resoudrePassage(q.p, q.sol, E); const h = hauteurs(E), quand = `${titre} at ${(k / 30).toFixed(2)} / ${ch.s.toFixed(1)} s`;

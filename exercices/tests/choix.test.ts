@@ -80,7 +80,8 @@ describe('toutes les combinaisons de choix', () => {
   const r = hasard(7);
   const un = <T,>(l: readonly T[]) => l[Math.floor(r() * l.length)]!;
   const quelques = <T,>(l: readonly T[], p: number) => l.filter(() => r() < p);
-  const ids = Object.keys(EXERCICES);
+  // Ceux qui peuvent venir ici, où il y a un tapis : les autres ont leurs essais (tapis.test.ts).
+  const ids = Object.values(EXERCICES).filter((e) => !e.sansTapis).map((e) => e.id);
   const passes = [[], [], ...[1, 4, 12, 30].map((n) => passe(hasard(n), n))];
   const demandes: Demande[] = Array.from({ length: 260 }, (_, graine) => ({
     ...base, graine, historique: un(passes),

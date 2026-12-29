@@ -29,7 +29,8 @@ const bois = v(DEBOUT, { cap: 90, en: [0, 0.79, 0], jambes: pied(0, 0.26, 16) })
 const boisHaut = v(bois, { lacet: 14, rot: 38, incl: 6, buste: -2, trot: 4, tete: -10, ...hache(0.14, 0.5, 0.04) });
 const boisMi = v(bois, { en: [-0.05, 0.74, 0], pel: 6, buste: 10, tete: 8, ...hache(0.42, 0.06) });
 const boisBas = v(bois, { en: [-0.14, 0.63, 0], lacet: -10, pel: 22, buste: 32, rot: -34, tete: 34, ...hache(0.3, -0.26, -0.06) });
-const JOINTES_HAUT: Bras = { main: [0.03, 0.535, 0.03], sur: 'buste', versCoude: [0.2, 0, 1], doigts: [0, 1, -0.1], versPaume: [0, 0, -1], oriente: 'buste', poing: 0.1 };
+/** Said by its angles: from a place given for the hands, the arms would cross on their way down. */
+const JOINTES_HAUT: Bras = { lev: 164, plan: 54, coude: 58, rot: 26, doigts: [0, 1, -0.1], versPaume: [0, 0, -1], oriente: 'buste', poing: 0.1 };
 const fleche = v(deux, { bras: JOINTES_HAUT });
 const oiseau = v(surD, { jambeG: { lev: 88, genou: 94, pointe: 5 }, brasD: { lev: 56, plan: 4, coude: 76, paume: 0, poing: 0.4 }, brasG: { lev: -16, plan: 0, coude: 26, ecart: 12 } });
 const oiseauLoin = v(surD, { en: [-0.06, 0.812, 0.05], pel: 62, buste: 62, tete: 50, jambeG: { lev: 0, genou: 3, pointe: 4 }, brasD: { lev: 172, plan: 6, coude: 4, paume: 0, poing: 0.06 }, brasG: { lev: 10, plan: 80, coude: 8, paume: 0 } });
@@ -40,7 +41,7 @@ const pas = (g: number, d: number, k: number, up?: 'G' | 'D'): PoseDef => v(MARC
 const planche = v(pas(0.8, 0.8, 1), { en: [0.255, 0.4, 0], pel: 71, buste: 71, tete: 73 });
 const avancer: Cle[] = [[0.12, pas(-0.03, -0.22, 0.12, 'G')], [0.24, pas(0.14, -0.22, 0.26)], [0.36, pas(0.14, 0.12, 0.4, 'D')], [0.48, pas(0.14, 0.46, 0.55)], [0.6, pas(0.47, 0.46, 0.72, 'G')], [0.72, pas(0.8, 0.46, 0.92)], [0.86, v(planche, { brasD: { ...pas(0, 0.63, 0, 'D').brasD, main: [0.63, 0.1, 0.18] } })], [1, planche]];
 const reculer: Cle[] = [...avancer.slice(0, -1).reverse().map(([u, p]): Cle => [1 - u, p]), [1, MARCHE.pas(-0.22, -0.22, 0)]];
-const EPAULE: Bras = { main: [0.12, 0.05, -0.09], sur: 'buste', versCoude: [0.6, -0.8, 0.8], doigts: [-0.35, 0.35, -1], versPaume: [-1, -0.1, 0.2], poing: 0.15 };
+const EPAULE: Bras = { main: [0.146, 0.05, -0.08], sur: 'buste', versCoude: [0.6, -0.8, 0.8], doigts: [-0.35, 0.35, -1], versPaume: [-1, -0.1, 0.2], poing: 0.15 };
 /** The left hand first comes down from the shoulder. */
 const reposer = (l: Cle[]): Cle[] => [[0.2, planche], ...l.map(([u, p]): Cle => [0.2 + 0.8 * u, p])];
 const depuis = (milieu: Mouvement['phases'], retour = reculer): Mouvement => ({ ...debout, tour: 16, depart: MARCHE.debout, phases: { descendre: MARCHE.descendre, avancer, ...milieu, reculer: retour, derouler: MARCHE.derouler } });
@@ -84,13 +85,13 @@ export const SANS_TAPIS: Record<string, Mouvement> = {
   'mollet-debout': tenue(14, v(DEBOUT, { en: [0.03, 0.665, 0], pel: 20, buste: 26, tete: 14, jambeG: pied(0.3, 0.09), jambeD: { ...pied(-0.43, 0.09), versGenou: [1, 0, 0] }, ...surGenouG })),
   'fente-haute': tenue(16, v(DEBOUT, { en: [0.02, 0.61, 0], pel: 8, buste: -4, tete: -6, jambeG: pied(0.34, 0.09), jambeD: { balle: [-0.56, null, 0.09], pied: 58, solOrteils: 0, versGenou: [0.6, -1, 0] }, bras: { ...AU_CIEL, plan: 14 } })),
   'talon-devant': tenue(14, v(DEBOUT, { en: [-0.22, 0.7, 0], pel: 48, buste: 54, tete: 42, jambeG: pied(-0.1, 0.09), jambeD: { cheville: [0.22, null, 0.09], pied: -28, versGenou: [1, 1, 0] }, ...surGenouG })),
-  'grand-v': tenue(-8, v(DEBOUT, { cap: 90, en: [-0.12, 0.735, 0], pel: 104, buste: 128, tete: 156, jambes: pied(0, 0.44, 6), bras: { main: [0.2, null, 0.16], versCoude: [-0.6, 0.2, 1], ...MAIN_PLATE } })),
+  'grand-v': tenue(-8, v(DEBOUT, { cap: 90, en: [-0.12, 0.735, 0], pel: 104, buste: 128, tete: 156, jambes: pied(0, 0.44, 12), bras: { main: [0.41, null, 0.16], versCoude: [-0.6, 0.2, 1], ...MAIN_PLATE } })),
   'demi-lune': tenue(80, v(deux, { en: [0, 0.83, 0.03], incl: -28, tincl: -4, brasG: HANCHES, brasD: { main: [0.03, 0.535, 0.01], sur: 'buste', versCoude: [0, 0.3, 1], paume: 0, poing: 0.08 } })),
   'poitrine-debout': tenue(-40, v(deux, { pel: 2, buste: -8, tete: -6, bras: { main: [-0.24, 0.0, 0.02], sur: 'bassin', versCoude: [-0.6, 0.2, 1], paume: 0, poing: 0.6, epaule: [-4, -12] } })),
   'bras-croise': tenue(74, v(deux, { brasD: { main: [0.19, 0.08, -0.24], sur: 'buste', versCoude: [0.6, -0.5, 0.4], paume: 0, poing: 0.1 }, brasG: { main: [0.27, 0.05, 0.03], sur: 'buste', versCoude: [0.2, -1, 0.7], paume: 0, poing: 0.4 } })),
-  'coude-ciel': tenue(78, v(deux, { brasD: { main: [-0.15, 0.14, 0.03], sur: 'buste', versCoude: [0.1, 1, 0.4], paume: 0, poing: 0.1 }, brasG: { main: [-0.07, 0.35, -0.08], sur: 'buste', versCoude: [-0.2, 0.7, 1], paume: 0, poing: 0.3 } })),
+  'coude-ciel': tenue(78, v(deux, { brasD: { main: [-0.15, 0.14, 0.03], sur: 'buste', versCoude: [0.1, 1, 0.4], paume: 0, poing: 0.1 }, brasG: { main: [-0.08, 0.375, -0.06], sur: 'buste', versCoude: [1.1, 0.3, 0.7], paume: 0, poing: 0.55 } })),
   'chaise-croisee': tenue(40, v(DEBOUT, { en: [-0.24, 0.62, -0.04], pel: 42, buste: 44, tete: 26, jambeG: pied(0, 0.07), jambeD: { cheville: [0.075, -0.3, -0.05], sur: 'cuisse2', versGenou: [0.35, -0.2, 1], pointe: -10 }, bras: MAINS_JOINTES })),
   'nuque-debout': tenue(78, v(deux, { tincl: 30, brasG: { ...LE_LONG, epaule: [-6, 0] }, brasD: { main: [0.0, 0.235, -0.01], sur: 'tete', versCoude: [0.1, 0.5, 1], doigts: [0, -1, -0.62], versPaume: [0, -0.62, 1], poing: 0.1 } })),
   'dos-arrondi': tenue(22, v(deux, { en: [-0.03, 0.825, 0], pel: -8, buste: 26, haut: 0.6, tete: 48, bras: { main: [0.4, 0.1, 0.02], sur: 'buste', versCoude: [0, -0.4, 1], paume: 0, poing: 0.6 } })),
-  'souffle-debout': (() => { const p = v(deux, { en: [-0.01, 0.826, 0], bras: { main: [0.18, 0.14, 0.05], sur: 'bassin', versCoude: [-0.3, -0.2, 1], doigts: [0.1, -0.2, -1], versPaume: [-1, 0, 0], poing: 0.1 } }); return { ...debout, tour: 70, souffle: 'ample' as const, depart: p, phases: { inspirer: p, souffler: p } }; })(),
+  'souffle-debout': (() => { const p = v(deux, { en: [-0.01, 0.826, 0], bras: { main: [0.2, 0.14, 0.05], sur: 'bassin', versCoude: [-0.3, -0.2, 1], doigts: [0.1, -0.2, -1], versPaume: [-1, 0, 0], poing: 0.1 } }); return { ...debout, tour: 70, souffle: 'ample' as const, depart: p, phases: { inspirer: p, souffler: p } }; })(),
 };

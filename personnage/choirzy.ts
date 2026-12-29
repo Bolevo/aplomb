@@ -95,12 +95,13 @@ void main(){
   if(k>1.5&&k<3.5){
     if(k>2.5){float a=(cote>0.?uOreille.x:-uOreille.y)*g*g,c=cos(a),s=sin(a);vec2 r=COU+vec2(cote*OREILLE.x,OREILLE.y),q=p.xy-r;p.xy=r+vec2(q.x*c-q.y*s,q.x*s+q.y*c);}
     p=(uTete*vec4(p,1.)).xyz;
-  }else if(k>3.5){ // the tail turns around its root, its tip a moment later
+  }else if(k>4.5){p+=vec3(.0,.0045,.003)*uSouffle*g;p.y-=uPose*.010*g*g;} // the nape goes with the back
+  else if(k>3.5){ // the tail turns around its root, its tip a moment later
     float a=uQueue.x*g*g*sin(uQueue.y-1.4*g),c=cos(a),s=sin(a);vec2 q=p.xz-QUEUE;p.xz=QUEUE+vec2(q.x*c+q.y*s,q.y*c-q.x*s);p.y+=.06*max(0.,a)*g;
   }else if(k>.5){p+=vec3(.0,.0045,.003)*uSouffle*g;p.y-=uPose*(.010*g*g+.055*smoothstep(COU.y-.07,COU.y+.02,p.y)*smoothstep(.015,.06,p.x));} // breath: the back and the chest rise; his head down, he sinks a little
   if(k>.5){vec2 q=p.yz-vec2(${HAUT.toFixed(3)},PIVOT);p.yz=vec2(${HAUT.toFixed(3)},PIVOT)+vec2(q.x*uPenche.x+q.y*uPenche.y,q.y*uPenche.x-q.x*uPenche.y);} // seen from high up, he leans back to face the viewer: a relief has no top
   else if(genre.y<.5)k=1.-.6*smoothstep(.1,.5,uPenche.y);
-  vC=vec4(pow(teinte.rgb,vec3(2.2)),teinte.a*(genre.x<.5&&genre.y<.5?k:1.));
+  vC=vec4(pow(teinte.rgb,vec3(2.2)),teinte.a*(genre.x<.5&&genre.y<.5?k:genre.x>4.5?smoothstep(.45,.9,uPose):1.)); // the nape shows once the head is down
   vec4 w=modelMatrix*vec4(p,1.);vY=w.y;gl_Position=projectionMatrix*viewMatrix*w;
 }`,
     fragmentShader: /* glsl */ `

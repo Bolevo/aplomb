@@ -48,7 +48,7 @@ describe('avec toutes les fiches', () => {
       const s = composer({ ...base, accent, niveau, minutes, graine });
       expect(Math.abs(dureeTotale(s.etapes) - minutes * 60), `${accent} ${niveau} ${minutes}`).toBeLessThanOrEqual(30);
     }
-  }, 20_000);
+  });
 
   it('la routine complète travaille aussi l’arrière des cuisses et l’équilibre, chaque semaine', () => {
     for (const niveau of [-1, 0, 1]) {

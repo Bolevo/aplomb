@@ -111,7 +111,7 @@ describe('choices', () => {
       await dire(false);
       expect(vue()).toEqual(ici);
     }
-  }, 120_000);
+  });
 
   it('of the profile and of what was asked for today, the last one said holds, for that choice only', () => {
     C.pourAujourdhui({ minutes: 30, accent: 'abdos' });

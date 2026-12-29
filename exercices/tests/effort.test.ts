@@ -32,7 +32,7 @@ describe('l’effort attend que le corps soit chaud', () => {
       });
     });
     expect(tot.map(({ n }) => n)).toEqual([]);
-  }, 20_000);
+  });
 });
 
 describe('une série a une fin', () => {
@@ -43,7 +43,7 @@ describe('une série a une fin', () => {
       const max = Math.max(x.e.mode === 'tenue' ? tenue : mouvement, x.e.doses[2] * dureeCycle(x.e));
       expect(x.duree, `${x.ex}, ${accent} ${niveau}`).toBeLessThanOrEqual(max);
     }
-  }, 60_000);
+  });
 
   it('aucune fiche ne demande de tenir plus longtemps que la limite', () => {
     for (const e of Object.values(EXERCICES)) if (COEUR.includes(e.famille) && e.mode === 'tenue') expect(e.doses[2] * dureeCycle(e), e.id).toBeLessThanOrEqual(REGLAGES.serie.tenue);
@@ -53,7 +53,7 @@ describe('une série a une fin', () => {
     for (const niveau of [1, 2]) for (const { s } of mois('abdos', niveau, 10)) for (const x of corps(s)) {
       if (x.e.effort < 3) expect(x.duree, x.ex).toBeLessThanOrEqual(Math.ceil(1.3 * x.e.doses[2]) * dureeCycle(x.e));
     }
-  }, 20_000);
+  });
 
   it('rarement plus de trois minutes de suite sur les mains, ou plus de deux et demie à plat ventre', () => {
     const plusLongue = (s: Seance, sur: (e: Exercice) => boolean) => {
@@ -66,7 +66,7 @@ describe('une série a une fin', () => {
       expect(part(l, ({ s }) => plusLongue(s, (e) => e.sollicite.includes('poignets')) > 180), `${accent} ${niveau}, mains`).toBeLessThan(0.1);
       expect(part(l, ({ s }) => plusLongue(s, (e) => e.position === 'ventre') > 150), `${accent} ${niveau}, ventre`).toBeLessThan(0.15);
     }
-  }, 60_000);
+  });
 });
 
 describe('la semaine', () => {
@@ -76,7 +76,7 @@ describe('la semaine', () => {
       const vise = Math.min(4, Math.round(NIVEAU(niveau).vise));
       expect(part(fortes, ({ s }) => corps(s).some((x) => estCardio(x.e) && ((x.e.cardio ?? 0) >= 3 || x.e.effort >= vise))), `${accent} ${niveau}`).toBeGreaterThan(0.9);
     }
-  }, 20_000);
+  });
 
   it('le gainage latéral ne manque jamais longtemps, à aucun niveau', () => {
     for (const [accent, niveau] of cas(['equilibre', 'equilibre-sans-cardio', 'pilates'])) {
@@ -84,7 +84,7 @@ describe('la semaine', () => {
       for (const { n, s } of mois(accent, niveau)) if (pas(s).some((x) => x.e.lignee === 'lateral')) (trou = Math.max(trou, n - dernier), (dernier = n));
       expect(trou, `${accent} ${niveau}`).toBeLessThanOrEqual(REGLAGES.assidus.lateral + 2);
     }
-  }, 20_000);
+  });
 
   it('« Dos » : toujours ses deux gestes de contrôle, jamais le dos creusé à fond', () => {
     for (const [accent, niveau] of cas(['dos'])) for (const { n, s } of mois(accent, niveau)) {
@@ -92,7 +92,7 @@ describe('la semaine', () => {
       expect(l, `niveau ${niveau}, jour ${n}`).toEqual(expect.arrayContaining(['oiseau-chien', 'lateral']));
       expect(l).not.toContain('superman');
     }
-  }, 20_000);
+  });
 });
 
 describe('la pente au fil des mois', () => {
@@ -120,7 +120,7 @@ describe('la pente au fil des mois', () => {
         vus.set(x.e.lignee, Math.max(avant ?? 0, x.e.rang));
       }
     }
-  }, 60_000);
+  });
 
   it('les notes d’une lignée ne redescendent pas : plus dur demande au moins autant d’effort', () => {
     for (const exos of LIGNEES.values()) exos.forEach((e, i) => expect(e.effort, e.id).toBeGreaterThanOrEqual(exos[i - 1]?.effort ?? 0));

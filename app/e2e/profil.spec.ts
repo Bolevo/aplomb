@@ -88,7 +88,7 @@ test('the equipment of the profile is there by default, and changed for one sess
   await accessoire('Élastique').click();
   await expect(accessoire('Poids légers')).toHaveAttribute('aria-pressed', 'false');
   expect((await garde(page)).materiel).toEqual(['poids']);
-  await page.getByRole('button', { name: 'Revenir à la séance prévue' }).click();
+  await page.getByRole('button', { name: 'Annuler les changements' }).click();
   await expect(accessoire('Poids légers')).toHaveAttribute('aria-pressed', 'true');
   await expect(accessoire('Élastique')).toHaveAttribute('aria-pressed', 'false');
 });
@@ -122,7 +122,7 @@ test('without a mat, for one session: everything is done standing, and the mat i
   // given up before anything was done, it is still there to change
   await page.getByRole('button', { name: 'Quitter la séance' }).click();
   await ouvrirSeance(page);
-  await page.getByRole('button', { name: 'Revenir à la séance prévue' }).click();
+  await page.getByRole('button', { name: 'Annuler les changements' }).click();
   await expect(tapis).toHaveAttribute('aria-pressed', 'true');
   expect((await faits()).some((x) => !DEBOUT.has(x))).toBe(true);
 });

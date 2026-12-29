@@ -103,7 +103,7 @@ for (const [nom, [width, height]] of Object.entries(TAILLES))
       for (const n of [1, 3, 2]) await resteSousLeDoigt(page, await page.locator('.liste .ligne').nth(n).elementHandle());
       const degres = page.locator('.liste .degres button:enabled');
       for (let n = 0; n < (await degres.count()); n++) await rienNeBouge(page, await degres.nth(n).elementHandle(), '.liste li:has(.plus) ~ li, .degres + .choix');
-      await rienNeBouge(page, await nomme(page, 'Revenir à la séance prévue'), '.liste');
+      await rienNeBouge(page, await nomme(page, 'Annuler les changements'), '.liste');
     });
     test('the exercises: the list does not move when another way of doing one is chosen', async ({ page }) => {
       await ouvrir(page);

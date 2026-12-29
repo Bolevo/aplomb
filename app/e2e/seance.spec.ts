@@ -295,9 +295,9 @@ test('an exercise can be replaced or taken out, and the session planned brought 
   await page.reload();
   await page.locator('.dujour').click();
   expect(await noms.allTextContents()).toEqual(apres);
-  await page.getByRole('button', { name: 'Revenir à la séance prévue' }).click();
+  await page.getByRole('button', { name: 'Annuler les changements' }).click();
   await expect(noms).toHaveText(avant);
-  await expect(page.getByRole('button', { name: 'Revenir à la séance prévue' })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Annuler les changements' })).toHaveCount(0);
 });
 
 test('the media buttons (notification, headset) drive the session', async ({ page }) => {

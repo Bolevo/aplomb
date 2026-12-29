@@ -239,10 +239,10 @@ export function Pause() {
         </div>}
         <div class="sorties">
           {/* its place is kept when there is nothing to cancel: the other one does not move */}
-          <button disabled={!essai.value} onClick={retablir}>
+          <button class="contour" disabled={!essai.value} onClick={retablir}>
             <Icone n="annuler" /> Annuler les changements
           </button>
-          <button onClick={demanderArret}>{seule.value ? 'Quitter l’exercice' : 'Quitter la séance'}</button>
+          <button class="contour" onClick={demanderArret}>{seule.value ? 'Quitter l’exercice' : 'Quitter la séance'}</button>
         </div>
       </div>
       <Bande />

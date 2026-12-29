@@ -77,7 +77,7 @@ test('closed just before, it waits for its end', async ({ page }) => {
 
 test('an exercise changed by hand stays so, unless an update has changed it too', async ({ page }) => {
   type Voulue = { retouche: { seance: { etapes: { phases: { id: string }[] }[] } } };
-  const prevue = page.getByRole('button', { name: 'Revenir à la séance prévue' });
+  const prevue = page.getByRole('button', { name: 'Annuler les changements' });
   const ouvrir = () => page.locator('.dujour').click();
   await ouvrir();
   const lignes = page.locator('.liste .ligne');

@@ -21,6 +21,7 @@ RELIEF = {
     'corps': [(150, 300, -.03), (175, 235, -.02), (225, 192, -.03), (300, 178, -.03), (400, 186, -.03), (440, 220, .0), (200, 352, None), (190, 270, .045), (250, 240, .06), (250, 290, .085), (240, 335, .085), (296, 270, .05), (340, 260, .045), (380, 330, .045), (330, 382, None), (300, 384, None), (410, 380, None), (260, 355, .062), (270, 397, None), (225, 378, None), (296, 378, .055)],
     'queue': [(174, 242, -.005), (150, 270, .02), (120, 290, .03), (103, 335, .035), (150, 340, .075), (188, 360, .07), (114, 374, .045), (160, 421, None), (140, 402, None), (188, 398, None)],
     'poitrail': [(430, 196, .03), (610, 205, .03), (520, 190, .06), (520, 290, .115), (392, 300, .035), (628, 262, .035), (400, 378, None), (465, 400, None), (450, 350, .085), (520, 360, .125), (520, 438, None), (570, 443, None), (585, 420, .150), (545, 400, .160), (612, 330, .035), (660, 350, .06), (640, 392, None), (690, 406, None), (712, 385, .06), (690, 365, .07), (590, 340, .07)],
+    'nuque': [(350, 190, -.03), (398, 188, -.028), (370, 206, -.02), (440, 178, .0), (500, 176, .015), (560, 186, .025), (610, 206, .035), (648, 256, .045), (400, 250, .03), (450, 250, .055), (530, 230, .065), (420, 320, .045), (540, 330, .09), (640, 310, .06)],
     'tete': [(533, 40, .125), (440, 130, .120), (627, 130, .120), (455, 220, .125), (612, 220, .125), (533, 90, .165), (487, 137, .165), (580, 137, .165), (533, 135, .180), (533, 160, .205), (533, 185, .200), (480, 195, .170), (587, 195, .170), (533, 225, .185), (533, 252, .165), (500, 245, .150), (567, 245, .150)],
     'oreille': [(460, 60, .115), (607, 60, .115), (380, 150, .085), (687, 150, .085), (425, 212, .100), (642, 212, .100), (450, 150, .110), (617, 150, .110), (415, 140, .105), (652, 140, .105)],
 }
@@ -87,7 +88,7 @@ def affiner(p, T, L):
         if not coupe: return np.array(p), np.array(T)
 
 P, F, C, G = [], [], [], []; n = 0  # points, triangles, colours (r g b opacity), kind (group, matter, softness)
-GROUPE = {'ombre': 0, 'corps': 1, 'poitrail': 1, 'oreilleG': 3, 'oreilleD': 3, 'queue': 4}
+GROUPE = {'ombre': 0, 'corps': 1, 'poitrail': 1, 'oreilleG': 3, 'oreilleD': 3, 'queue': 4, 'nuque': 5}
 def ajouter(v, f, c, groupe, matiere, souple):
     global n
     P.append(v); F.append(f + n); n += len(v); C.append(np.broadcast_to(c, (len(v), 4))); G.append(np.stack([np.full(len(v), groupe), np.full(len(v), matiere), np.round(np.clip(souple, 0, 1) * 255), np.zeros(len(v))], 1))
@@ -106,7 +107,7 @@ for k, (piece, couleur, s, alpha, nom) in enumerate(D):
     if abs(ok - 1) > .01: print('shape', k, nom or piece, 'covers', round(ok, 3))
     p, T = affiner(p, T, 30 if champ != 'ombre' else 60); v = lieu(p, champ, piece.startswith('oeil')); groupe = GROUPE.get(piece, 2)
     if piece == 'ombre': v[:, 1] += .0005
-    souple = (v[:, 1] - HAUT) / .11 if groupe == 1 else np.linalg.norm(p - A(172, 250), axis=1) / 185 if groupe == 4 else np.hypot(np.abs(p[:, 0] - AXE) - 78, p[:, 1] - 72) / 145 if groupe == 3 else np.zeros(len(v))
+    souple = (v[:, 1] - HAUT) / .11 if groupe in (1, 5) else np.linalg.norm(p - A(172, 250), axis=1) / 185 if groupe == 4 else np.hypot(np.abs(p[:, 0] - AXE) - 78, p[:, 1] - 72) / 145 if groupe == 3 else np.zeros(len(v))
     ajouter(v, T, np.r_[hexa(couleur), alpha], groupe, 1 if piece.startswith('oeil') else 0, souple)
 P, F, C, G = map(np.concatenate, (P, F, C, G))
 lo, hi = P.min(0), P.max(0); z = lieu(np.array([NUQUE]), 'oreille')[0]

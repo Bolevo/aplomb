@@ -65,7 +65,7 @@ function touches(e: KeyboardEvent) {
   // while the session plays, left and right are the exercise before and the one after
   const passer = enLecture.value && !panneau.value && (k === 'ArrowLeft' || k === 'ArrowRight');
   if (estFleche(k) && !passer) {
-    const zone = document.querySelector('.tapis') ?? document;
+    const zone = panneau.value ? '.tapis, .prepare .soleil' : 'body';
     if (!allerVers(k, zone, panneau.value ? null : document.querySelector('.soleil'))) return;
   } else if (k === 'Escape') {
     if (panneau.value) fermer();
@@ -96,7 +96,7 @@ function App() {
   }, []);
   const etat = !pret.value ? 'attente' : enLecture.value ? `joue ${partie.value}` : enSeance.value ? 'arrete' : 'repos';
   return (
-    <div class={`app ${etat}${panneau.value === 'exercices' ? ' montre' : ''}`}>
+    <div class={`app ${etat}${panneau.value === 'exercices' ? ' montre' : panneau.value === 'seance' ? ' prepare' : ''}`}>
       <Toile />
       {pret.value && (
         <>
@@ -104,8 +104,8 @@ function App() {
           <Accueil />
           <Consigne />
           {enLecture.value && <Bande />}
-          <Soleil />
           <Panneaux />
+          <Soleil />
         </>
       )}
     </div>

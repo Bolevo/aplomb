@@ -34,6 +34,7 @@ for (const [nom, [width, height]] of Object.entries(TAILLES))
     /** Everything has come where it goes, however slow the machine. */
     const arrive = (s = '.soleil') => page.waitForFunction((s) => !document.querySelector(s)!.getAnimations().some((a) => a.playState === 'running' || a.pending), s);
     await controler(['.soleil', '.dujour', '.haut', '.semaine', '.haut .icone:last-child'], [['.soleil', '.dujour'], ['.soleil', '.haut'], ['.place', '.soleil'], ['.place', '.dujour'], ['.place', '.semaine']]);
+    expect(await page.evaluate(() => { const r = document.querySelector('.dujour')!.getBoundingClientRect(); return [...document.querySelectorAll('.dujour > *')].every((e) => { const x = e.getBoundingClientRect(); return x.top >= r.top && x.bottom <= r.bottom && x.right <= r.right; }); }), 'the plate holds its words').toBe(true);
     // an exercise chosen in the list: shown beside it, and one touch away
     await page.getByRole('button', { name: 'Les exercices' }).click();
     await page.evaluate(() => void (location.hash = 'exercice=charniere'));
@@ -43,6 +44,12 @@ for (const [nom, [width, height]] of Object.entries(TAILLES))
     expect(await page.evaluate(() => { const r = document.querySelector('.place')!.getBoundingClientRect(); return Math.min(r.width, r.height); })).toBeGreaterThan(Math.min(width, height) * 0.25);
     expect(await page.evaluate(() => [...document.querySelectorAll('.p-exercices *')].filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => e.className))).toEqual([]);
     await page.keyboard.press('Escape');
+    // the session about to be changed: what begins it is always there, over nothing
+    await page.locator('.dujour').click();
+    await arrive('.tapis');
+    await arrive();
+    await controler(['.p-seance', '.p-seance .fermer', '.soleil'], [['.soleil', '.p-seance .contenu'], ['.soleil', '.p-seance .fermer'], ['.p-seance .fermer', '.p-seance .contenu']]);
+    expect(await page.evaluate(() => [...document.querySelectorAll('.soleil *')].filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => e.className))).toEqual([]);
     await page.locator('.soleil').click();
     await expect(page.locator('.app.joue')).toBeVisible();
     await arrive();

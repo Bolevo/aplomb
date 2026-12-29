@@ -34,9 +34,10 @@ export function voisin(de: Boite, boites: Boite[], sens: Sens): number {
   return mieux;
 }
 
-/** Moves the focus; from nowhere, it goes to `depart`. False when there is nothing that way. */
-export function allerVers(sens: Sens, zone: ParentNode, depart: HTMLElement | null): boolean {
-  const l = [...zone.querySelectorAll<HTMLElement>(CIBLES)].filter((e) => e.tabIndex >= 0 && (e.checkVisibility?.() ?? e.offsetParent !== null));
+/** Moves the focus, within `zone` (a selector); from nowhere, it goes to `depart`. False when there is
+ *  nothing that way. */
+export function allerVers(sens: Sens, zone: string, depart: HTMLElement | null): boolean {
+  const l = [...document.querySelectorAll<HTMLElement>(CIBLES)].filter((e) => e.closest(zone) && e.tabIndex >= 0 && (e.checkVisibility?.() ?? e.offsetParent !== null));
   const ici = document.activeElement as HTMLElement | null;
   const de = ici && l.includes(ici) ? ici : null;
   let vers = de ? null : (depart ?? l[0]);

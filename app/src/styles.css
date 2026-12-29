@@ -186,8 +186,10 @@ ul {
     margin 0.45s var(--doux),
     border-radius 0.45s;
 }
-/* paused: the button that goes on, as wide as the sheet, above the one that leaves */
-.arrete .soleil {
+/* a sheet open on the session: the button that goes on with it, as wide as the sheet. Paused, above the
+   one that leaves; before it begins, at the foot of the panel */
+.arrete .soleil,
+.prepare .soleil {
   --l: calc(100vw - 2 * var(--bord));
   --h: calc(58 * var(--k));
   top: calc(100% - var(--bas) - 133 * var(--k));
@@ -196,6 +198,10 @@ ul {
   margin: calc(var(--h) / -2) 0 0 calc(var(--l) / -2);
   border-radius: calc(var(--h) / 2);
   transition-duration: 0.45s;
+}
+.prepare .soleil {
+  z-index: 1;
+  top: calc(100% - var(--bas) - 49 * var(--k));
 }
 .joue .soleil {
   top: calc(var(--haut) + 104 * var(--u));
@@ -206,7 +212,8 @@ ul {
   inset: 0;
   border-radius: inherit;
 }
-.arrete .soleil .halo {
+.arrete .soleil .halo,
+.prepare .soleil .halo {
   opacity: 0;
 }
 .soleil .halo {
@@ -237,18 +244,25 @@ ul {
   width: 46%;
   height: 46%;
 }
-.arrete .soleil .disque {
+.arrete .soleil .disque,
+.prepare .soleil .disque {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: calc(8 * var(--k));
   font-size: calc(20 * var(--k));
   font-weight: 700;
+  white-space: nowrap;
 }
-.arrete .soleil svg {
+.arrete .soleil svg,
+.prepare .soleil svg {
   width: calc(30 * var(--k));
   height: calc(30 * var(--k));
   margin-left: calc(-10 * var(--k));
+}
+.soleil small {
+  font-weight: 600;
+  opacity: 0.8;
 }
 .soleil b {
   font-size: calc(60 * var(--u));
@@ -278,7 +292,8 @@ ul {
 .soleil:focus-visible {
   outline-offset: 10px;
 }
-.arrete .soleil:focus-visible {
+.arrete .soleil:focus-visible,
+.prepare .soleil:focus-visible {
   outline-offset: 2px;
 }
 
@@ -486,6 +501,15 @@ ul {
   font-weight: 600;
   opacity: 0.86;
 }
+/* no room for both on one line: always two, so that the plate keeps its size */
+@media (max-width: 359px) {
+  .dujour {
+    height: calc(80 * var(--k));
+  }
+  .dujour > span {
+    flex-direction: column;
+  }
+}
 /* on a chosen button, which is pale: an edge */
 .choix [aria-pressed='true'] .point {
   box-shadow: 0 0 0 1.5px var(--nuit);
@@ -691,6 +715,7 @@ ul {
 /* ---- panels: the mat, unrolled from the bottom */
 .voile {
   position: absolute;
+  z-index: 1;
   inset: 0;
   background: rgb(15 39 54 / 0.45);
   animation: venir 0.3s both;
@@ -701,6 +726,7 @@ ul {
 }
 .tapis {
   position: absolute;
+  z-index: 1;
   left: 0;
   right: 0;
   bottom: 0;
@@ -719,6 +745,14 @@ ul {
   .p-reglages,
   .p-profil {
     height: min(var(--hauteur) * 0.86, 760 * var(--k));
+  }
+}
+@media not all and (min-aspect-ratio: 1/1) {
+  /* the sun's place */
+  .p-seance .contenu {
+    margin-bottom: calc(var(--bas) + 86 * var(--k));
+    padding-bottom: calc(22 * var(--k));
+    mask-image: linear-gradient(#000 calc(100% - 22 * var(--k)), transparent);
   }
 }
 /* the mat's yellow line */
@@ -1365,9 +1399,16 @@ select {
   .joue .soleil {
     top: calc(var(--haut) + min(158 * var(--u), var(--hauteur) - 248px));
   }
-  .arrete .soleil {
+  .arrete .soleil,
+  .prepare .soleil {
     --l: calc(var(--col) - var(--bord));
+  }
+  .arrete .soleil {
     top: calc(var(--haut) + 40 * var(--u) + var(--h) / 2);
+  }
+  /* beside the panel, where it was */
+  .prepare .soleil {
+    top: calc(var(--haut) + 158 * var(--u));
   }
   .consigne {
     position: absolute;

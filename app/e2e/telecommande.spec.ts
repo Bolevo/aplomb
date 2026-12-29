@@ -50,6 +50,7 @@ test('everything can be reached with a remote', async ({ page }) => {
   // the session of the day
   await aller(page, 'ArrowDown', /Personnaliser/);
   await page.keyboard.press('Enter');
+  await page.waitForTimeout(600); // the panel and the sun are in their place
   await aller(page, 'ArrowDown', USUELLE.nom, 3);
   await aller(page, 'ArrowDown', 'Muscles et abdos', 3);
   await page.keyboard.press('Enter');

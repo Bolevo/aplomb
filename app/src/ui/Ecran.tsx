@@ -1,6 +1,7 @@
 // The one screen: the sun (start, countdown, resume), the exercise, the strip of the session.
 import { computed } from '@preact/signals';
-import { faiteAujourdhui, historique, jour } from '../choix';
+import { useLayoutEffect, useRef } from 'preact/hooks';
+import { faiteAujourdhui, historique, jour, retouchee } from '../choix';
 import type { Ressenti } from '../contrat';
 import { semaineDe } from '../donnees/jour';
 import { allonger, apercu, basculer, cote, demanderArret, direRessenti, elan, enLecture, enSeance, essai, finie, frise, index, lancer, ouvrirExercices, panneau, partie, pause, precedent, remplacer, reste, retablir, seance, seule, suivant, varier } from '../etat';
@@ -16,18 +17,30 @@ import { suivreSouffle } from './Toile';
 const segment = computed(() => frise.value?.segments[index.value] ?? null);
 const ex = computed(() => (segment.value ? exercices.EXERCICES[segment.value.etape.ex] : undefined));
 
-/** Paused, it spreads into the widest button of the sheet, and says what it does. */
+const DOUBLE_MS = 400;
+/** With a sheet open on the session, paused or not begun yet, it spreads into the button that goes on
+ *  with what the sheet shows, and says so. */
 export function Soleil() {
   const joue = enLecture.value;
+  const prepare = panneau.value === 'seance';
   const compte = joue && partie.value !== 'fin';
   const s = elan.value || reste.value;
-  const creux = joue ? partie.value !== 'effort' || elan.value > 0 : !enSeance.value && faiteAujourdhui.value;
+  // it comes where the plate that opens the panel was: the second of two quick touches is not for it
+  const venu = useRef(0);
+  useLayoutEffect(() => void (venu.current = performance.now()), [prepare]);
+  const toucher = () => (prepare && performance.now() - venu.current < DOUBLE_MS ? undefined : basculer());
+  const creux = joue ? partie.value !== 'effort' || elan.value > 0 : !enSeance.value && !prepare && faiteAujourdhui.value;
   return (
-    <button class={`soleil${creux ? ' creux' : ''}`} onClick={basculer} aria-label={joue ? 'Pause' : enSeance.value ? 'Reprendre' : 'Commencer la séance'}>
+    <button class={`soleil${creux ? ' creux' : ''}`} onClick={toucher} aria-label={joue ? 'Pause' : enSeance.value || prepare ? undefined : 'Lancer la séance'}>
       <span class="halo" ref={suivreSouffle} />
       <span class="disque">
         {compte ? <b class={s >= 60 ? 'long' : ''}>{secondes(s)}</b> : <Icone n={joue ? 'fait' : 'lire'} />}
         {!joue && enSeance.value && <span>Reprendre</span>}
+        {prepare && (
+          <span>
+            Lancer <small>{seance.value!.minutes} min</small>
+          </span>
+        )}
       </span>
       {compte && <span class="barres" />}
     </button>
@@ -128,7 +141,7 @@ export function Accueil() {
           <span>
             <b>{s.minutes} min</b> <span>{nomDuType(s.accent)}</span>
           </span>
-          <small>Personnaliser</small>
+          <small>{retouchee.value ? 'Séance personnalisée' : 'Personnaliser'}</small>
           <Icone n="haut" />
         </button>
       )}

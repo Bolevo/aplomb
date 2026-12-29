@@ -38,13 +38,21 @@ export function Panneaux() {
     <>
       {/* above the exercises, the character shows the one chosen, and can be turned round */}
       {p !== 'exercices' && <div class={`voile${p === 'son' ? ' clair' : ''}`} onClick={p === 'profil' ? undefined : fermer} />}
-      <div class={`tapis p-${p}`} data-feuille role="dialog" aria-modal="true" aria-label={NOMS[p]} tabIndex={-1} ref={ref}>
+      {/* the session: the sun, beside the panel, is its button too */}
+      <div class={`tapis p-${p}`} data-feuille role="dialog" aria-modal={p !== 'seance'} aria-label={NOMS[p]} tabIndex={-1} ref={ref}>
         <div class="contenu" ref={contenu}>{p === 'seance' ? <LaSeance /> : p === 'exercices' ? <Exercices /> : p === 'parcours' ? <Parcours /> : p === 'reglages' ? <LesReglages /> : p === 'son' ? <LeSon /> : p === 'profil' ? <Profil premier /> : <Arret />}</div>
         {p !== 'profil' && <div class="poignee" {...tirerVersLeBas(fermer)} />}
-        {p !== 'profil' && (
-          <button class="icone fermer" onClick={fermer} aria-label="Fermer">
-            <Icone n="fermer" />
+        {/* a cross would seem to give up what has just been changed there */}
+        {p === 'seance' ? (
+          <button class="icone fermer" onClick={fermer}>
+            <b>OK</b>
           </button>
+        ) : (
+          p !== 'profil' && (
+            <button class="icone fermer" onClick={fermer} aria-label="Fermer">
+              <Icone n="fermer" />
+            </button>
+          )
         )}
       </div>
     </>

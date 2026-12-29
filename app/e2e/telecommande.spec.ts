@@ -53,10 +53,15 @@ test('everything can be reached with a remote', async ({ page }) => {
   await aller(page, 'ArrowDown', USUELLE.nom, 3);
   await aller(page, 'ArrowDown', 'Muscles et abdos', 3);
   await page.keyboard.press('Enter');
-  await page.goBack();
+  // what begins it is beside the list, wherever one is in it
+  await aller(page, 'ArrowLeft', /^Lancer/, 3);
+  await page.keyboard.press('ArrowRight');
+  await expect(page.locator('.p-seance :focus')).toBeVisible();
+  await aller(page, 'ArrowUp', 'OK', 5);
+  await page.keyboard.press('Enter');
   await expect(page.locator('.dujour')).toContainText('Muscles et abdos');
   // played, paused, changed, gone on with, left
-  await aller(page, 'ArrowUp', 'Commencer la séance');
+  await aller(page, 'ArrowUp', 'Lancer la séance');
   await page.keyboard.press('Enter');
   await expect(page.locator('.app.joue')).toBeVisible();
   await page.keyboard.press('Enter');

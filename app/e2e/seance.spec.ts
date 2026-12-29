@@ -246,6 +246,41 @@ test('done to the end: the day is marked, one word is asked, another session is 
   await expect.poll(async () => (await lireGardees(page)).length).toBe(1);
 });
 
+test('a session made one’s own is begun from where it is changed, or kept for later', async ({ page }) => {
+  const plaque = page.locator('.dujour');
+  await expect(plaque).toContainText('Personnaliser');
+  // touched twice in a row, as some do: only opened
+  const { x, y, width, height } = (await plaque.boundingBox())!;
+  for (const _ of [1, 2]) {
+    await page.mouse.click(x + width / 2, y + height / 2);
+    await page.waitForTimeout(250);
+  }
+  await page.waitForTimeout(500);
+  await repos(page);
+  const panneau = page.getByRole('dialog', { name: 'La séance' });
+  await expect(soleil(page)).toHaveText('Lancer 15 min');
+  await panneau.getByRole('button', { name: '10', exact: true }).click();
+  await expect(soleil(page)).toHaveText('Lancer 10 min');
+  // kept, and said on the first screen
+  await panneau.getByRole('button', { name: 'OK' }).click();
+  await expect(panneau).toHaveCount(0);
+  await repos(page);
+  await expect(plaque).toContainText('10 min');
+  await expect(plaque).toContainText('Séance personnalisée');
+  // begun as the panel shows it
+  await plaque.click();
+  await page.locator('.ligne').first().click();
+  await panneau.getByRole('button', { name: 'Retirer' }).click();
+  const premier = await page.locator('.ligne > span').first().textContent();
+  await page.getByRole('button', { name: /^Lancer/ }).click();
+  await joue(page);
+  await expect(panneau).toHaveCount(0);
+  await expect(page.locator('.titre h1')).toHaveText(premier!);
+  await soleil(page).click();
+  await arrete(page);
+  expect((await enCours(page)).seance.minutes).toBeLessThan(10);
+});
+
 test('an exercise can be replaced or taken out, and the session planned brought back', async ({ page }) => {
   await page.locator('.dujour').click();
   const noms = page.locator('.ligne span');

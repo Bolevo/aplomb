@@ -17,7 +17,7 @@ const etoile = v(lateral, { ancre: 'cheville', cote: 'G', en: [-0.8, null, 0], j
 const lateralGenoux: PoseDef = { ancre: 'genoux', en: [-0.42, null, 0], pel: 71, roul: 90, buste: 71, tete: 73, brasG: { ...APPUI, main: [0.45, null, -0.16] }, brasD: HANCHES, jambeG: { lev: 10, plan: -8, genou: 90, pointe: 20 }, jambeD: { lev: 14.4, plan: -43.2, genou: 92.7, rot: 4.7, pointe: 18 } };
 const enfile = v(lateral, { pel: 77, buste: 87, tete: 88, roul: 66, rot: -38, trot: -6, jambeG: { lev: -1.3, plan: 174.8, genou: 0, rot: -24.3, pointe: 1.3 }, jambeD: { lev: 8.2, plan: -94.4, genou: 0, rot: 13.5, pointe: -6.4 }, brasD: { main: [0.18, 0.15, -0.16], versCoude: [0.6, 0.2, 1], doigts: [-0.4, 0, -1], versPaume: [0, 1, 0], poing: 0.06 } });
 
-const sortie = v(lateral, { roul: 80, rot: -14, buste: 80, jambeG: { lev: -0.5, plan: 185.7, genou: 0, rot: -10.1, pointe: 0.5 }, jambeD: { lev: 8.1, plan: -90.5, genou: 0, pointe: -3.9 }, brasD: { main: [0.44, 0.26, 0.3], versCoude: [0, 0.6, 1], doigts: [0.2, -0.3, 1], versPaume: [-1, 0, 0], poing: 0.08 } });
+const sortie = v(lateral, { roul: 80, rot: -14, buste: 80, jambeG: { lev: -0.5, plan: 185.7, genou: 0, rot: -10.1, pointe: 0.5 }, jambeD: { lev: 8.1, plan: -90.5, genou: 0, pointe: -3.9 }, brasD: { main: [0.44, 0.26, 0.3], versCoude: [0.2, 0.54, 0.82], doigts: [-0.1, -0.99, 0.09], versPaume: [-0.87, 0.04, -0.49], poing: 0.08 } });
 
 // the clam: the top foot stays on the other one and only rolls a little, the knee opens
 const ferme = v(COTE, { jambeD: { lev: 46.7, plan: -20.6, genou: 86.9, rot: -1.7, pied: 15.3, ouv: 142.1, tranche: -83.6 } });
@@ -28,7 +28,7 @@ const droite: Jambe = { lev: 2, plan: -20, genou: 0, pointe: -8 };
 const allonge = v(COTE, { jambeG: { lev: 34, genou: 70, pointe: 15 }, jambeD: droite });
 const cercle = (a: number): PoseDef => v(allonge, { jambeD: { lev: 14 + 12 * (1 - Math.cos(a)) / 2, plan: 90 - 62 * Math.sin(a), genou: 0, pointe: 10 } });
 const tour: Cle[] = Array.from({ length: 8 }, (_, i): Cle => [(i + 1) / 8, cercle(((i + 1) / 8) * 2 * Math.PI)]);
-const interieur = v(COTE, { jambeD: { cheville: [-0.28, null, 0.12], versGenou: [0.3, 1, 0.6], pied: 0, ouv: -60 }, jambeG: { lev: 4, genou: 2, pointe: -8 } });
+const interieur = v(COTE, { jambeD: { cheville: [-0.28, null, 0.12], versGenou: [-0.28, 0.94, 0.19], pied: 0, ouv: 155, tranche: 10 }, jambeG: { lev: 4, genou: 2, pointe: -8 } });
 
 export const COTES: Record<string, Mouvement> = {
   'lateral-genoux': { ...dessous, depart: m(lateralGenoux), phases: { tenir: m(lateralGenoux) } },

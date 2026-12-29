@@ -35,13 +35,14 @@ Une image de toutes les poses d'un coup : `node personnage/outils/planche.mjs so
 
 ## Le sol et le corps
 
-Cinq règles évitent que le corps lévite ou se traverse. Elles valent pour tous les mouvements, `npm test` les contrôle à 60 images par seconde.
+Six règles évitent que le corps lévite, se traverse ou se casse. Elles valent pour tous les mouvements, `npm test` les contrôle à 60 images par seconde.
 
 - **Seul ce qui porte le corps règle sa hauteur** (`under` dans `solveur.ts`) : le buste et les cuisses, ou les jambes quand on est debout dessus. Une jambe levée qui redescend ne soulève donc jamais le corps ; si elle passe sous le sol, c'est elle qui se plie (`auDessus`).
 - **D'un exercice à l'autre**, le bassin commence à monter avant d'en avoir besoin (`hausse` dans `passage.ts`), et les bras commencent à s'écarter avant de toucher le corps (`contours`). Les deux bouts d'un passage sont exactement la pose de l'exercice.
 - **Sur le dos, les lombaires restent au tapis** : pour « tête et épaules décollées », la colonne plie dans le haut du dos (`haut: 1` dans une pose, `releve` dans `mouvements/dos.ts`). `dos.test.ts` mesure la hauteur du dos à chaque instant, et vérifie que l'enroulé complet se fait vertèbre par vertèbre.
 - **Une main posée reste posée** : seul son coude bouge. Une main libre contourne la jambe ou le buste, par l'extérieur (`contourner` dans `chair.ts`).
 - **Un bras passé dans l'espace entre les jambes** (`figure-quatre`) ressort par où il est entré : la main quitte la cuisse, revient au-dessus du ventre, sort par le côté, et la jambe se décroise ensuite (`lacher` dans `passage.ts`). Rien n'est à écrire dans le mouvement : une main et une cheville posées sur l'autre cuisse suffisent à le reconnaître.
+- **Un coude, un poignet et une cheville restent ceux d'une vraie personne.** Une pose dit où vont la main et le pied, et comment ils sont tournés (`doigts`, `versPaume`, `pied`, `ouv`, `tranche`) : rien n'y oblige une articulation à pouvoir y arriver. `articulations.test.ts` refuse donc un avant-bras tourné de plus de 90°, un poignet plié de côté de plus de 40° ou une cheville tordue de plus de 36°. Entre deux poses, le coude s'écarte et le pied cède de lui-même (`aise` et `ankle` dans `solveur.ts`). Le dessus d'un pied posé au sol s'écrit `...DESSUS_DU_PIED` : la cheville ne s'aligne pas sur le tibia, le talon reste un peu levé. Une main libre s'écrit avec `paume`, qui suit le bras, et non avec `doigts`. Entre deux poses, une main qui se retourne roule autour de ses doigts (`rouler` dans `mouvement.ts`).
 - Contourner ne rattrape pas un geste mal écrit : si la main traverse une cuisse de part en part, elle saute d'un côté à l'autre. Il faut alors écarter le bras (`ecart`, en degrés, pour un bras qui balance) ou ajouter une pose intermédiaire, comme dans `fente-rotation`.
 
 Un instant précis, vu de deux côtés : `node personnage/outils/planche.mjs sortie.jpg genoux-hauts/monter-d/0.5 genoux-hauts/monter-d/0.5@60`.

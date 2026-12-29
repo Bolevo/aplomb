@@ -114,6 +114,7 @@ v += normales(v, f) * (.0026 * ss(-.003, .006, tissu))[:, None]
 
 # ---- skin weights: a little softer, four bones at most
 W2 = lisser(W, 3, 1 - W[:, [i for i, a in enumerate(N) if a.startswith(('finger',))]].sum(1))
+cou_de_pied = ss(.025, .045, v[:, 1]) * ss(.17, .12, v[:, 1]) * (np.abs(v[:, 0]) < .2); W2 = lisser(W2, 10, cou_de_pied)  # the heel comes towards the calf without a crease
 W2[:, 0] = 0
 tag = np.zeros((n, 4), np.uint8); tag[:, 0] = np.round(np.clip(bras, 0, 1) * 200); tag[:, 1] = np.round(np.clip(lid / 1.6, 0, 1) * 255); tag[:, 2] = np.round(np.clip(cil, 0, 1) * 255); tag[:, 3] = np.round(np.clip(chev / .064 + .5, 0, 1) * 255)
 

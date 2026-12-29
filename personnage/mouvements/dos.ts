@@ -17,7 +17,7 @@ const releve = (p: PoseDef): PoseDef => v(p, { pel: -102, haut: 1, buste: -44, t
 const neutre = v(DOS, { pel: -84, buste: -94, tete: -85 }), plaque = v(DOS, { pel: -104, buste: -90, tete: -84 });
 const large: Jambe = { cheville: [0.52, null, 0.27], versGenou: [0.3, 1, 0.05], ...PIED_PLAT };
 const essuie = v(DOS, { bras: CROIX_SOL, jambes: large });
-const essuieD = v(essuie, { roul: 24, rot: -24, trot: -14, jambeD: { cheville: [0.52, null, 0.27], versGenou: [0.35, 0.28, 1], pied: 0, tranche: 40, ouv: 12 }, jambeG: { cheville: [0.52, null, 0.27], versGenou: [0.35, 0.55, -1], pied: 0, tranche: -38 } });
+const essuieD = v(essuie, { roul: 24, rot: -24, trot: -14, jambeD: { cheville: [0.52, null, 0.27], versGenou: [0.35, 0.28, 1], pied: 0, tranche: 58, ouv: 18 }, jambeG: { cheville: [0.52, null, 0.27], versGenou: [0.35, 0.55, -1], pied: 0, tranche: -38 } });
 
 const talon = v(TABLE, { jambeD: { lev: 38.5, genou: 90, pointe: -6 } });
 const insecte = v(TABLE, { bras: CIEL });
@@ -35,10 +35,10 @@ const V45 = v(DOS, { haut: 1, buste: -87, bras: DERRIERE, jambes: tendues(38) })
 
 /** Right knee held to the chest, left leg out. */
 const POITRINE: Jambe = { lev: 118, genou: 128, pointe: 25 };
-const tient = (d: number): Bras => ({ main: [0.066, -d, 0.05], sur: 'tibia', versCoude: [-0.2, -0.5, 1], doigts: [-0.3, -0.25, -1], versPaume: [-1, 0, 0.2], poing: 0.3 });
-const simple = v(releve(TABLE), { jambeD: POITRINE, jambeG: tendues(30), brasD: tient(0.22), brasG: { ...tient(0.1), sur: 'tibia2', main: [0.066, -0.12, 0.03] } });
+const tient = (d: number): Bras => ({ main: [0.066, -d, 0.046], sur: 'tibia', versCoude: [-0.2, -0.47, 0.87], doigts: [-0.19, -0.55, -0.82], versPaume: [-0.98, 0.18, 0.12], poing: 0.3 });
+const simple = v(releve(TABLE), { jambeD: POITRINE, jambeG: tendues(30), brasD: { ...tient(0.22), doigts: [-0.18, -0.85, -0.49], versPaume: [-0.97, 0.23, -0.05] }, brasG: { ...tient(0.1), sur: 'tibia2', main: [0.066, -0.12, 0.03], doigts: [-0.21, -0.26, -0.94], versPaume: [-0.98, 0.02, 0.22] } });
 const entreDeux = (l: number, g: number, a: number): PoseDef => v(releve(TABLE), { jambes: { lev: l, genou: g, pointe: 25 }, bras: { lev: a, plan: 4, coude: 18, paume: 0, poing: 0.15, ecart: 16 } });
-const ciseau = v(releve(TABLE), { jambeD: { lev: 102, genou: 4, pointe: 25 }, jambeG: tendues(-5), brasD: { main: [-0.075, -0.05, 0.045], sur: 'tibia', versCoude: [0, -0.4, 1], doigts: [-0.3, 0.6, -1], versPaume: [1, 0, -0.3], poing: 0.35 }, brasG: { main: [-0.075, 0.03, 0.045], sur: 'tibia2', versCoude: [0, -0.4, 1], doigts: [-0.3, 0.6, -1], versPaume: [1, 0, -0.3], poing: 0.35 } });
+const ciseau = v(releve(TABLE), { jambeD: { lev: 102, genou: 4, pointe: 25 }, jambeG: tendues(-5), brasD: { main: [-0.074, -0.045, 0.045], sur: 'tibia', versCoude: [0.03, -0.43, 0.9], doigts: [-0.34, 0.26, -0.9], versPaume: [0.93, 0.26, -0.27], poing: 0.35 }, brasG: { main: [-0.076, 0.033, 0.045], sur: 'tibia2', versCoude: [0, -0.38, 0.93], doigts: [-0.28, 0.24, -0.93], versPaume: [0.96, 0.12, -0.26], poing: 0.35 } });
 const boule = v(releve(TABLE), { jambes: POITRINE, bras: tient(0.16) }), loin = v(releve(TABLE), { jambes: tendues(30), bras: { ...DERRIERE, lev: 158 } });
 
 const criss = v(releve(TABLE), { bras: NUQUE, jambes: { lev: 78, genou: 90, pointe: 20 } }), crissD = v(criss, { rot: 34, buste: -42, jambeD: { lev: 100, genou: 98, pointe: 20 }, jambeG: tendues(28) });
@@ -85,12 +85,12 @@ export const DOS_: Record<string, Mouvement> = {
   'pont-marche': { ...base, depart: pontHaut, phases: alterner({ 'lever-d': v(pontHaut, { jambeD: { lev: 60, genou: 92, pointe: 10 } }), 'poser-d': pontHaut }) },
   'pont-une-jambe': { ...base, depart: uneJambe(v(pontBas, { pel: -96, buste: -92 })), phases: { monter: uneJambe(pontHaut), tenir: uneJambe(pontHaut), descendre: uneJambe(v(pontBas, { pel: -96, buste: -92 })) } },
   'pont-pas': { ...base, depart: pas(0.52, 0.52, -122), phases: { avancer: pasLoin, reculer: [...pasLoin.slice(0, -1).reverse().map(([u, p]): Cle => [1 - u, p]), [1, pas(0.52, 0.52, -122)]] } },
-  'figure-quatre': tenue(v(DOS, { pel: -101, buste: -87, tete: -82, jambeG: { lev: 109, genou: 88, pointe: 0 }, jambeD: { cheville: [0.075, -0.3, -0.05], sur: 'cuisse2', versGenou: [0.35, -0.2, 1], pointe: -10 }, brasG: { main: [-0.115, -0.2, 0.06], sur: 'cuisse', versCoude: [-0.6, 0.2, 1], doigts: [0, -0.3, -1], versPaume: [1, 0, 0], poing: 0.3 }, brasD: { main: [-0.09, -0.09, 0.04], sur: 'cuisse2', versCoude: [-0.1, 0.2, 1], doigts: [0, -0.3, -1], versPaume: [1, 0, 0], poing: 0.3 } }), 146),
+  'figure-quatre': tenue(v(DOS, { pel: -101, buste: -87, tete: -82, jambeG: { lev: 109, genou: 88, pointe: 0 }, jambeD: { cheville: [0.075, -0.3, -0.05], sur: 'cuisse2', versGenou: [0.35, -0.2, 1], pointe: -10 }, brasG: { main: [-0.115, -0.2, 0.06], sur: 'cuisse', versCoude: [-0.51, 0.17, 0.85], doigts: [-0.26, -0.41, -0.87], versPaume: [0.96, -0.21, -0.18], poing: 0.3 }, brasD: { main: [-0.09, -0.09, 0.038], sur: 'cuisse2', versCoude: [-0.1, 0.19, 0.98], doigts: [-0.07, -0.27, -0.96], versPaume: [1, 0, -0.07], poing: 0.3 } }), 146),
   'torsion-dos': tenue(v(DOS, { roul: -52, rot: 50, trot: 44, bras: CROIX_SOL, jambeG: auSol(-11.5, 20), jambeD: { lev: 81, plan: -14, genou: 88, pointe: 15 } }), 58, { oeil: 22 }),
-  'ischios-dos': tenue(v(DOS, { pel: -99, buste: -87, tete: -80, jambeG: auSol(-8.7, 8), jambeD: { lev: 112, genou: 3, pointe: -6 }, brasD: { main: [-0.085, -0.2, 0.065], sur: 'cuisse', versCoude: [0, 0, 1], doigts: [0, 0.2, -1], versPaume: [1, 0, 0], poing: 0.3 }, brasG: { main: [-0.085, -0.15, 0.06], sur: 'cuisse2', versCoude: [0, 0, 1], doigts: [0, 0.2, -1], versPaume: [1, 0, 0], poing: 0.3 } })),
+  'ischios-dos': tenue(v(DOS, { pel: -99, buste: -87, tete: -80, jambeG: auSol(-8.7, 8), jambeD: { lev: 112, genou: 3, pointe: -6 }, brasD: { main: [-0.075, -0.197, 0.06], sur: 'cuisse', versCoude: [0, 0, 1], doigts: [-0.2, 0.05, -0.98], versPaume: [0.98, -0.04, -0.2], poing: 0.3 }, brasG: { main: [-0.085, -0.15, 0.058], sur: 'cuisse2', versCoude: [0, 0, 1], doigts: [-0.09, 0.18, -0.98], versPaume: [1, 0, -0.1], poing: 0.3 } })),
   'poitrine-coussin': tenue(v(DOS, { en: [0.1, 0.1, 0], pel: -80, buste: -72, tete: -80, bras: { ...CROIX_SOL, lev: 82, plan: 106 } }), 30, { accessoires: [{ quoi: 'coussin', en: [-0.42, 0.075, 0], long: 0.75, rayon: 0.06, sens: 'long' }] }),
   'dos-coussin': { ...base, depart: surCoussin, phases: { ouvrir: v(surCoussin, { pel: -68, haut: 0.5, buste: -94, tete: -92 }), refermer: v(surCoussin, { pel: -75, haut: 1, buste: -57, tete: -34 }) }, accessoires: [{ quoi: 'coussin', en: [-0.22, 0.06, 0], long: 0.6, rayon: 0.06, sens: 'travers' }] },
   'genoux-poitrine': tenue(v(DOS, { pel: -104, buste: -86, tete: -84, jambes: { lev: 124, plan: 10, genou: 132, pointe: 20 }, bras: { ...tient(0.14), main: [0.075, -0.14, 0.01] } })),
-  'bebe-heureux': tenue(v(DOS, { pel: -112, buste: -88, tete: -86, jambes: { lev: 144, plan: 38, genou: 78, rot: 38, pointe: -8 }, bras: { main: [0.02, -0.3, 0.055], sur: 'tibia', versCoude: [0, 0.2, 1], doigts: [0.5, -1, -0.3], versPaume: [0, -0.3, -1], poing: 0.45 } }), 40),
+  'bebe-heureux': tenue(v(DOS, { pel: -112, buste: -88, tete: -86, jambes: { lev: 144, plan: 38, genou: 78, rot: 38, pointe: -8 }, bras: { main: [0.02, -0.3, 0.055], sur: 'tibia', versCoude: [-0.14, 0.21, 0.97], doigts: [0.18, -0.97, 0.14], versPaume: [-0.06, -0.15, -0.99], poing: 0.45 } }), 40),
   'respiration-allongee': { ...base, tour: 24, oeil: 14, souffle: 'ample', yeux: 'clos', depart: repos, phases: { inspirer: repos, souffler: repos } },
 };

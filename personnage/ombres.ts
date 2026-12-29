@@ -1,8 +1,8 @@
 // Shade without shadow maps. The body is also a set of round-ended cylinders: how much of the sky and
 // of the sun they hide gives the soft shade between limbs, and the one that lays the body on the floor.
 import * as THREE from 'three';
-import { type V3, add, lerp3, rot } from './maths';
-import { type Etat, NOMS } from './solveur';
+import { type V3, add, lerp3, rot, sub } from './maths';
+import { type Etat, NOMS, REPOS } from './solveur';
 
 const MAX = 20;
 export const capsules = { uA: { value: Array.from({ length: MAX }, () => new THREE.Vector4()) }, uB: { value: Array.from({ length: MAX }, () => new THREE.Vector3()) } };
@@ -30,6 +30,8 @@ const ix = (n: string) => NOMS.indexOf(n);
 type Bout = (E: Etat) => V3;
 const os = (n: string, d: V3 = [0, 0, 0]): Bout => { const i = ix(n); return (E) => add(E.p[i], rot(E.q[i], d)); };
 const entre = (a: Bout, b: Bout, k: number): Bout => (E) => lerp3(a(E), b(E), k);
+/** The front of the foot, before the toes: bent back, they would lay a dark spot on the sole. */
+const avantPied = (s: string): V3 => add(sub(REPOS[ix('toes' + s)], REPOS[ix('foot' + s)]), [0, 0.005, 0.02]);
 const CORPS: [Bout, Bout, number][] = [
   [os('upperleg01.L', [-0.01, 0.02, -0.015]), os('upperleg01.R', [0.01, 0.02, -0.015]), 0.098],
   [os('spine04', [0, 0, 0.02]), os('spine02', [0, 0.04, 0.012]), 0.092],
@@ -38,7 +40,7 @@ const CORPS: [Bout, Bout, number][] = [
   [os('head', [0, 0.066, 0.028]), os('head', [0, 0.114, -0.005]), 0.086],
   ...(['.L', '.R'].flatMap((s): [Bout, Bout, number][] => [
     [os('upperarm01' + s), os('lowerarm01' + s), 0.041], [os('lowerarm01' + s), os('wrist' + s), 0.033], [os('wrist' + s), os('finger3-2' + s), 0.021],
-    [entre(os('upperleg01' + s), os('lowerleg01' + s), 0.12), os('lowerleg01' + s), 0.066], [os('lowerleg01' + s), os('foot' + s), 0.045], [os('foot' + s, [0, -0.035, -0.03]), os('toes' + s, [0, 0.005, 0.03]), 0.03],
+    [entre(os('upperleg01' + s), os('lowerleg01' + s), 0.12), os('lowerleg01' + s), 0.066], [os('lowerleg01' + s), entre(os('lowerleg01' + s), os('foot' + s), 0.86), 0.045], [os('foot' + s, [0, -0.035, 0.01]), os('foot' + s, avantPied(s)), 0.03],
   ])),
 ];
 /** Places the cylinders on the body, and a few more for what lies around (cushion…). */

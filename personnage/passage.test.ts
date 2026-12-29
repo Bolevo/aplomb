@@ -8,7 +8,7 @@ import { chemin, surChemin } from './passage';
 import type { Cote } from './pose';
 import { resoudrePassage, tenir } from './chair';
 import { brasDedans, traverse } from './controle';
-import { Etat, hauteurs, NOMS } from './solveur';
+import { articulations, Etat, hauteurs, NOMS } from './solveur';
 
 beforeAll(() => {
   const b = readFileSync(new URL('./corps.bin', import.meta.url));
@@ -43,6 +43,14 @@ for (const [a, l] of parPosition) test(`from « ${a} » to every position: nothi
 
 const noms = Object.keys(MOUVEMENTS);
 const mm = (x: number) => Math.round(x * 1000), FIXES = ['root', 'head', 'wrist.L', 'wrist.R', 'lowerarm01.L', 'lowerarm01.R', 'foot.L', 'foot.R'].map((n) => NOMS.indexOf(n));
+test('a hand that turns over rolls, it does not flip in one image', () => {
+  const ch = chemin(bout('fil-aiguille', 'G', true), bout('chat-vache', 'D', false)), N = Math.round(ch.s * 30), E = new Etat(); let avant: number[] | null = null;
+  for (let k = 0; k <= N; k++) {
+    const q = surChemin(ch, k / N); resoudrePassage(q.p, q.sol, E); const main = [...E.q[NOMS.indexOf('wrist.L')]];
+    if (avant) expect(2 * Math.acos(Math.min(1, Math.abs(main.reduce((r, x, i) => r + x * avant![i], 0)))) * 180 / Math.PI, `at ${(k / 30).toFixed(2)} s, degrees in one image`).toBeLessThan(15);
+    avant = main;
+  }
+});
 /** The way a body goes, between two exercises. */
 test.each(Array.from({ length: 6 }, (_, i) => i))('between two exercises, the body stays whole and on the floor (%i)', (lot) => {
   const E = new Etat(), F = new Etat();
@@ -52,6 +60,7 @@ test.each(Array.from({ length: 6 }, (_, i) => i))('between two exercises, the bo
     for (let k = 0; k <= N; k++) {
       const q = surChemin(ch, k / N); resoudrePassage(q.p, q.sol, E); const h = hauteurs(E), quand = `${titre} at ${(k / 30).toFixed(2)} / ${ch.s.toFixed(1)} s`;
       if (k === 0 || k === N) { tenir((k ? b : a).p, F); for (const j of FIXES) expect(Math.abs(E.p[j][1] - F.p[j][1]), `${quand}: ${NOMS[j]} not where the exercise has it, m`).toBeLessThan(0.012); }
+      for (const c of ['G', 'D'] as Cote[]) { const { tour, paume, tord } = articulations(E, c); if (Math.abs(tour) > 100 || paume < -106 || paume > 90 || tord > 42) expect.fail(`${quand}: broken joint, forearm turned by ${tour.toFixed(0)}, wrist bent by ${paume.toFixed(0)}, ankle twisted by ${tord.toFixed(0)} degrees`); }
       const e = brasDedans(E); if (e.fond > 0.055) sous += 1 / 30;
       const vol = Math.min(...Object.values(h));
       if (sous >= 0.45 || vol >= 0.05) expect.fail(`${quand}: ${vol >= 0.05 ? `in the air, ${mm(vol)} mm` : `${e.ou} for too long`}`);

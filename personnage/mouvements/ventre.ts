@@ -15,7 +15,7 @@ const PAUME: Bras = { main: [0.35, null, 0.25], versCoude: [-1, 0.5, 0.15], doig
 const pose = v(VENTRE, { bras: PAUME }), cobra = v(VENTRE, { pel: 82, buste: 40, tete: 22, jambes: jambesAuSol(82), bras: PAUME });
 const sphinx: PoseDef = v(VENTRE, { pel: 84, buste: 56, tete: 34, jambes: jambesAuSol(84), bras: { main: [0.52, null, 0.15], versCoude: [-0.3, -1, 0.1], doigts: [1, 0, 0], versPaume: [0, -1, 0], plat: 1, poing: 0 } });
 /** One knee bent, the thigh on the floor. */
-const talon = (genou: number): PoseDef => v(sphinx, { jambeD: { lev: 2, genou, plan: 0, pied: 172 + genou * 0.55 } });
+const talon = (genou: number): PoseDef => v(sphinx, { jambeD: { lev: 2, genou, plan: 0, pied: 145 + genou * 0.78 } });
 // push-up of the cobra: elbows against the ribs, the hips stay down
 const COTES: Bras = { main: [0.32, null, 0.2], versCoude: [-1, 0.6, 0.02], doigts: [1, 0, 0], versPaume: [0, -1, 0], plat: 1, poing: 0 };
 const cobraBas = v(VENTRE, { buste: 87, tete: 86, bras: COTES }), cobraHaut = v(VENTRE, { pel: 78, buste: 25, tete: 6, bras: COTES, jambes: jambesAuSol(78) });

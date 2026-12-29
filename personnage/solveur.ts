@@ -58,6 +58,49 @@ function measure(c: Cote) {
   return { ua, la, an, a: len(ua), b: len(la), ul, ll, ln, u: len(ul), l: len(ll), f, across, palm, close };
 }
 
+/** A hand on its forearm (`q`, as in `Fin`), said the way the joints do it: turn of the forearm (0: the palm to the body), bend of the wrist
+ *  towards the palm, then towards the thumb, in radians. What lies between two possible hands is then possible too: a straight way from one
+ *  rotation to the other would go through a broken wrist. */
+export function articuler(q: Q, c: Cote): V3 {
+  const o = limb[c], l = unit(o.la), f = rot(q, o.f), p = rot(qfromto(f, l), rot(q, o.palm)), cote = mul(o.an, c === 'G' ? 1 : -1), pli = cross(o.an, l);
+  const d = perp(f, l), a = Math.acos(clamp(dot(f, l), -1, 1)); // perp of a hand in line with the arm is any direction, times an angle of 0
+  return [Math.atan2(dot(p, pli), dot(p, cote)), a * dot(d, p), a * dot(d, cross(l, p)) * (c === 'G' ? -1 : 1)];
+}
+/** The rotation of a hand from the angles of its joints: the reverse of `articuler`. */
+export function main([tour, paume, pouce]: V3, c: Cote): Q {
+  const o = limb[c], l = unit(o.la), p = add(mul(o.an, (c === 'G' ? 1 : -1) * Math.cos(tour)), mul(cross(o.an, l), Math.sin(tour))), a = Math.hypot(paume, pouce);
+  const h = qmap(o.f, o.palm, l, p); if (a < 1e-6) return h;
+  return qmul(qaxis(cross(l, unit(add(mul(p, paume), mul(cross(l, p), (c === 'G' ? -1 : 1) * pouce)))), a), h);
+}
+/** What a real arm does, in radians, as in `articuler`: beyond, it is a broken elbow or wrist. */
+export const BRAS_REELS: [number, number][] = [[-1.48, 1.53], [-1.57, 1.3], [-0.61, 0.44]];
+/** How far beyond its range a joint is, starting gently a little before. */
+const dela = (x: number, [a, b]: [number, number]) => { const m = 0.12, f = (e: number) => (e <= -m ? 0 : e < m ? (e + m) ** 2 / (4 * m) : e); return f(x - b) - f(a - x); };
+/** What a real ankle does, in degrees: from the foot raised to the foot pointed, and all it can turn or lean besides. */
+export const CHEVILLE_REELLE = { pointe: [-46, 72], tord: 34 };
+/** `x`, that slows down over the last 8 degrees before `max` and never goes beyond. */
+const borne = (x: number, max: number) => (x <= max - 8 ? x : max - 8 * (1 - Math.tanh((x - max + 8) / 8)));
+/** A foot on its shin (rotation of one seen from the other): how far it is pointed, and what turns it besides, in degrees and as a rotation. */
+export function chevilleDe(q: Q): { pointe: number; tord: number; reste: Q } {
+  const t = qtwist(q, [1, 0, 0]), reste = qmul(q, qinv(t));
+  return { pointe: wrap180((2 * Math.atan2(t[0], t[3])) / RAD), tord: (2 * Math.acos(Math.min(1, Math.abs(reste[3])))) / RAD, reste };
+}
+const wrap180 = (x: number) => x - 360 * Math.round(x / 360);
+/** The same foot, brought back to what an ankle can do. */
+function ankle(q: Q): Q {
+  const { pointe, tord, reste } = chevilleDe(q), [a, b] = CHEVILLE_REELLE.pointe, p = pointe > 0 ? borne(pointe, b) : -borne(-pointe, -a), t = borne(tord, CHEVILLE_REELLE.tord);
+  return p === pointe && t === tord ? q : qmul(slerp(Q1, reste, tord ? t / tord : 1), qaxis([1, 0, 0], p * RAD));
+}
+const entreMains = (a: Q, b: Q, k: number, c: Cote) => main(lerp3(articuler(a, c), articuler(b, c), k), c);
+
+/** What the arm and the ankle of a side are asked in a solved body, in degrees: turn of the forearm, bend of the wrist towards the palm and
+ *  towards the thumb, foot pointed, and turned besides. */
+export function articulations(E: Etat, c: Cote): { tour: number; paume: number; pouce: number; pointe: number; tord: number } {
+  const q = (haut: string, bas: string) => qmul(qinv(E.q[ix[haut + '.' + C[c]]]), E.q[ix[bas + '.' + C[c]]]);
+  const [tour, paume, pouce] = articuler(q('lowerarm01', 'wrist'), c).map((x) => x / RAD), { pointe, tord } = chevilleDe(q('lowerleg01', 'foot'));
+  return { tour, paume, pouce, pointe, tord };
+}
+
 const SPINE: [string, number, number, number, number][] = [ // share of the flexion (all along the spine, or in the upper back), of the leaning, of the turn
   ['spine05', 0.12, 0, 0.12, 0.04], ['spine04', 0.34, 0, 0.36, 0.14], ['spine03', 0.6, 0.05, 0.62, 0.4], ['spine02', 0.85, 0.42, 0.86, 0.78], ['spine01', 1, 1, 1, 1],
 ];
@@ -147,13 +190,20 @@ export function resoudre(P: PoseN, E = new Etat(), hausse = 0): Etat {
     } else if (M.jambe.m === 'ang') {
       g = angles(v, pelvis, c, [-1, 0, 0]); E.manque['jambe' + c] = 0;
     } else {
-      const floor = () => (foot ? -lowest('pied' + c, ix['foot' + s], foot, toe!) : 0.07), t = target(M.jambe.m, v, c, floor);
-      if (M.jambe.m.startsWith('balle')) {
-        const y = t.t[1];
-        t.t = sub(t.t, rot(foot ?? q0, sub(REST[ix['toes' + s]], REST[ix['foot' + s]])));
-        if (v[3]) t.t[1] = mix(t.t[1], y, v[3]); // on the floor, the height is already that of the ankle
+      const floor = () => (foot ? -lowest('pied' + c, ix['foot' + s], foot, toe!) : 0.07);
+      for (let k = 0; ; k++) {
+        const t = target(M.jambe.m, v, c, floor);
+        if (M.jambe.m.startsWith('balle')) {
+          const y = t.t[1];
+          t.t = sub(t.t, rot(foot ?? q0, sub(REST[ix['toes' + s]], REST[ix['foot' + s]])));
+          if (v[3]) t.t[1] = mix(t.t[1], y, v[3]); // on the floor, the height is already that of the ankle
+        }
+        g = reach(root, t.t, o.u, o.l, M.pli ? pli(M.pli.jambe, M.pli.k, pelvis, unit(sub(t.t, root))) : t.pole, 'jambe' + c);
+        if (!foot || k === 3) break;
+        // a foot laid as no ankle could hold it goes back to what is possible, and the leg follows
+        const tibia = qmap(o.ll, o.ln, g.l, g.n), d: Q = qmul(qinv(tibia), foot), r = ankle(d); if (r === d) break;
+        const orteils = qmul(qinv(foot), toe!); foot = qmul(tibia, r); toe = qmul(foot, orteils);
       }
-      g = reach(root, t.t, o.u, o.l, M.pli ? pli(M.pli.jambe, M.pli.k, pelvis, unit(sub(t.t, root))) : t.pole, 'jambe' + c);
     }
     E.plans['jambe' + c] = plan(g, o.u, o.l, pelvis);
     const thigh = qmap(o.ul, o.ln, g.u, g.n), soft = qmul(qfromto(unit(rot(q0, o.ul)), g.u), q0);
@@ -175,6 +225,21 @@ export function resoudre(P: PoseN, E = new Etat(), hausse = 0): Etat {
   // arms
   /** The three bones of the shoulder, seen from the chest. */
   const epaule = (c: Cote) => ['clavicle', 'shoulder01', 'upperarm01'].map((n) => { const i = ix[n + '.' + C[c]], q = qinv(chestB); return { i, q: qmul(q, G[i]), p: rot(q, sub(W[i], W[ix.spine01])) }; });
+  /** The hand is where it has to be, and as it has to be: when no real arm could hold it so, the elbow goes round the line from the shoulder to
+   *  the hand, and a hand laid on the floor (`pose`) turns on its palm, until elbow and wrist are at ease. */
+  const aise = (g: { u: V3; l: V3; n: V3 }, h: Q, axe: V3, c: Cote, pose: number): [{ u: V3; l: V3; n: V3 }, Q] => {
+    const o = limb[c], tourner = (x: number) => { const q = qaxis(axe, x); return { u: rot(q, g.u), l: rot(q, g.l), n: rot(q, g.n) }; }, main = (y: number) => (y ? qmul(qaxis(Y, y), h) : h);
+    const gene = (x: number, y: number) => { const b = tourner(x); return articuler(qmul(qinv(qmap(o.la, o.an, b.l, b.n)), main(y)), c).map((a, i) => dela(a, BRAS_REELS[i])); };
+    let x = 0, y = 0, r = gene(0, 0); if (!r[0] && !r[1] && !r[2]) return [g, h];
+    const e = 0.02, frein = 0.5, px = P[c].pli ? 0.3 : 0.03, py = pose > 0.01 ? 0.03 / pose : Infinity; // how gently it is looked for, and what a turn costs: an elbow or a hand too free to choose its side would jump, above all on the way
+    for (let k = 0; k < 6; k++) {
+      const rx = gene(x + e, y), ry = py < Infinity ? gene(x, y + e) : r, dx = rx.map((v, i) => (v - r[i]) / e) as V3, dy = ry.map((v, i) => (v - r[i]) / e) as V3, R = r as V3;
+      const a = dot(dx, dx) + px + frein, b = dot(dx, dy), d = py < Infinity ? dot(dy, dy) + py + frein : 1, u = -dot(dx, R) - px * x, v = py < Infinity ? -dot(dy, R) - py * y : 0, D = a * d - b * b;
+      x += clamp((u * d - v * b) / D, -0.5, 0.5); y += clamp((v * a - u * b) / D, -0.5, 0.5);
+      r = gene(x, y);
+    }
+    return [tourner(x), main(y)];
+  };
   const arm = (c: Cote, M: Membres, fin?: Fin, os?: ReturnType<typeof epaule>) => {
     const o = limb[c], s = '.' + C[c], v = M.bras.v, [curl, flat, up, fwd] = M.doigts, sg = c === 'G' ? 1 : -1;
     const hand = M.main;
@@ -230,6 +295,7 @@ export function resoudre(P: PoseN, E = new Etat(), hausse = 0): Etat {
         root = W[ix['upperarm01' + s]];
       }
       g = reach(root, t.t, o.a, o.b, pole(), 'bras' + c);
+      if (hq) [g, hq] = aise(g, hq, unit(sub(t.t, root)), c, hand.m === 'abs:sol' ? flat : 0);
     }
     E.plans['bras' + c] = plan(g, o.a, o.b, chest);
     const lower = qmap(o.la, o.an, g.l, g.n), upper = qmap(o.ua, o.an, g.u, g.n), base = G[ix['shoulder01' + s]];
@@ -238,6 +304,8 @@ export function resoudre(P: PoseN, E = new Etat(), hausse = 0): Etat {
     G[ix['lowerarm01' + s]] = lower;
     const elbow = W[ix['lowerarm01' + s]] = mad(root, g.u, o.a);
     if (!hq && fin) hq = qmul(lower, fin.q);
+    const libre = hq && !fin && M.pli?.bras.de && M.pli.bras.vers ? 1 - smooth(0.2, 0.9, flat) : 0; // on the way, a hand that is not laid on the floor turns with its joints
+    if (libre) hq = slerp(hq!, qmul(lower, entreMains(M.pli!.bras.de!.q, M.pli!.bras.vers!.q, M.pli!.k, c)), libre);
     if (!hq) {
       const [turn, flex] = hand.v, medial = mul(g.n, sg), fold = cross(g.n, g.l);
       const pn = add(mul(medial, Math.cos(turn * RAD)), mul(fold, Math.sin(turn * RAD)));
@@ -263,8 +331,8 @@ export function resoudre(P: PoseN, E = new Etat(), hausse = 0): Etat {
       const b = bout(E, what, c), sb = E.manque[what + c] ?? 0, { de = a, vers = b } = M.pli[what];
       // the road is the one between both ends of the way; what each description has moved since is added to it, so that it never takes the other way round
       const A = unit(de.d), B = unit(vers.d), turn = slerp(qfromto(A, unit(a.d)), qfromto(B, unit(b.d)), t.k);
-      const road = (x: Q, y: Q, x0: Q, y0: Q): Q => qmul(slerp(qmul(x, qinv(x0)), qmul(y, qinv(y0)), t.k), slerp(x0, y0, t.k));
-      go(c, M, { d: mul(rot(turn, rot(slerp(Q1, qfromto(A, B), t.k), A)), mix(len(a.d), len(b.d), t.k)), q: road(a.q, b.q, de.q, vers.q), r: road(a.r, b.r, de.r, vers.r) }, ea && epaule(c).map((y, i) => ({ i: y.i, q: slerp(ea[i].q, y.q, t.k), p: lerp3(ea[i].p, y.p, t.k) })));
+      const road = (x: Q, y: Q, x0: Q, y0: Q, hand = false): Q => qmul(slerp(qmul(x, qinv(x0)), qmul(y, qinv(y0)), t.k), hand ? entreMains(x0, y0, t.k, c) : slerp(x0, y0, t.k));
+      go(c, M, { d: mul(rot(turn, rot(slerp(Q1, qfromto(A, B), t.k), A)), mix(len(a.d), len(b.d), t.k)), q: road(a.q, b.q, de.q, vers.q, what === 'bras'), r: road(a.r, b.r, de.r, vers.r) }, ea && epaule(c).map((y, i) => ({ i: y.i, q: slerp(ea[i].q, y.q, t.k), p: lerp3(ea[i].p, y.p, t.k) })));
       E.manque[what + c] = Math.min(Math.abs(sa), Math.abs(sb));
       return;
     }
@@ -427,10 +495,17 @@ export function replier(E: Etat, w: 'bras' | 'jambe', c: Cote, to: V3, p: V3, su
   if (len(n0) < 1e-4) return;
   const d = sub(to, root), L = clamp(len(d), Math.abs(a - b) * 1.02, (a + b) * 0.99995), u = unit(d), k = (a * a + L * L - b * b) / (2 * a * L);
   const u1 = mad(mul(u, k), p, Math.sqrt(Math.max(0, 1 - k * k))), l1 = unit(sub(mul(u, L), mul(u1, a))), n1 = cross(p, u);
-  const upper = qmap(u0, unit(n0), u1, n1), lower = qmap(l0, unit(n0), l1, n1), bout = slerp(Q1, lower, suit), list = CHAINE[w][c];
+  // an arm that ends nearly straight has no side the elbow points to: it goes there without rolling, and the hand, which stays, does not twist it
+  const plie = leg ? 1 : smooth(0.12, 0.6, Math.acos(clamp(dot(u1, l1), -1, 1))), tourne = (d0: V3, d1: V3) => { const n = perp(unit(n0), d0); return qmap(d0, n, d1, plie < 1 ? unit(lerp3(rot(qfromto(d0, d1), n), perp(n1, d1), plie)) : n1); };
+  const upper = tourne(u0, u1), lower = tourne(l0, l1), bout = slerp(Q1, lower, suit), list = CHAINE[w][c];
   const local = list.map((i) => rot(qinv(G[PARENT[i]]), sub(W[i], W[PARENT[i]])));
+  let pied = Q1;
   list.forEach((i, m) => {
-    if (/upper(leg|arm)/.test(NOMS[i])) G[i] = qmul(upper, G[i]); else if (/lower/.test(NOMS[i])) G[i] = qmul(lower, G[i]); else if (!/clavicle|shoulder/.test(NOMS[i])) G[i] = qmul(bout, G[i]);
+    if (/upper(leg|arm)/.test(NOMS[i])) G[i] = qmul(upper, G[i]); else if (/lower/.test(NOMS[i])) G[i] = qmul(lower, G[i]);
+    else if (leg) { // the foot stays as it is, as far as the ankle allows
+      const d = qmul(bout, G[i]); if (i === e) { const r = qmul(qinv(G[j]), d); pied = qmul(qmul(G[j], ankle(r)), qinv(d)); }
+      G[i] = qmul(pied, d);
+    } else if (!/clavicle|shoulder/.test(NOMS[i])) G[i] = qmul(bout, G[i]);
     if (i !== r && !/clavicle|shoulder/.test(NOMS[i])) W[i] = add(W[PARENT[i]], rot(G[PARENT[i]], local[m]));
   });
 }

@@ -132,6 +132,7 @@ function Fiche() {
         ).map(([quoi, t]) => (
           <li key={quoi}>{insecable(`${quoi} : ${t}`)}</li>
         ))}
+        {e.sansTapis && <li>Proposé dans les séances sans tapis.</li>}
       </ul>
       {navigator.onLine && (
         // coming back from there, the list opens on the same exercise

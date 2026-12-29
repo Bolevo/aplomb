@@ -1,0 +1,25 @@
+{
+  "noms": ["Standing toe touch kick", "Straight-leg march", "Frankenstein walk", "Front kick toe touch"],
+  "anatomie": [
+    "Le psoas et le droit fémoral lèvent la jambe, les abdominaux empêchent le bassin de basculer, l'arrière de la cuisse s'étire à chaque montée. [nous]",
+    "La hauteur de la jambe dépend surtout de la souplesse de l'arrière des cuisses, pas de la force. [nous]"
+  ],
+  "technique": [
+    "La jambe monte sans élan et redescend aussi lentement. [nous]",
+    "La main va vers le pied : elle n'a pas besoin de le toucher. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'arrondit pour toucher.", "corriger": "Garder la poitrine haute, la jambe plus basse. [nous]" },
+    { "quoi": "Le genou d'appui plie.", "corriger": "Monter moins haut. [nous]" }
+  ],
+  "risques": [
+    "L'arrière de la cuisse, si l'on lance la jambe. [nous]",
+    "L'équilibre, sur une jambe. [nous]"
+  ],
+  "prudence": [
+    "Élongation récente derrière la cuisse : plier le genou, ou attendre. [nous]",
+    "Sciatique : l'étirement des ischio-jambiers peut l'aggraver. [arthrite-dos]",
+    "Équilibre incertain : une main sur un mur. [nous]"
+  ],
+  "videos": ["yt-pied-army"]
+}

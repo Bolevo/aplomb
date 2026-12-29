@@ -1,0 +1,20 @@
+{
+  "noms": ["Standing neck side stretch", "Nackendehnung im Stehen"],
+  "comme": "nuque",
+  "anatomie": [
+    "Le même étirement que l'autre, debout. [nous]"
+  ],
+  "technique": [
+    "L'épaule opposée s'éloigne de l'oreille, le bras pend, lourd. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le buste se penche avec la tête.", "corriger": "Rester grand, les deux pieds bien posés. [nous]" }
+  ],
+  "risques": [
+    "La tête peut tourner, yeux fermés. [nous]"
+  ],
+  "prudence": [
+    "Vertiges : assis sur une chaise. [nous]"
+  ],
+  "videos": ["yt-nuque-emerge"]
+}

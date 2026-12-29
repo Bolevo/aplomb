@@ -10,7 +10,7 @@ import { lireReglages, MINUTES } from '../donnees/reglages';
 import { AMBIANCES, arreter, fermer, gouterSon, lancer, panneau, passe, remplacer, retirer, seance, toutEffacer } from '../etat';
 import { exercices, souffle } from '../modules';
 import { lignesDe } from '../seance/frise';
-import { bascule, Cartes, Choix } from './Choix';
+import { Accessoires, bascule, Cartes, Choix } from './Choix';
 import { Degres } from './Ecran';
 import { Exercices } from './Exercices';
 import { fluidite } from './finesse';
@@ -66,7 +66,7 @@ function LaSeance() {
       <p class="etiquette">Type de séance</p>
       <Choix nom="Type de séance" valeurs={exercices.ACCENTS.map((a) => [a.id, a.nom, a.theme] as [string, string, string?])} choisi={(a) => a === v.accent} choisir={(accent) => pourAujourdhui({ accent })} />
       <p class="etiquette">Accessoires sous la main</p>
-      <Choix nom="Accessoires sous la main" plusieurs valeurs={exercices.MATERIEL.map((m) => [m.id, m.nom] as [string, string])} choisi={(m) => v.materiel.includes(m)} choisir={(m) => pourAujourdhui({ materiel: bascule(v.materiel, m) })} />
+      <Accessoires nom="Accessoires sous la main" a={v} choisir={pourAujourdhui} />
       <div class="intitule">
         <p class="etiquette">
           Exercices <Accent s={s} />

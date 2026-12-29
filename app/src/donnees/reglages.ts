@@ -10,6 +10,8 @@ export interface Reglages {
   accent: string;
   /** the equipment they own */
   materiel: string[];
+  /** they have a mat: nearly everyone does, so yes unless they said no */
+  tapis: boolean;
   exclus: string[];
   favoris: string[];
   /** areas to spare */
@@ -28,7 +30,7 @@ export interface Reglages {
 export const MINUTES = [5, 10, 15, 20, 25, 30, 40];
 /** The kinds of session that can be the routine of every day; the first one is the usual one. */
 export const ROUTINES = exercices.ACCENTS.filter((a) => a.profil);
-export const DEFAUTS: Reglages = { profil: false, minutes: 15, accent: ROUTINES[0].id, materiel: [], exclus: [], favoris: [], menager: [], niveau: 0, voix: 0.9, sons: 0.7, musique: 0.75, ambiance: '', coupes: [] };
+export const DEFAUTS: Reglages = { profil: false, minutes: 15, accent: ROUTINES[0].id, materiel: [], tapis: true, exclus: [], favoris: [], menager: [], niveau: 0, voix: 0.9, sons: 0.7, musique: 0.75, ambiance: '', coupes: [] };
 
 const textes = (v: unknown): string[] => (Array.isArray(v) ? [...new Set(v.filter((x): x is string => typeof x === 'string'))] : []);
 const nombre = (v: unknown, a: number, b: number, d: number) => (typeof v === 'number' && Number.isFinite(v) ? Math.min(b, Math.max(a, v)) : d);
@@ -43,6 +45,7 @@ export function lireReglages(brut: unknown): Reglages {
     minutes: Math.round(nombre(r.minutes, exercices.DUREE.min, exercices.DUREE.max, DEFAUTS.minutes)),
     accent: accent.profil ? accent.id : DEFAUTS.accent,
     materiel: textes(r.materiel),
+    tapis: r.tapis !== false,
     exclus,
     favoris: textes(r.favoris).filter((f) => !exclus.includes(f)),
     menager: textes(r.menager),

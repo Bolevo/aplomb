@@ -1,0 +1,20 @@
+{
+  "noms": ["High lunge", "Crescent lunge", "Standing hip flexor stretch", "Hohe Hüftbeuger-Dehnung"],
+  "comme": "fente-basse",
+  "anatomie": [
+    "Le même étirement sans poser le genou : les deux jambes portent, et l'équilibre s'ajoute. [nous]"
+  ],
+  "technique": [
+    "Plier un peu le genou arrière pour rentrer le bassin, puis tendre la jambe sans perdre ce placement. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On cherche à descendre bas.", "corriger": "Rester plus haut : c'est le bassin rentré qui étire, pas la profondeur. [nous]" }
+  ],
+  "risques": [
+    "L'équilibre, sur l'avant du pied arrière. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : pieds plus écartés, une main sur un dossier. [nous]"
+  ],
+  "videos": ["yt-fente-haute-nico"]
+}

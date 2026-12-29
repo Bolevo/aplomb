@@ -1,0 +1,22 @@
+{
+  "noms": ["Standing angel", "W to Y", "Standing lat pull", "Engel im Stehen"],
+  "anatomie": [
+    "Le deltoïde monte les bras, les muscles entre les omoplates et le grand dorsal les tirent vers le bas. [nous]",
+    "Sans charge, c'est un travail d'endurance et d'amplitude plus que de force. [nous]"
+  ],
+  "technique": [
+    "Les mains restent un peu derrière les oreilles. [nous]",
+    "Tirer les coudes vers les poches arrière. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos se creuse quand les bras montent.", "corriger": "Garder les côtes du bas rentrées, monter moins. [nous]" },
+    { "quoi": "Les épaules montent vers les oreilles.", "corriger": "Les redescendre avant de tirer. [nous]" }
+  ],
+  "risques": [
+    "L'épaule, au-dessus de la tête. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse bras levés : s'arrêter quand les coudes sont à la hauteur des épaules. [nous]"
+  ],
+  "videos": []
+}

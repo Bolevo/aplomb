@@ -1,0 +1,23 @@
+{
+  "noms": ["Standing knee pull-down", "High knee pull", "Standing crunch"],
+  "anatomie": [
+    "Le grand droit rapproche les côtes du bassin, le psoas monte le genou, le ventre profond se creuse avec le souffle. [nous]",
+    "Debout, le poids du buste n'aide pas à charger les abdominaux : c'est la contraction voulue qui fait le travail, moins fort qu'un enroulement au sol. [nous]"
+  ],
+  "technique": [
+    "Tirer comme si l'air résistait, les coudes vers les côtes. [nous]",
+    "Une physiologiste du sport conseille, pour une montée de genou voisine, la cuisse jusqu'à l'horizontale, 10 à 15 fois par jambe. [aponet-debout] [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les bras tombent, le ventre ne fait rien.", "corriger": "Souffler d'abord, tirer ensuite. [nous]" },
+    { "quoi": "La jambe d'appui plie.", "corriger": "Monter le genou moins haut. [nous]" }
+  ],
+  "risques": [
+    "L'équilibre, sur une jambe. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : une main sur un mur. [nous]",
+    "Épaule douloureuse bras levés : partir des mains devant le visage. [nous]"
+  ],
+  "videos": []
+}

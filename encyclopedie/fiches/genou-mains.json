@@ -1,0 +1,25 @@
+{
+  "noms": ["Standing hand-to-knee isometric push", "Standing dead bug press", "Isometric knee press"],
+  "anatomie": [
+    "Les mains repoussent la cuisse, la cuisse repousse les mains : le grand droit et le psoas forcent sans que rien ne bouge. [nous]",
+    "Forcer un muscle contre un autre, sans charge, peut suffire à le renforcer : chez neuf jeunes hommes, douze semaines de contractions maximales du biceps contre le triceps ont augmenté la force des deux, et un peu leur épaisseur. [maeo-2014] C'était un autre muscle, et un effort maximal : ici on ne peut que l'espérer. [nous]"
+  ],
+  "technique": [
+    "La force monte en une ou deux secondes, elle ne claque pas. [nous]",
+    "Le dos reste long : si le buste se penche vers le genou, pousser moins fort. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On retient son souffle.", "corriger": "Souffler en comptant, à voix basse. [nous]" },
+    { "quoi": "Les épaules montent.", "corriger": "Pousser avec le ventre, bras presque tendus. [nous]" }
+  ],
+  "risques": [
+    "La tension artérielle, si l'on bloque sa respiration en poussant. [nous]",
+    "L'équilibre, sur une jambe. [nous]"
+  ],
+  "prudence": [
+    "Hypertension : pousser à moitié de sa force, sans jamais retenir son souffle. [nous]",
+    "Équilibre incertain : dos contre un mur. [nous]",
+    "Avant de la hanche douloureux : poser le pied sur une marche, et pousser moins. [nous]"
+  ],
+  "videos": []
+}

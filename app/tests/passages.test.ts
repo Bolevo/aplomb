@@ -30,12 +30,13 @@ describe('from one exercise to the next', () => {
     lireCorps(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength) as ArrayBuffer);
   });
   it.each([
-    [-1, 10],
-    [0, 15],
-    [1, 20],
-    [2, 15],
-  ])('leaves the time to get in place, calmly (level %i, %i min)', (niveau, minutes) => {
-    const { seances } = simuler({ niveau, minutes, assiduite: 1, materiel: ['poids', 'elastique', 'coussin'], echec: 0.05 }, 30, minutes);
+    [-1, 10, true],
+    [0, 15, true],
+    [1, 20, true],
+    [2, 15, true],
+    [0, 15, false],
+  ])('leaves the time to get in place, calmly (level %i, %i min, a mat: %s)', (niveau, minutes, tapis) => {
+    const { seances } = simuler({ niveau, minutes, tapis, assiduite: 1, materiel: ['poids', 'elastique', 'coussin'], echec: 0.05 }, 30, minutes);
     const presses: string[] = [];
     for (const { s } of seances) {
       const f = friseDe(s);

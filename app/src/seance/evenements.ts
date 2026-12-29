@@ -56,6 +56,9 @@ function accessoires(o: Pick<OptionsEvenements, 'accessoires'>, e: Etape, avant?
   return { avant: poser.map((a) => `app.poser.${a}`), apres: [...garder.map((a) => `app.garder.${a}`), ...prendre.map((a) => `${e.ex}.avec.${a}`)] };
 }
 
+/** The first words and the last ones: without a mat there is none to settle on, nor to get up from. */
+export const deSeance = (quoi: 'debut' | 'fin', s: Seance) => (s.tapis === false ? `app.${quoi}.debout` : `app.${quoi}`);
+
 /** Seconds to say these one after the other, with a silence after each. */
 const parole = (cles: string[], duree: OptionsEvenements['duree']) => cles.reduce((a, cle) => a + (duree(cle) ?? -ECART) + ECART, 0);
 
@@ -119,7 +122,7 @@ export function evenementsDe(f: Frise, o: OptionsEvenements): Evenement[] {
     let t = t0 + APRES_SON;
     if (i === 0) {
       son('debut', t0);
-      if (!f.seance.seule) dire('app.debut', t0 + 1.4, te);
+      if (!f.seance.seule) dire(deSeance('debut', f.seance), t0 + 1.4, te);
       t = Math.max(t, t0 + ouverture(f.seance));
     } else son(autreCote ? 'cote' : 'change', t0);
     const retour = etape.bloc === 'retour' && avant?.bloc !== 'retour';
@@ -220,7 +223,7 @@ export function evenementsDe(f: Frise, o: OptionsEvenements): Evenement[] {
   const fin = f.total - cloture(f.seance);
   if (f.segments.length) {
     son(f.seance.seule ? 'change' : 'fin', fin);
-    if (!f.seance.seule) dire('app.fin', fin + 1.6);
+    if (!f.seance.seule) dire(deSeance('fin', f.seance), fin + 1.6);
   }
   return out.sort((a, b) => a.t - b.t);
 }

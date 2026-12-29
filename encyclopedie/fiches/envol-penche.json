@@ -1,0 +1,23 @@
+{
+  "noms": ["Bent-over reverse fly", "Bent-over T raise", "Vorgebeugtes Seitheben", "リアレイズ"],
+  "anatomie": [
+    "L'arrière du deltoïde ouvre les bras, les rhomboïdes et le milieu du trapèze serrent les omoplates, le dos et l'arrière des cuisses tiennent le buste penché. [nous]",
+    "Mains vides, le poids des bras suffit pour une série lente ; avec des poids légers, l'effort monte vite. [nous]"
+  ],
+  "technique": [
+    "Se pencher depuis les hanches, dos long, puis ne plus bouger le buste. [nous]",
+    "Les coudes restent un peu pliés, et montent plus que les mains. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le buste se relève à chaque envol.", "corriger": "Monter les bras moins haut. [nous]" },
+    { "quoi": "Le cou se tend.", "corriger": "Regarder le sol un peu devant les pieds. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, qui tient le buste penché. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos : buste presque droit, ou assis au bord d'une chaise. [nous]",
+    "Vertiges tête penchée : garder le regard loin devant et remonter lentement. [nous]"
+  ],
+  "videos": []
+}

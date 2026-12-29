@@ -1,0 +1,22 @@
+{
+  "noms": ["Overhead triceps stretch", "Trizepsdehnung", "上腕三頭筋ストレッチ", "肱三头肌拉伸"],
+  "anatomie": [
+    "Coude plié et levé, la longue portion du triceps s'étire, avec le grand dorsal et le côté du dos. [nous]",
+    "Nous n'avons pas trouvé d'étude sur ce seul étirement. [nous]"
+  ],
+  "technique": [
+    "La main de l'autre bras guide le coude, elle ne tire pas. [nous]",
+    "Souffler laisse descendre les côtes et allonge le côté. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "La tête est poussée vers l'avant.", "corriger": "Garder le coude à côté de la tête, pas derrière. [nous]" },
+    { "quoi": "Le dos se creuse.", "corriger": "Rentrer les côtes du bas. [nous]" }
+  ],
+  "risques": [
+    "L'épaule, tout en haut de son amplitude. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse bras levés : le coude devant soi, à la hauteur des yeux, ou le bras croisé devant. [nous]"
+  ],
+  "videos": ["yt-triceps-hinge"]
+}

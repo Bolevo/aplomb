@@ -1,0 +1,23 @@
+{
+  "noms": ["Standing quad stretch", "Quadrizepsdehnung im Stehen", "立式股四头肌拉伸"],
+  "comme": "quadriceps-cote",
+  "anatomie": [
+    "Le même étirement, debout : l'équilibre s'y ajoute. [nous]"
+  ],
+  "technique": [
+    "Genoux serrés, corps grand, bassin rentré, une main sur un mur ou une chaise. [lta-debout]",
+    "Pousser l'avant de la hanche rend l'étirement plus efficace. [worcs-etirement]",
+    "Tenir au moins 30 secondes, trois fois, dit la fiche d'un hôpital britannique ; 15 à 30 secondes, dit une kinésithérapeute du sport. [worcs-etirement] [lta-debout] L'app choisit une tenue de cet ordre. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "On se penche en avant pour attraper le pied.", "corriger": "Plier d'abord le genou, puis passer la main derrière ; ou tenir la chaussette. [nous]" }
+  ],
+  "risques": [
+    "L'équilibre, sur une jambe. [nous]",
+    "L'avant du genou, plié à fond. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : près d'un mur, toujours. [nous]"
+  ],
+  "videos": ["yt-quadriceps-vigeo"]
+}

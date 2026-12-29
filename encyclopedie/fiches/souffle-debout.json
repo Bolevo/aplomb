@@ -1,0 +1,21 @@
+{
+  "noms": ["Standing slow breathing", "Zhan zhuang", "站桩"],
+  "comme": "respiration-allongee",
+  "anatomie": [
+    "La même respiration lente, debout, pour finir la séance là où l'on ne peut pas s'allonger. [nous]"
+  ],
+  "technique": [
+    "Les genoux ne sont pas verrouillés, le poids est au milieu des pieds. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les épaules montent à chaque inspiration.", "corriger": "Sentir le ventre pousser les mains. [nous]" }
+  ],
+  "risques": [
+    "La tête peut tourner après un effort, si l'on reste debout immobile. [nous]"
+  ],
+  "prudence": [
+    "Tête qui tourne : s'asseoir, et finir assis. [nous]",
+    "Malaises fréquents en restant debout : la faire assis. [nous]"
+  ],
+  "videos": []
+}

@@ -20,7 +20,7 @@ Une personne qui n'est pas du projet s'arrête d'ordinaire à l'étape 2 ou 3 ; 
   `muscles`) et dans les `noms` de `encyclopedie/fiches/`.
 - Est-ce un nouveau geste, ou un cran de plus dans une lignée ? Une variante plus dure ou plus facile rejoint sa `lignee`, avec le `rang`
   qui convient ; `niveau` et `effort` n'y redescendent jamais. Glisser une variante au milieu décale le `rang` des suivantes, jamais leur `id`.
-- Se fait-il seul, sur un tapis, avec au plus des poids légers, un élastique ou un coussin ?
+- Se fait-il seul, sur un tapis ou debout, avec au plus des poids légers, un élastique ou un coussin ?
 - Que disent les coachs reconnus et les études ? `exercices/SOURCES.md` montre ce qu'on en attend. Lire ce que l'on cite.
 
 ## 2. La fiche
@@ -39,6 +39,7 @@ Partir de la fiche la plus proche et la changer. Le sens de chaque champ est dan
 | `position` | une des sept positions de base, d'où l'exercice part et où il revient |
 | `vue`, `mode`, `cotes`, `bilateral` | `bilateral` est vrai si `cotes` vaut `separes`, et seulement là |
 | `materiel`, `option`, `accessoires` | une phrase par accessoire, la seule à le nommer ; mot pour mot celle d'un exercice où il se tient pareil |
+| `sansTapis` | absent, sauf deux cas : `true` pour un exercice debout qui n'a d'intérêt que sans tapis ; `false` pour un exercice debout qui en demande un |
 | `paroles` | `position` et `action` : 110 signes au plus. Deux à quatre `conseils` de 60 signes au plus |
 | `detail` | `but`, `eviter`, `plusFacile`, `plusDur` : en minuscule, avec un point, sans nommer l'accessoire en option |
 | `depart.pose`, `phases[].pose` | la pose à la **fin** de chaque phase, assez précise pour être dessinée : angles, appuis, hauteur |

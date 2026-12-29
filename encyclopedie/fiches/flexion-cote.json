@@ -1,0 +1,23 @@
+{
+  "noms": ["Standing side bend", "Overhead side bend", "Seitliches Neigen", "体側伸展"],
+  "anatomie": [
+    "D'un côté les obliques et le carré des lombes freinent la descente puis relèvent le buste ; de l'autre, la taille s'allonge jusqu'au bras. [nous]",
+    "Bras levés, le buste est plus lourd à relever que mains sur les hanches. [nous]"
+  ],
+  "technique": [
+    "Lentement, sans tomber vers l'avant, 10 à 15 fois. [aponet-debout]",
+    "Les deux pieds pèsent autant tout du long. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin part de l'autre côté.", "corriger": "Le garder entre deux murs imaginaires. [nous]" },
+    { "quoi": "Le buste tourne.", "corriger": "Garder les deux épaules face au même mur. [nous]" }
+  ],
+  "risques": [
+    "Très peu de charge. Le bas du dos peut pincer du côté où l'on se penche. [nous]"
+  ],
+  "prudence": [
+    "Bas du dos qui pince : se pencher moins, en se grandissant d'abord. [nous]",
+    "Épaule douloureuse bras levés : mains croisées sur les épaules. [nous]"
+  ],
+  "videos": ["yt-flexion-cleveland"]
+}

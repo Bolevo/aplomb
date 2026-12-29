@@ -1,0 +1,23 @@
+{
+  "noms": ["Standing side crunch", "Standing oblique crunch", "Seitlicher Crunch im Stehen"],
+  "anatomie": [
+    "Les obliques et le carré des lombes rapprochent les côtes du bassin, le psoas monte le genou, le moyen fessier de la jambe d'appui porte tout le corps. [nous]",
+    "Nous n'avons pas trouvé d'étude sur cet exercice. [nous]"
+  ],
+  "technique": [
+    "La hanche s'ouvre : le genou monte sur le côté, pas devant. [nous]",
+    "Une petite pause en haut fait plus que la vitesse. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Seul le genou monte.", "corriger": "Descendre aussi le coude, en raccourcissant la taille. [nous]" },
+    { "quoi": "Le buste part vers l'avant.", "corriger": "Penser au dos contre un mur. [nous]" }
+  ],
+  "risques": [
+    "L'équilibre, sur une jambe. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : une main sur un mur, l'autre derrière la tête. [nous]",
+    "Hanche qui pince en haut : monter le genou moins haut, un peu plus devant. [nous]"
+  ],
+  "videos": ["yt-cote-soh"]
+}

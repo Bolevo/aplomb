@@ -14,6 +14,7 @@ vi.mock('idb-keyval', () => ({
   promisifyRequest: async (x: unknown) => x,
 }));
 
+import { EXERCICES } from '../../exercices';
 import * as C from '../src/choix';
 import type { SeanceFaite } from '../src/contrat';
 import { jourPlus } from '../src/donnees/jour';
@@ -69,8 +70,8 @@ describe('choices', () => {
   it('whatever was tried before, only the last answers count', async () => {
     for (let g = 0; g < 15; g++) {
       const h = hasard(g);
-      const profil = (): Partial<Reglages> => ({ minutes: un(h, MINUTES), accent: un(h, ROUTINES).id, materiel: quelques(h, MATERIEL), menager: quelques(h, ZONES, 0.2), niveau: un(h, NIVEAUX), voix: h() });
-      const jour = () => ({ minutes: un(h, MINUTES), accent: un(h, ACCENTS), materiel: quelques(h, MATERIEL) });
+      const profil = (): Partial<Reglages> => ({ minutes: un(h, MINUTES), accent: un(h, ROUTINES).id, materiel: quelques(h, MATERIEL), tapis: h() < 0.5, menager: quelques(h, ZONES, 0.2), niveau: un(h, NIVEAUX), voix: h() });
+      const jour = () => ({ minutes: un(h, MINUTES), accent: un(h, ACCENTS), materiel: quelques(h, MATERIEL), tapis: h() < 0.5 });
       const morceau = <T extends object>(o: T) => Object.fromEntries(Object.entries(o).filter(() => h() < 0.4)) as Partial<T>;
       const gestes = [
         () => C.regler(morceau(profil())),
@@ -96,7 +97,7 @@ describe('choices', () => {
         C.regler({ exclus: [], favoris: [] });
         for (const cle of Object.keys(p) as (keyof Reglages)[]) if (cle !== 'exclus' && cle !== 'favoris') C.regler({ [cle]: p[cle] });
         C.annulerRetouches();
-        const mots = [...jamais.map((x) => () => C.gouter([x], 'jamais')), ...plus.filter((x) => !jamais.includes(x)).map((x) => () => C.gouter([x], 'plus')), () => C.pourAujourdhui({ minutes: j.minutes }), () => C.pourAujourdhui({ accent: j.accent }), () => C.pourAujourdhui({ materiel: [...j.materiel].reverse() }), () => void C.garder([hier])];
+        const mots = [...jamais.map((x) => () => C.gouter([x], 'jamais')), ...plus.filter((x) => !jamais.includes(x)).map((x) => () => C.gouter([x], 'plus')), () => C.pourAujourdhui({ minutes: j.minutes }), () => C.pourAujourdhui({ accent: j.accent }), () => C.pourAujourdhui({ materiel: [...j.materiel].reverse() }), () => C.pourAujourdhui({ tapis: j.tapis }), () => void C.garder([hier])];
         if (melange) mots.sort(() => h() - 0.5);
         for (const f of mots) {
           f();
@@ -130,6 +131,32 @@ describe('choices', () => {
     C.pourAujourdhui({ materiel: ['poids', 'elastique'] });
     expect(vue()).toEqual(avant);
     expect(avant.retouchee).toBe(false);
+  });
+  it('without a mat, for once: nothing on the floor, and the mat is back with the usual session', () => {
+    const debout = () => C.preparee.value.etapes.every((e) => EXERCICES[e.ex].position === 'debout');
+    const avant = vue();
+    expect(debout()).toBe(false);
+    C.pourAujourdhui({ tapis: false });
+    expect([debout(), C.retouchee.value, C.reglages.value.tapis]).toEqual([true, true, true]);
+    C.pourAujourdhui({ tapis: true });
+    expect(vue()).toEqual(avant);
+    // never at home, for once elsewhere
+    C.regler({ tapis: false });
+    expect([debout(), C.retouchee.value]).toEqual([true, false]);
+    C.pourAujourdhui({ tapis: true });
+    expect([debout(), C.retouchee.value]).toEqual([false, true]);
+  });
+  it('someone who used the app before it asked has a mat, and the session they had', async () => {
+    const { tapis: _, ...dAvant } = { ...DEFAUTS, profil: true, materiel: ['poids'] };
+    C.regler(dAvant);
+    const avant = vue();
+    tiroir.clear();
+    await C.relireChoix();
+    tiroir.set('/#reglages', JSON.stringify(dAvant));
+    await C.relireChoix();
+    expect(C.reglages.value.tapis).toBe(true);
+    expect(vue()).toEqual(avant);
+    expect(C.demande()).not.toHaveProperty('tapis');
   });
   it('an exercise changed: kept with the choices it was changed under, and gone with the session', async () => {
     const prevue = C.preparee.value;

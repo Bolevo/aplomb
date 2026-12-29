@@ -1,0 +1,23 @@
+{
+  "noms": ["Cross-body shoulder stretch", "Cross-arm stretch", "Horizontal adduction stretch", "胸前交叉拉伸"],
+  "anatomie": [
+    "L'arrière de l'épaule s'étire : la capsule, l'arrière du deltoïde et les muscles qui tiennent l'omoplate. [nous]",
+    "Chez des personnes à l'épaule raide mais sans douleur, il a fait gagner 20° de rotation ; un groupe qui ne s'étirait pas, aux épaules plus souples, en a gagné 6. [mcclure-2007] Une revue des essais conclut dans le même sens, chez des jeunes et à court terme. [mine-2017]"
+  ],
+  "technique": [
+    "Tirer au-dessus du coude, pas sur l'articulation. [nous]",
+    "L'épaule reste basse et l'omoplate en arrière : l'étirement vient plus tôt. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Tout le buste tourne.", "corriger": "Garder la poitrine de face, tirer moins. [nous]" },
+    { "quoi": "L'épaule monte vers l'oreille.", "corriger": "La redescendre avant de tirer. [nous]" }
+  ],
+  "risques": [
+    "Un pincement à l'avant ou au-dessus de l'épaule, si l'on force. [nous]"
+  ],
+  "prudence": [
+    "Pincement devant l'épaule : baisser le coude, ou arrêter. [nous]",
+    "Épaule opérée récemment : demander au chirurgien ou au kinésithérapeute. [nous]"
+  ],
+  "videos": ["yt-bras-baptist"]
+}

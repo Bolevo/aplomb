@@ -1,0 +1,23 @@
+{
+  "noms": ["Wood chop", "Woodchopper", "Holzhacken", "ウッドチョップ"],
+  "anatomie": [
+    "Les obliques tournent et plient le buste, puis le freinent ; les cuisses et les fessiers accompagnent la descente. [nous]",
+    "Mains vides, l'effort vient du contrôle : freiner la descente et remonter sans élan. [nous]"
+  ],
+  "technique": [
+    "Le genou plie et les pieds suivent la rotation : tout le corps tourne. [aponet-debout]",
+    "Une dizaine de fois, puis on change de côté. [aponet-debout] S'arrêter là où le geste reste facile. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les bras descendent seuls.", "corriger": "Garder les mains devant le sternum : elles suivent le buste. [nous]" },
+    { "quoi": "Le dos s'arrondit en bas.", "corriger": "Plier davantage les genoux, s'arrêter à la hanche. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, si l'on se plie et que l'on tourne vite. [nous]"
+  ],
+  "prudence": [
+    "Mal de dos : des épaules aux hanches seulement, lentement. [nous]",
+    "Ostéoporose : tourner lentement, dos droit, sans se plier. [brooke-wavell-2022] [nous]"
+  ],
+  "videos": ["yt-bucheron-abs"]
+}

@@ -1,0 +1,22 @@
+{
+  "noms": ["Standing upper back stretch", "Rhomboid stretch", "Oberer Rücken dehnen"],
+  "anatomie": [
+    "Les omoplates s'écartent : les rhomboïdes, le milieu du trapèze et les muscles le long du haut du dos s'étirent. [nous]",
+    "Nous n'avons pas trouvé d'étude sur ce seul étirement. [nous]"
+  ],
+  "technique": [
+    "Pousser les mains loin d'abord, arrondir ensuite. [nous]",
+    "Inspirer entre les omoplates, comme pour les écarter encore. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Tout le dos se plie vers l'avant.", "corriger": "Rester debout : seul le haut du dos s'arrondit. [nous]" },
+    { "quoi": "Les épaules montent.", "corriger": "Baisser les mains à la hauteur du sternum. [nous]" }
+  ],
+  "risques": [
+    "Très peu de charge. [nous]"
+  ],
+  "prudence": [
+    "Nuque douloureuse : garder la tête droite, sans rentrer le menton. [nous]"
+  ],
+  "videos": ["yt-dos-soh"]
+}

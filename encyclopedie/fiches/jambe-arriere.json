@@ -1,0 +1,24 @@
+{
+  "noms": ["Standing hip extension", "Standing glute kickback", "Hüftstreckung im Stehen"],
+  "anatomie": [
+    "Le grand fessier et les ischio-jambiers tirent la jambe en arrière ; le moyen fessier de la jambe d'appui tient le bassin. [nous]",
+    "Sans élastique, c'est la jambe d'appui et la tenue en haut qui font l'essentiel du travail. [nous]"
+  ],
+  "technique": [
+    "Le pied ne recule que d'une longueur de pied ou deux : plus loin, c'est le dos qui se creuse. [nous]",
+    "Serrer la fesse avant de lever. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bas du dos se creuse.", "corriger": "Pencher un peu le buste, ventre serré, et lever moins. [nous]" },
+    { "quoi": "Le bassin s'ouvre.", "corriger": "Garder les deux hanches face au même mur. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos, si l'on cherche la hauteur. [nous]",
+    "L'équilibre, sur une jambe. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : les mains sur une table ou un dossier. [nous]",
+    "Dos qui supporte mal d'être cambré : la pointe du pied arrière reste au sol. [nous]"
+  ],
+  "videos": ["yt-arriere-vna"]
+}

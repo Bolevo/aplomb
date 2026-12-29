@@ -77,10 +77,13 @@ const marche = (g: number, d: number, k: number, up?: 'G' | 'D'): PoseDef => ({
 const aller: Cle[] = [[0.12, marche(-0.02, -0.22, 0.12, 'G')], [0.24, marche(0.14, -0.22, 0.26)], [0.36, marche(0.14, 0.1, 0.4, 'D')], [0.48, marche(0.14, 0.42, 0.55)], [0.6, marche(0.45, 0.42, 0.7, 'G')], [0.72, marche(0.7, 0.42, 0.84)], [0.86, marche(0.7, 0.58, 0.95, 'D')], [1, marche(0.7, 0.7, 1)]];
 const retour: Cle[] = [...aller.slice(0, -1).reverse().map(([u, p]): Cle => [1 - u, p]), [1, marche(-0.22, -0.22, 0)]];
 
+/** The same walk, for the exercises that hold the plank at the end of it. */
+export const MARCHE = { debout, descendre: [[0.45, demi], [0.85, plie], [1, marche(-0.22, -0.22, 0)]] as Cle[], derouler: [[0.45, demi], [1, debout]] as Cle[], pas: marche };
+
 const tenue = (p: PoseDef, tour = 16, plus: Partial<Mouvement> = {}): Mouvement => ({ ...base, tour, depart: p, phases: { tenir: p }, ...plus });
 
 export const QUATRE: Record<string, Mouvement> = {
-  'marche-mains': { ...base, position: 'debout', depart: debout, phases: { descendre: [[0.45, demi], [0.85, plie], [1, marche(-0.22, -0.22, 0)]], avancer: aller, reculer: retour, derouler: [[0.45, demi], [1, debout]] } },
+  'marche-mains': { ...base, position: 'debout', depart: debout, phases: { descendre: MARCHE.descendre, avancer: aller, reculer: retour, derouler: MARCHE.derouler } },
   'chat-vache': { ...base, depart: QP, phases: { creuser: vache, arrondir: chat } },
   'cercles-hanche': { ...base, tour: 40, depart: v(QP, { ancre: 'genou', cote: 'G', en: [-0.2, null, 0.09] }), phases: { monter: { cles: [[0.3, genouMonte], [1, genouLeve]], lie: true }, tourner: { cles: [[1, genouArriere]], lie: true }, revenir: genouSous } },
   'fil-aiguille': { ...base, tour: 62, depart: v(QP, { brasD: { ...sol(0.23, 0.16), main: [0.23, 0.08, 0.16] } }), phases: { ouvrir: [[0.35, v(QP, { rot: 10, brasD: { main: [0.24, 0.2, 0.2], versCoude: [-1, 0, 0.6], doigts: [0.8, -0.6, 0.3], versPaume: [-0.4, -1, -0.4] } })], [1, filOuvert]], refermer: [[0.62, v(QP, { rot: -4, brasD: { main: [0.24, 0.17, 0.08], versCoude: [-0.6, 0.2, 1], doigts: [0.3, -0.4, -1], versPaume: [0, 0.8, -0.4] } })], [1, filFerme]] } },

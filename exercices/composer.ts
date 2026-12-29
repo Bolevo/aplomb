@@ -59,9 +59,13 @@ const PREP_MOYENNE = 9;
 
 // ───────────── Choisir la bonne variante d'une lignée
 
+/** Un accessoire élargit le choix ; l'absence de tapis le restreint : seuls les pieds et les mains touchent le sol. Ce qui
+ *  tient alors lieu des gestes au sol ne vient que là, et ne pèse sur rien quand il y a un tapis. */
+const surPlace = (d: Demande, e: Exercice) => (d.tapis === false ? (e.sansTapis ?? e.position === 'debout') : !e.sansTapis);
+
 /** Ce qui est écarté l'est partout : à l'échauffement, dans le corps de séance, et pour qui remplace ou durcit un exercice. */
 const possible = (c: Contexte, e: Exercice) =>
-  !c.d.exclus.includes(e.id) &&
+  !c.d.exclus.includes(e.id) && surPlace(c.d, e) &&
   (c.cardio || !estCardio(e)) &&
   !e.sollicite.some((z) => c.d.menager?.includes(z)) &&
   e.materiel.every((m) => c.d.materiel.includes(m)) &&
@@ -306,7 +310,7 @@ function priorites(c: Contexte, deja: Groupe[]): string[] {
     const m = MUSCLES[p] ?? [];
     const besoin = m.length ? m.reduce((t, x) => t + manque(v[x], c.bilan.volume[x] ?? 0), 0) / m.length : 0.3;
     const recent = m.length ? m.reduce((t, x) => t + (c.bilan.recent[x] ?? 0), 0) / m.length : 0;
-    const favoris = c.d.favoris.length ? TOUS.filter((e) => COEUR.includes(e.famille) && partDe(e) === p) : [];
+    const favoris = c.d.favoris.length ? TOUS.filter((e) => COEUR.includes(e.famille) && partDe(e) === p && surPlace(c.d, e)) : [];
     const aime = favoris.length ? favoris.filter((e) => c.d.favoris.includes(e.id)).length / favoris.length : 0;
     const part = c.recette.parts[p]! * borner(1 + 0.6 * besoin - 0.3 * recent, 0.4, 1.6) * (1 + 0.5 * aime);
     // Les zones qui attendent d'abord ; le thème prend ensuite le reste.
@@ -321,10 +325,11 @@ const PLACES = REGLAGES.places as Record<string, number>;
 const placePart = (c: Contexte, p: string) => c.recette.places?.[p] ?? PLACES[p] ?? 0.5;
 const placeDe = (c: Contexte, e: Exercice) => placePart(c, partDe(e)) + 0.4 * (c.alea() - 0.5);
 
-/** Un répertoire stable donne des repères, un peu de neuf garde l'envie : deux gestes inconnus par séance au plus. */
+/** Un répertoire stable donne des repères, un peu de neuf garde l'envie : deux gestes inconnus par séance au plus.
+ *  Ce qui tient lieu d'un geste au sol n'en est pas un : sans tapis, il faut bien remplacer d'un coup tout ce qui manque. */
 const tropNeuf = (c: Contexte, e: Exercice, deja: Groupe[]) => {
   const { neufs, libres } = REGLAGES.progression.nouveaute;
-  const neuf = (x: Exercice) => !c.bilan.lignees.has(x.lignee);
+  const neuf = (x: Exercice) => !x.sansTapis && !c.bilan.lignees.has(x.lignee);
   return !c.uneFois && c.bilan.seances >= libres && neuf(e) && deja.filter((g) => g.bloc === 'corps' && neuf(g.e)).length >= neufs;
 };
 
@@ -843,7 +848,7 @@ export function composer(d: Demande): Seance {
   const minutes = borner(d.minutes, REGLAGES.duree.min, REGLAGES.duree.max);
   const c = contexte({ ...d, minutes }, accent, recette, theme, bilan, graine);
   const gs = ajusterAuTemps(c, assembler(c));
-  return { id: `${d.jour}-${graine.toString(36)}`, titre: PAR_THEME.get(theme)!.nom, accent: accent.id, recette, theme, niveau: niveauDe(d.niveau), minutes: d.minutes, etapes: etapes(gs) };
+  return { id: `${d.jour}-${graine.toString(36)}`, titre: PAR_THEME.get(theme)!.nom, accent: accent.id, recette, theme, niveau: niveauDe(d.niveau), minutes: d.minutes, ...(d.tapis === false ? { tapis: false } : {}), etapes: etapes(gs) };
 }
 
 /** Une séance d'un seul exercice, pour voir et essayer un geste : consigne entière, dose du premier palier.

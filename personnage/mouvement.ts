@@ -1,5 +1,5 @@
 // A movement: the poses reached at the end of each phase, and how the body goes from one to the next.
-import { type V3, add, clamp, mul, rot, smooth } from './maths';
+import { type V3, add, clamp, cross, dot, mul, perp, Q1, qaxis, qfromto, qmap, rot, slerp, smooth, unit } from './maths';
 import { type Canal, type Cote, type Membres, type PoseDef, type PoseN, miroir, normaliser, varier } from './pose';
 import { type Etat, resoudre } from './solveur';
 import S from './squelette.json';
@@ -155,6 +155,17 @@ function numbers(a: number[], b: number[], za: number[] | undefined, zb: number[
   });
 }
 
+/** A hand that turns over between two keys (fingers, palm) rolls around its fingers, the palm passing before the body: number by number, it would
+ *  stay as it is and then flip in one image. Null when it turns less than a right angle or so. */
+function rouler(a: number[], b: number[], k: number): number[] | null {
+  const f = unit(a.slice(0, 3) as V3), g = unit(b.slice(0, 3) as V3), p = perp(a.slice(3) as V3, f), q = perp(b.slice(3) as V3, g);
+  if (Math.abs(qmap(f, p, g, q)[3]) > Math.cos(50 * Math.PI / 180)) return null;
+  const vire = qfromto(f, g), r = rot(vire, p); let tour = Math.atan2(dot(cross(r, q), g), dot(r, q));
+  if (Math.abs(tour) > 2.4 && rot(qaxis(g, tour / 2), r)[2] > 0) tour -= 2 * Math.PI * Math.sign(tour); // + is away from the body
+  const e = aisance(k), v = slerp(Q1, vire, e), h = rot(v, f);
+  return [...h, ...rot(qaxis(h, tour * e), rot(v, p))];
+}
+
 const known = new WeakMap<PoseN, WeakMap<PoseN, [PoseN, PoseN]>>();
 function pairs(a: PoseN, b: PoseN): [PoseN, PoseN] {
   let m = known.get(a); if (!m) known.set(a, (m = new WeakMap()));
@@ -184,7 +195,8 @@ export function entre(a: PoseN, b: PoseN, k: number, before?: PoseN, after?: Pos
   const side = (c: Cote): Membres => {
     const M: Membres = { doigts: num((p) => p[c].doigts) } as Membres;
     for (const w of ['bras', 'main', 'jambe', 'pied'] as const) {
-      const r = chan((p) => p[c][w]);
+      const r = chan((p) => p[c][w]), m = a[c][w];
+      if (r && w === 'main' && m.m.startsWith('abs:')) r.v = rouler(m.v, b[c][w].v, k) ?? r.v;
       M[w] = r ?? a[c][w];
       if (!r) (M.vers ??= { k: aisance(k) })[w] = b[c][w];
     }

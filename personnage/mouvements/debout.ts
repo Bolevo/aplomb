@@ -28,14 +28,14 @@ const largeur = pieds(0, 0.17, 15);
 /** Folded over, right leg straight and left knee bent: the right hip goes up. */
 const jambeTendue: PoseDef = {
   en: [-0.12, 0.79, 0], pel: 98, roul: 14, buste: 150, tete: 168, jambes: pieds(0, 0.1),
-  bras: { main: [0.2, 0.15, 0.14], versCoude: [-0.6, 0.1, 1], doigts: [0.25, -1, 0], versPaume: [-1, -0.2, -0.2], poing: 0.12 },
+  bras: { main: [0.2, 0.15, 0.14], versCoude: [-0.62, 0.09, 0.78], doigts: [0.25, -0.93, -0.25], versPaume: [-0.96, -0.21, -0.18], poing: 0.12 },
 };
 const squatHaut = v(DEBOUT, { en: [0, 0.822, 0], jambes: largeur });
 const squatBas = v(squatHaut, { en: [-0.25, 0.44, 0], pel: 40, buste: 33, tete: 14, bras: { ...DEVANT, lev: 120 } });
 const sumoHaut = v(DEBOUT, { cap: 90, en: [0, 0.752, 0], jambes: pieds(0, 0.4, 42), bras: MAINS_JOINTES });
 const sumoBas = v(sumoHaut, { en: [-0.07, 0.5, 0], pel: 12, buste: 6, tete: 2 });
 const cosaque = v(DEBOUT, { cap: 90, en: [0, 0.66, 0], pel: 4, jambes: pieds(0, 0.52, 18), bras: DEVANT });
-const cosaqueBas = v(cosaque, { en: [-0.14, 0.36, 0.27], pel: 34, buste: 24, tete: 6, bras: { ...DEVANT, lev: 112 }, jambeD: { ...pieds(0, 0.5, 30), versGenou: [1, 0.4, 0.6] }, jambeG: { cheville: [0, null, 0.52], pied: -52, ouv: 30, versGenou: [0.3, 1, 0.2] } });
+const cosaqueBas = v(cosaque, { en: [-0.14, 0.36, 0.27], pel: 34, buste: 24, tete: 6, bras: { ...DEVANT, lev: 112 }, jambeD: { ...pieds(0, 0.5, 30), versGenou: [1, 0.4, 0.6] }, jambeG: { cheville: [0, null, 0.52], pied: -52, ouv: 48, versGenou: [0.3, 1, 0.2] } });
 const elan = v(squatBas, { en: [-0.2, 0.5, 0], pel: 44, buste: 42, bras: { lev: -42, plan: 0, coude: 6, paume: 0, ecart: 24 } });
 const enAir = v(squatHaut, { en: [0, 0.985, 0], tete: -6, bras: { ...AU_CIEL, plan: 10 }, jambes: { cheville: [-0.02, 0.205, 0.12], pied: 48, solOrteils: 40 } });
 const pose = v(squatHaut, { en: [-0.04, 0.8, 0], pel: 10, buste: 10, tete: 0, bras: { lev: 138, plan: 14, coude: 12, paume: 0 }, jambes: { cheville: [-0.02, 0.13, 0.17], pied: 32, solOrteils: 0, ouv: 12 } });
@@ -61,7 +61,7 @@ const avion = v(surUne, { en: [-0.06, 0.8, 0.05], pel: 86, buste: 84, tete: 70, 
 const joints = v(DEBOUT, { cap: 90, en: [0, 0.832, 0], bras: MAINS_JOINTES, jambes: pieds(0, 0.055) });
 const pasCote = v(joints, { en: [-0.06, 0.8, 0.06], pel: 8, buste: 8, jambeD: { cheville: [0, 0.13, 0.42], pied: 8, ouv: 6, versGenou: [1, 0, 0.2] } });
 const pose2 = v(joints, { en: [-0.1, 0.7, 0.38], pel: 22, buste: 20, tete: 8, jambeD: { ...pieds(0, 0.74, 14), versGenou: [1, 0.3, 0.35] } });
-const fenteCote = v(joints, { en: [-0.2, 0.5, 0.57], pel: 42, buste: 38, tete: 16, jambeD: { ...pieds(0, 0.74, 14), versGenou: [1, 0.3, 0.35] } });
+const fenteCote = v(joints, { en: [-0.2, 0.5, 0.57], pel: 42, buste: 38, tete: 16, jambeG: { ...pieds(0, 0.055, 14), tranche: -12 }, jambeD: { ...pieds(0, 0.74, 14), versGenou: [1, 0.3, 0.35] } });
 
 // arms straight behind, small beats up
 const derriere = (lev: number): PoseDef => v(penche(30, -0.09, 0.815), { bras: { lev, plan: 0, coude: 2, paume: -86, poing: 0.05, ecart: 10 } });
@@ -75,7 +75,7 @@ const cercle: Cle[] = Array.from({ length: 8 }, (_, i) => { const a = ((i + 1) /
 export const DEBOUTS: Record<string, Mouvement> = {
   'respiration-debout': {
     ...debout, tour: 78, souffle: 'ample', depart: DEBOUT, phases: {
-      monter: [[0.5, v(DEBOUT, { bras: { ...CROIX, paume: 20 } })], [1, v(DEBOUT, { buste: -3, tete: -5, bras: { ...AU_CIEL, plan: 88, paume: 175 } })]],
+      monter: [[0.5, v(DEBOUT, { bras: { ...CROIX, paume: 20 } })], [1, v(DEBOUT, { buste: -3, tete: -5, bras: { ...AU_CIEL, plan: 88, rot: 90, paume: 85 } })]],
       descendre: [[0.5, v(DEBOUT, { bras: { ...CROIX, paume: 20 } })], [1, DEBOUT]],
     },
   },

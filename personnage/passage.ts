@@ -1,7 +1,7 @@
 // From one exercise to the next: how a person really gets up, lies down, sits or turns over.
 // The seven positions are linked by a few known ways; the path is the shortest chain of them.
 import { bassin, type Cle, entre, fixer, type Position } from './mouvement';
-import { COTE, DOS, MAIN_PLATE, QUATRE_PATTES, DESSUS_DU_PIED, TAILLEUR, VENTRE, ASSIS, DEBOUT } from './mouvements/bases';
+import { COTE, DOS, HANCHES, MAIN_PLATE, QUATRE_PATTES, DESSUS_DU_PIED, TAILLEUR, VENTRE, ASSIS, DEBOUT } from './mouvements/bases';
 import { type Canal, type Cote, miroir, normaliser, type PoseDef, type PoseN, varier as v } from './pose';
 import type { Bras, Fin, Jambe, Plan } from './pose';
 import { bout, dessous, Etat, hauteurs, MOU, NOMS, plier, resoudre } from './solveur';
@@ -200,6 +200,11 @@ function changerDeGenou(a: PoseN, b: PoseN): [number, PoseN][] | null {
   const passe = (c: Cote) => (c === 'G' ? passeGenou : miroir(passeGenou));
   return [[0.29, comme(a, passe(ca))], [0.5, comme(a, deuxGenoux)], [0.71, comme(b, passe(cb))]];
 }
+/** The same pose, the hands on the hips. */
+function surHanches(p: PoseN): PoseN {
+  const h = normaliser({ bras: HANCHES }), bras = (c: Cote): PoseN['G'] => ({ ...p[c], bras: h[c].bras, main: h[c].main, doigts: h[c].doigts });
+  return { ...p, G: bras('G'), D: bras('D') };
+}
 /** On the hands and one foot (a knee under the chest): the same with both feet back; null when they already are. */
 function auxDeuxPieds(x: PoseN): PoseN | null {
   for (const [c, o] of [['G', 'D'], ['D', 'G']] as [Cote, Cote][]) if (x[c].jambe.m === 'balle:sol' && x[o].jambe.m === 'balle:sol' && !x[c].jambe.v[3] && x[o].jambe.v[3]) return { ...x, [c]: { ...x[c], jambe: x[o].jambe, pied: x[o].pied } };
@@ -337,7 +342,7 @@ export function chemin(a: Bout, b: Bout): Chemin {
   if (apres > t0b && pb) for (const [u, p] of pb) raw.push({ u: (at + u * (apres - t0b)) / total, p });
   if (tb) raw.push({ u: 1 - t0b / total, p: tb });
   raw.push({ u: 1, p: b.p, tour: b.tour, oeil: b.oeil });
-  const genoux = !l.length && ha && hb ? changerDeGenou(a.p, b.p) : null;
+  const genoux = !l.length && ha && hb ? changerDeGenou(la ? surHanches(a.p) : a.p, lb ? surHanches(b.p) : b.p) : null; // a hand that has let go of its foot does not take it again
   if (genoux) return lier([raw[0], ...genoux.map(([u, p]) => ({ u, p })), raw[1]], 4.5);
   const c = lier(raw, total);
   if (raw.length > 2 || !flotte(c)) return c;

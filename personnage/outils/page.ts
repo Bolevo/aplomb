@@ -44,8 +44,8 @@ if (q.has('test')) {
     });
     return out.toDataURL('image/jpeg', 0.9);
   };
-  // the head alone, close: [exercise, phase, turn, height of the eye, eyelids, width of the view in metres], or a moment of the way from one exercise to the next, as the app sees it
-  (window as any).tete = async (l: { ex: string; phase: number; tour: number; oeil: number; yeux: number; large: number; vers?: string; k?: number; avance?: number; nom?: string }[], w: number, h: number, cols: number) => {
+  // the head alone, close, or the bone `os`: [exercise, phase, turn, height of the eye, eyelids, width of the view in metres], or a moment of the way from one exercise to the next, as the app sees it
+  (window as any).tete = async (l: { ex: string; phase: number; tour: number; oeil: number; yeux: number; large: number; os?: string; vers?: string; k?: number; avance?: number; nom?: string }[], w: number, h: number, cols: number) => {
     const { default: url } = await import('../corps.bin?url'), corps = lireCorps(await (await fetch(url)).arrayBuffer());
     const c = document.createElement('canvas'), out = document.createElement('canvas'), g = out.getContext('2d')!, gl = new THREE.WebGLRenderer({ canvas: c, antialias: true }), sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(16, w / h, 0.1, 30);
     out.width = w * cols; out.height = h * Math.ceil(l.length / cols); gl.setSize(w, h, false); sc.background = new THREE.Color('#2f8580');
@@ -57,7 +57,7 @@ if (q.has('test')) {
         E = resoudrePassage(q.p, q.sol); vu = { ...v, tour: v.tour + q.tour, oeil: v.oeil + f.oeil + (g.oeil - f.oeil) * v.k! };
       } else { E = tenir(poseA(f, v.phase, v.avance ?? 1)); if (v.avance !== undefined) vu = { ...v, tour: v.tour + f.tour, oeil: v.oeil + f.oeil }; }
       poserOmbres(E); placer(E);
-      const d = v.large / 2 / Math.tan((8 * Math.PI) / 180) / Math.min(1, w / h), o = (vu.oeil * Math.PI) / 180, a = (-vu.tour * Math.PI) / 180, t = E.p[NOMS.indexOf('head')], x = t[0] * Math.cos(a) + t[2] * Math.sin(a), z = -t[0] * Math.sin(a) + t[2] * Math.cos(a), y = t[1] + (v.ex === 'accueil' ? 0.09 : 0.04);
+      const d = v.large / 2 / Math.tan((8 * Math.PI) / 180) / Math.min(1, w / h), o = (vu.oeil * Math.PI) / 180, a = (-vu.tour * Math.PI) / 180, t = E.p[NOMS.indexOf(v.os ?? 'head')], x = t[0] * Math.cos(a) + t[2] * Math.sin(a), z = -t[0] * Math.sin(a) + t[2] * Math.cos(a), y = t[1] + (v.os ? 0 : v.ex === 'accueil' ? 0.09 : 0.04);
       tour.rotation.y = a; cam.rotation.set(-o, 0, 0); cam.position.set(x, y + d * Math.sin(o), z + d * Math.cos(o)); recul.value = 99; paupiere.value = v.yeux;
       gl.render(sc, cam); g.drawImage(c, (i % cols) * w, Math.floor(i / cols) * h);
       if (v.nom) { g.fillStyle = '#fff1da'; g.font = '12px sans-serif'; g.fillText(v.nom, (i % cols) * w + 5, Math.floor(i / cols) * h + 13); }

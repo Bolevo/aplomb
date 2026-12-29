@@ -29,13 +29,13 @@ const ecart = v(JAMBES_DEVANT, { en: [-0.2, null, 0], pel: 20, buste: 40, tete: 
 const papillon = v(ASSIS, { en: [-0.16, null, 0], pel: 8, buste: 14, tete: 12, jambes: { cheville: [0.17, null, 0.045], versGenou: [0.42, 0.22, 1], pied: 10, ouv: 4, tranche: 72 }, bras: { main: [0.2, 0.12, 0.09], versCoude: [-0.5, -0.2, 1], doigts: [0.6, -0.5, -0.6], versPaume: [-0.2, -1, -0.3], poing: 0.4 } });
 const torsion: PoseDef = {
   en: [-0.2, null, 0], pel: -2, buste: 2, tete: 0, rot: 48, trot: 26,
-  jambeG: { cheville: [0.55, null, 0.09], pied: -80, versGenou: [0.1, 1, 0] }, jambeD: { cheville: [0.2, null, -0.18], ...PIED_PLAT, versGenou: [0.25, 1, -0.1] },
+  jambeG: { cheville: [0.55, null, 0.09], pied: -80, versGenou: [0.1, 1, 0] }, jambeD: { cheville: [0.2, null, -0.18], ...PIED_PLAT, ouv: -16, tranche: 14, versGenou: [0.25, 1, -0.1] },
   brasG: { main: [-0.02, 0.25, -0.14], versCoude: [1, 0.6, -0.4], doigts: [-0.6, -0.8, -0.1], versPaume: [0, 0, 1], poing: 0.12 }, // round the knee, from outside
   brasD: { main: [-0.42, null, 0.12], versCoude: [-1, 0.2, 0.5], doigts: [-0.6, 0, 1], versPaume: [0, -1, 0], plat: 1, poing: 0 },
 };
 
 // knees from side to side, hands behind
-const large = (d: -1 | 0 | 1): PoseDef => v(appui, { en: [-0.22, null, 0], pel: -22, buste: -16, tete: -8, lacet: 10 * d, bras: { ...DERRIERE, main: [-0.5, null, 0.2] }, jambeD: { cheville: [0.3, null, 0.26], versGenou: d ? [0.2, 0.16, d] : [0.3, 1, 0], pied: 0, tranche: d > 0 ? 60 : d < 0 ? -58 : 0 }, jambeG: { cheville: [0.3, null, 0.26], versGenou: d ? [0.2, 0.16, -d] : [0.3, 1, 0], pied: 0, tranche: d > 0 ? -58 : d < 0 ? 60 : 0 } });
+const large = (d: -1 | 0 | 1): PoseDef => v(appui, { en: [-0.22, null, 0], pel: -22, buste: -16, tete: -8, lacet: 10 * d, bras: { ...DERRIERE, main: [-0.5, null, 0.2] }, jambeD: { cheville: [0.3, null, 0.26], versGenou: d ? [0.2, 0.16, d] : [0.3, 1, 0], pied: 0, ouv: d > 0 ? 20 : 0, tranche: d > 0 ? 80 : d < 0 ? -58 : 0 }, jambeG: { cheville: [0.3, null, 0.26], versGenou: d ? [0.2, 0.16, -d] : [0.3, 1, 0], pied: 0, ouv: d < 0 ? 20 : 0, tranche: d > 0 ? -58 : d < 0 ? 80 : 0 } });
 
 const tailleur: Pick<Mouvement, 'position' | 'tour'> = { position: 'tailleur', tour: 78 };
 const COTE_SOL: Bras = { main: [0, null, 0.36], versCoude: [-0.6, 0, 1], doigts: [0.3, 0, 1], versPaume: [0, -1, 0], plat: 1, poing: 0 };

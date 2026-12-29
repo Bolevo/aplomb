@@ -7,12 +7,13 @@ import { varier } from '../pose';
 export const MAIN_PLATE: Bras = { doigts: [1, 0, 0.12], versPaume: [0, -1, 0], plat: 1, poing: 0 };
 export const LE_LONG: Bras = { lev: 7, plan: 70, coude: 10, paume: -10 };
 export const AU_CIEL: Bras = { lev: 172, plan: 60, coude: 6, paume: 0, poing: 0.08 };
-export const HANCHES: Bras = { main: [-0.02, 0.12, 0.196], sur: 'bassin', versCoude: [-0.35, 0.1, 1], doigts: [0.95, -0.2, -0.12], versPaume: [-0.12, -0.15, -1], poing: 0.2 };
+export const HANCHES: Bras = { main: [-0.017, 0.123, 0.193], sur: 'bassin', versCoude: [-0.47, 0.13, 0.87], doigts: [0.6, -0.8, 0.02], versPaume: [-0.2, -0.17, -0.96], poing: 0.2 };
 export const NUQUE: Bras = { main: [-0.05, 0.07, 0.12], sur: 'tete', versCoude: [0.25, 0.1, 1], doigts: [-0.45, 0.25, -1], versPaume: [1, 0.1, -0.35], poing: 0.15 };
 export const MAINS_JOINTES: Bras = { main: [0.2, -0.02, 0.02], sur: 'buste', versCoude: [-0.2, -1, 0.9], doigts: [0.35, 1, -0.05], versPaume: [0, 0, -1], poing: 0.05 };
 // feet
 export const PIED_PLAT: Jambe = { pied: 0 };
-export const DESSUS_DU_PIED: Jambe = { pied: 178 };
+/** Lying on its top, the toes down and the heel up: an ankle points by 60 degrees, not in line with the shin. */
+export const DESSUS_DU_PIED: Jambe = { pied: 145, solOrteils: 168 };
 export const SUR_ORTEILS: Jambe = { pied: 82, solOrteils: 0 };
 
 export const DEBOUT: PoseDef = { pel: 0, bras: LE_LONG, jambes: { lev: 0, genou: 2, ...PIED_PLAT } };
@@ -38,8 +39,8 @@ export const DOS: PoseDef = {
 /** Same, thighs vertical and shins level. */
 export const TABLE: PoseDef = varier(DOS, { jambes: { lev: 83, genou: 90, pointe: 20 } });
 
-/** Face down, the legs lying on the floor down to the top of the feet: 98 degrees less the lean of the pelvis. */
-export const jambesAuSol = (pel: number): Jambe => ({ lev: pel - 82, genou: 0, plan: 0, pied: 172 });
+/** Face down, the legs lying on the floor from the knees to the toes: 96 degrees less the lean of the pelvis. */
+export const jambesAuSol = (pel: number): Jambe => ({ lev: pel - 84, genou: 0, plan: 0, ...DESSUS_DU_PIED });
 export const VENTRE: PoseDef = {
   en: [-0.05, null, 0], pel: 90, buste: 89, tete: 86,
   bras: { lev: 8, plan: 90, coude: 6, paume: 0 }, jambes: jambesAuSol(90),
@@ -56,9 +57,9 @@ export const JAMBES_DEVANT: PoseDef = {
 };
 export const TAILLEUR: PoseDef = {
   en: [-0.12, null, 0], pel: 2, buste: 3, tete: 2,
-  bras: { main: [0.105, 0.178, 0.24], versCoude: [-0.5, -0.4, 0.8], doigts: [0.75, -0.16, 0.45], versPaume: [0.2, 1, -0.1], poing: 0.3 },
-  jambeD: { cheville: [0.14, 0.102, -0.1], versGenou: [0.55, 0.05, 1], pied: 20, ouv: -75, tranche: 62 },
-  jambeG: { cheville: [0.25, 0.102, -0.09], versGenou: [0.6, 0.05, 1], pied: 20, ouv: -75, tranche: 62 },
+  bras: { main: [0.1, 0.185, 0.24], versCoude: [-0.52, -0.85, -0.07], doigts: [0.94, -0.06, 0.33], versPaume: [0.17, 0.94, -0.31], poing: 0.3 }, // the elbows hang under the shoulders: the palms can only face up from there
+  jambeD: { cheville: [0.139, 0.087, -0.102], versGenou: [0.46, 0.18, 0.87], pied: 14, ouv: -56, tranche: 80 },
+  jambeG: { cheville: [0.25, 0.087, -0.088], versGenou: [0.48, 0.2, 0.85], pied: 14, ouv: -48, tranche: 80 },
 };
 
 /** On the left side, facing the viewer, head on the arm; the top leg lies on the other one, knee on knee, foot on foot. */

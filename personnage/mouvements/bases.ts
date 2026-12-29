@@ -33,7 +33,7 @@ export const PLANCHE_COUDES: PoseDef = varier(CORPS_TENDU, { pel: 82, buste: 82,
 /** On the back, knees bent, feet flat. */
 export const DOS: PoseDef = {
   en: [0.1, null, 0], pel: -97, buste: -90, tete: -84,
-  bras: { lev: 14, plan: 90, coude: 6, paume: -80, poing: 0.1 },
+  bras: { main: [0.09, null, 0.25], versCoude: [-0.3, 0.2, 1], doigts: [1, 0, 0.05], versPaume: [0, -1, 0], plat: 1, poing: 0.03 },
   jambes: { cheville: [0.52, null, 0.1], versGenou: [0.3, 1, 0], ...PIED_PLAT },
 };
 /** Same, thighs vertical and shins level. */

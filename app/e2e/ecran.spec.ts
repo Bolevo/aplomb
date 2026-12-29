@@ -48,8 +48,10 @@ for (const [nom, [width, height]] of Object.entries(TAILLES))
     await page.locator('.dujour').click();
     await arrive('.tapis');
     await arrive();
-    await controler(['.p-seance', '.p-seance .fermer', '.soleil'], [['.soleil', '.p-seance .contenu'], ['.soleil', '.p-seance .fermer'], ['.p-seance .fermer', '.p-seance .contenu']]);
-    expect(await page.evaluate(() => [...document.querySelectorAll('.soleil *')].filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => e.className))).toEqual([]);
+    await page.getByRole('button', { name: '10', exact: true }).click(); // something to cancel
+    await expect(page.locator('.annuler')).toBeVisible();
+    await controler(['.p-seance', '.p-seance .fermer', '.annuler', '.soleil'], [['.soleil', '.p-seance .contenu'], ['.soleil', '.p-seance .fermer'], ['.p-seance .fermer', '.p-seance .contenu'], ['.annuler', '.p-seance .contenu'], ['.annuler', '.soleil'], ['.annuler', '.p-seance .fermer']]);
+    expect(await page.evaluate(() => [...document.querySelectorAll('.soleil *, .annuler')].filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => e.className))).toEqual([]);
     await page.locator('.soleil').click();
     await expect(page.locator('.app.joue')).toBeVisible();
     await arrive();

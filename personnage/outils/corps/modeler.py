@@ -116,6 +116,21 @@ v += normales(v, f) * (.0026 * ss(-.003, .006, tissu))[:, None]
 W2 = lisser(W, 3, 1 - W[:, [i for i, a in enumerate(N) if a.startswith(('finger',))]].sum(1))
 cou_de_pied = ss(.025, .045, v[:, 1]) * ss(.17, .12, v[:, 1]) * (np.abs(v[:, 0]) < .2); W2 = lisser(W2, 10, cou_de_pied)  # the heel comes towards the calf without a crease
 W2[:, 0] = 0
+# ---- the hips: a bone more on each side (upperleg00), that turns half as much as the thigh, for the buttock (solveur.ts, `fesse`).
+# Seen from the joint, what lies under it goes with the thigh, what lies above its back stays with the pelvis, and the skin between
+# them opens evenly like a fan: with the leg folded, the buttock stays round.
+N = N + ['upperleg00.L', 'upperleg00.R']; PAR = PAR + [0, 0]; J = np.r_[J, J[[ix['upperleg01.L'], ix['upperleg01.R']]]]; ix = {a: i for i, a in enumerate(N)}; W2 = np.c_[W2, np.zeros((n, 2))]
+JAMBE = [[ix[a + s] for a in ('upperleg01', 'upperleg02')] for s in ('.L', '.R')]; DOS = [ix[a] for a in ('spine05', 'spine04', 'spine03', 'spine02')]
+m = (W2[:, JAMBE[0] + JAMBE[1] + DOS].sum(1) > .9) * ss(.60, .68, v[:, 1]); jambe = np.stack([W2[:, j].sum(1) for j in JAMBE], 1); fesse, cuisse = np.zeros((n, 2)), np.zeros((n, 2))
+for k, (s, g_) in enumerate((('.L', 1), ('.R', -1))):
+    d = v - J[ix['upperleg01' + s]]; phi = np.abs(np.degrees(np.arctan2(-d[:, 2], -d[:, 1]))); w = 1 - np.where(d[:, 2] < 0, ss(12, 125, phi), ss(25, 165, phi)); w = .5 + (w - .5) * ss(0, .06, np.hypot(d[:, 1], d[:, 2]))
+    milieu = ss(-.015, .065, g_ * v[:, 0]); part = lambda w: np.stack([1 - (2 * w - 1) ** 2, np.maximum(0, 2 * w - 1) ** 2])  # shares of the buttock and of the thigh
+    entre = .5 * ss(70, 30, phi)[None]; fesse[:, k], cuisse[:, k] = part(w * milieu) * (1 - entre) + part(w) * milieu * entre  # flat between the legs, two buttocks behind
+    aine = ss(.02, .06, d[:, 2]); devant = part(np.clip(jambe[:, k], 0, 1) * ss(.975, .86, v[:, 1])); fesse[:, k] += (devant[0] - fesse[:, k]) * aine; cuisse[:, k] += (devant[1] - cuisse[:, k]) * aine  # the crease of the groin is shorter
+for x, anc in ((fesse, 0), (cuisse, jambe)): x += (anc - x) * (1 - m)[:, None]; x[:] = lisser(x, 14, m)
+bas = W2[:, DOS] + 1e-4 * np.array([1, 0, 0, 0]); bas *= (np.clip(1 - fesse.sum(1) - cuisse.sum(1), 0, 1) / bas.sum(1))[:, None]; W2[np.ix_(m > 0, DOS)] = bas[m > 0]
+for k, s in enumerate(('.L', '.R')): j = W2[:, JAMBE[k]] + 1e-4 * np.array([1, 0]); j *= (cuisse[:, k] / j.sum(1))[:, None]; W2[np.ix_(m > 0, JAMBE[k])] = j[m > 0]; W2[:, ix['upperleg00' + s]] = fesse[:, k]
+W2 /= W2.sum(1, keepdims=True)
 tag = np.zeros((n, 4), np.uint8); tag[:, 0] = np.round(np.clip(bras, 0, 1) * 200); tag[:, 1] = np.round(np.clip(lid / 1.6, 0, 1) * 255); tag[:, 2] = np.round(np.clip(cil, 0, 1) * 255); tag[:, 3] = np.round(np.clip(chev / .064 + .5, 0, 1) * 255)
 
 peau_ = points(29, 27, 28, 37)

@@ -50,13 +50,15 @@ test('everything can be reached with a remote', async ({ page }) => {
   // the session of the day
   await aller(page, 'ArrowDown', /Personnaliser/);
   await page.keyboard.press('Enter');
+  await page.waitForTimeout(600); // the panel and the sun are in their place
   await aller(page, 'ArrowDown', USUELLE.nom, 3);
   await aller(page, 'ArrowDown', 'Muscles et abdos', 3);
   await page.keyboard.press('Enter');
-  // what begins it is beside the list, wherever one is in it
-  await aller(page, 'ArrowLeft', /^Lancer/, 3);
+  // what begins it, and what takes the changes back, are beside the list, wherever one is in it
+  await aller(page, 'ArrowLeft', 'Annuler les changements', 3);
+  await aller(page, 'ArrowUp', /^Lancer/, 1);
   await page.keyboard.press('ArrowRight');
-  await expect(page.locator('.p-seance :focus')).toBeVisible();
+  await expect(page.locator('.p-seance .contenu :focus')).toBeVisible();
   await aller(page, 'ArrowUp', 'OK', 5);
   await page.keyboard.press('Enter');
   await expect(page.locator('.dujour')).toContainText('Muscles et abdos');

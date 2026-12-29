@@ -31,11 +31,13 @@ const mainsPosees: PoseDef = { en: [-0.31, 0.4, 0], pel: 77, buste: 76, tete: 68
 const ecartes = (a: number): Jambe => ({ ...pied(a, 0.115), ouv: 18, versGenou: [1, 0.4, 0.5] });
 /** The knees stay between the arms. */
 const serres: Jambe = { ...ecartes(0), versGenou: [1, 0.7, 0.2] };
-const COTE_D = (x = -0.35): Bras => ({ main: [x, null, 0.36], versCoude: [-0.6, 0.1, 1], doigts: [0.55, 0, 1], versPaume: [0, -1, 0], plat: 1, poing: 0 });
+const COTE_D = (x = -0.29): Bras => ({ main: [x, null, 0.35], versCoude: [-0.6, 0.1, 1], doigts: [0.55, 0, 1], versPaume: [0, -1, 0], plat: 1, poing: 0 });
+/** The other arm, held out in front for balance: well above the floor, the trunk leaning by `buste`. */
+const balance = (buste: number): Bras => ({ lev: 62 + buste, plan: 10, coude: 16, paume: 4 });
 const demiSquat: PoseDef = { en: [-0.2, 0.58, 0], pel: 36, buste: 38, tete: 24, bras: DEVANT, jambes: ecartes(0) };
-const accroupi: PoseDef = { en: [-0.23, 0.3, 0], pel: 46, buste: 50, tete: 34, rot: 6, brasG: DEVANT, brasD: { lev: 56, plan: 60, coude: 10, paume: -60 }, jambes: ecartes(0) };
-const mainCote: PoseDef = { en: [-0.25, 0.23, 0.02], pel: 38, buste: 46, tete: 30, rot: 16, incl: 12, brasG: DEVANT, brasD: COTE_D(), jambes: serres };
-const assisSerre: PoseDef = { en: [-0.31, null, 0], pel: 0, buste: 16, tete: 8, rot: 10, incl: 6, brasG: { ...DEVANT, lev: 66 }, brasD: COTE_D(), jambes: serres };
+const accroupi: PoseDef = { en: [-0.23, 0.3, 0], pel: 46, buste: 50, tete: 34, rot: 6, brasG: balance(50), brasD: { lev: 56, plan: 60, coude: 10, paume: -60 }, jambes: ecartes(0) };
+const mainCote: PoseDef = { en: [-0.26, 0.19, 0.03], pel: 34, buste: 40, tete: 26, rot: 20, incl: 17, brasG: balance(40), brasD: COTE_D(), jambes: serres };
+const assisSerre: PoseDef = { en: [-0.31, null, 0], pel: 0, buste: 16, tete: 8, rot: 10, incl: 8, brasG: balance(16), brasD: COTE_D(), jambes: serres };
 const piedsLoin: PoseDef = { en: [-0.25, null, 0], pel: -8, buste: 6, tete: 2, rot: 4, incl: 2, brasG: { lev: 48, plan: 14, coude: 30, paume: -20 }, brasD: COTE_D(), jambes: { ...pied(0.25, 0.1), versGenou: [0.5, 1, 0.15] } };
 
 // from hands and knees: one foot, then the other, comes between the hands
@@ -45,7 +47,7 @@ const pasG: PoseDef = { en: [-0.2, 0.425, 0.03], pel: 87, buste: 84, tete: 74, b
 const surPieds: PoseDef = { en: [-0.24, 0.42, 0], pel: 84, buste: 80, tete: 66, bras: sol(0.23, 0.16, [-1, 0, 0.7]), jambes: { ...ecartes(-0.02), versGenou: [1, 0.3, 0.9] } };
 /** The right hand goes over the knee, not through it. */
 const mainPasse: PoseDef = { en: [-0.24, 0.35, 0], pel: 70, buste: 70, tete: 56, rot: 8, incl: 4, brasG: sol(0.23, 0.16, [-1, 0, 0.7]), brasD: { lev: 74, plan: 78, coude: 14, paume: -60 }, jambeG: ecartes(-0.02), jambeD: { ...ecartes(-0.02), versGenou: [1, 0.4, 0.5] } };
-const mainRecule: PoseDef = { en: [-0.25, 0.25, 0.01], pel: 52, buste: 58, tete: 44, rot: 14, incl: 8, brasG: sol(0.23, 0.16, [-1, 0, 0.7]), brasD: { ...COTE_D(), main: [-0.33, null, 0.41] }, jambeG: ecartes(-0.02), jambeD: { ...ecartes(-0.02), versGenou: [1, 0.7, 0.2] } };
+const mainRecule: PoseDef = { en: [-0.26, 0.21, 0.03], pel: 46, buste: 50, tete: 38, rot: 20, incl: 14, brasG: sol(0.23, 0.16, [-1, 0, 0.7]), brasD: { ...COTE_D(), main: [-0.29, null, 0.38] }, jambeG: ecartes(-0.02), jambeD: { ...ecartes(-0.02), versGenou: [1, 0.7, 0.2] } };
 
 // down on the belly
 const allonge1 = v(QUATRE_PATTES, { en: [-0.36, null, 0], pel: 68, buste: 68, tete: 66, bras: sol(0.3, 0.2, [-0.9, 0.2, 0.6]), jambes: { lev: 12, genou: 42, pointe: 40 } });

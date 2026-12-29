@@ -42,11 +42,16 @@ export function Panneaux() {
       <div class={`tapis p-${p}`} data-feuille role="dialog" aria-modal={p !== 'seance'} aria-label={NOMS[p]} tabIndex={-1} ref={ref}>
         <div class="contenu" ref={contenu}>{p === 'seance' ? <LaSeance /> : p === 'exercices' ? <Exercices /> : p === 'parcours' ? <Parcours /> : p === 'reglages' ? <LesReglages /> : p === 'son' ? <LeSon /> : p === 'profil' ? <Profil premier /> : <Arret />}</div>
         {p !== 'profil' && <div class="poignee" {...tirerVersLeBas(fermer)} />}
-        {/* a cross would seem to give up what has just been changed there */}
+        {/* a cross would seem to give up what has just been changed there: that has its own button, as during a pause */}
         {p === 'seance' ? (
-          <button class="icone fermer" onClick={fermer}>
-            <b>OK</b>
-          </button>
+          <>
+            <button class="contour annuler" disabled={!retouchee.value} onClick={annulerRetouches}>
+              <Icone n="annuler" /> Annuler les changements
+            </button>
+            <button class="icone fermer" onClick={fermer}>
+              <b>OK</b>
+            </button>
+          </>
         ) : (
           p !== 'profil' && (
             <button class="icone fermer" onClick={fermer} aria-label="Fermer">
@@ -75,14 +80,9 @@ function LaSeance() {
       <Choix nom="Type de séance" valeurs={exercices.ACCENTS.map((a) => [a.id, a.nom, a.theme] as [string, string, string?])} choisi={(a) => a === v.accent} choisir={(accent) => pourAujourdhui({ accent })} />
       <p class="etiquette">Accessoires sous la main</p>
       <Accessoires nom="Accessoires sous la main" a={v} choisir={pourAujourdhui} />
-      <div class="intitule">
-        <p class="etiquette">
-          Exercices <Accent s={s} />
-        </p>
-        <button class="texte" disabled={!retouchee.value} onClick={annulerRetouches}>
-          Revenir à la séance prévue
-        </button>
-      </div>
+      <p class="etiquette intitule">
+        Exercices <Accent s={s} />
+      </p>
       <ul class="liste">
         {lignes.map((l) => {
           const e = exercices.EXERCICES[l.ex];

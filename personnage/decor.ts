@@ -67,7 +67,8 @@ const JOUR: [number, [number, number, number]][] = [
 
 export function creerDecor(): Decor {
   const salle = new THREE.Group(), tapis = new THREE.Group();
-  salle.add(mesh(new THREE.PlaneGeometry(60, 40), uni(P.mur), 0, 19, MUR));
+  // painted first and behind everything: drawn without a graphics card, so large a wall sometimes came out in front, and hid all the rest
+  const mur = mesh(new THREE.PlaneGeometry(60, 40), uni(P.mur), 0, 19, MUR); mur.renderOrder = -1; mur.material.depthWrite = false; salle.add(mur);
   const ton = uni(P.arche), voute = mesh(new THREE.CircleGeometry(1, 64, 0, Math.PI), ton, 0, 0, MUR + 0.01), pan = mesh(new THREE.PlaneGeometry(2, 1), ton, 0, 0, MUR + 0.01);
   salle.add(voute, pan, mesh(new THREE.BoxGeometry(60, 0.1, 0.03), uni(P.plinthe), 0, 0.03, MUR + 0.02));
   const floor = mesh(new THREE.PlaneGeometry(60, 24), sol(P.sol, P.solOmbre), 0, -0.012, MUR + 12); floor.rotation.x = -Math.PI / 2;

@@ -42,7 +42,7 @@ describe('composer', () => {
         verifier(composer(d), d);
       }
     });
-  }, 20_000);
+  });
 
   it('rend toujours la même séance pour la même demande', () => {
     expect(composer(base)).toEqual(composer(base));
@@ -183,7 +183,7 @@ describe('routine et séance particulière', () => {
       expect(Math.abs(dureeTotale(s.etapes) - 900), `${exclus[0]}… ${accent} ${niveau}`).toBeLessThanOrEqual(45);
       expect(s.etapes.some((x) => exclus.includes(x.ex))).toBe(false);
     }
-  }, 20_000);
+  });
 });
 
 describe('accessoires', () => {
@@ -241,7 +241,7 @@ describe('accessoires', () => {
     for (const accent of ['equilibre', 'muscle', 'haut', 'dos']) for (const materiel of [['poids'], ['elastique']]) {
       expect(parts({ accent, materiel }, 60).servi, `${accent} ${materiel}`).toBeGreaterThan(0.7);
     }
-  }, 20_000);
+  });
 });
 
 describe('chaque thème va au bout de son idée', () => {
@@ -302,7 +302,7 @@ describe('ordre de la séance', () => {
       }
       if (minutes === 15) expect(froids / s.length, `${accent} ${niveau}`).toBeLessThan(0.1);
     }
-  }, 60_000);
+  });
 
   it('commence debout, n’attaque pas par le plus dur, et ne se relève presque jamais', () => {
     const corps = (s: (typeof fortes)[number]) => s.filter((x) => x.bloc === 'corps').map((x) => x.e);
@@ -339,7 +339,7 @@ describe('ordre de la séance', () => {
       expect(nombre / jours.length, `${accent} ${niveau}`).toBeGreaterThan(1.5);
       expect(utiles / nombre, `${accent} ${niveau}`).toBeGreaterThan(0.85);
     }
-  }, 20_000);
+  });
 });
 
 describe('ce que l’on retient des coachs', () => {
@@ -407,7 +407,7 @@ describe('ce que l’on retient des coachs', () => {
       });
       expect(trop, `${accent} ${niveau}`).toBeLessThanOrEqual(1);
     }
-  }, 20_000);
+  });
 
   it('en Pilates, on finit par une extension du dos', () => {
     for (const niveau of [0, 1, 2]) {
@@ -526,7 +526,7 @@ describe('modifier une séance', () => {
         if (minutes * 60 > faitAvant + 150) verifier(n, d, 40);
       }
     }
-  }, 20_000);
+  });
 
   it('remplace un exercice par un autre de même durée, le reste ne bouge pas', () => {
     for (const jour of jours) {
@@ -571,5 +571,5 @@ describe('modifier une séance', () => {
       });
     }
     expect(sans / n).toBeLessThan(0.02);
-  }, 20_000);
+  });
 });

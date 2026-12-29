@@ -12,4 +12,4 @@ test('durees.json is up to date (one way in twelve)', () => {
     vers.forEach((s, i) => { if (s !== null && s !== l[a][i]) faux.push(`${a} > ${liste[i]}: ${s} s, written ${l[a][i]}`); });
   }
   expect(faux).toEqual([]);
-}, 60_000);
+});

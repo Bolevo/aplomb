@@ -1,4 +1,4 @@
-// From a pose (a few numbers) to the 66 bones: spine by angles, limbs by angles or by the place of
+// From a pose (a few numbers) to the 68 bones: spine by angles, limbs by angles or by the place of
 // the hand and foot, and the floor always under what touches it. Pure function, no memory.
 import S from './squelette.json';
 import { type Q, Q1, RAD, type V3, add, clamp, cross, dot, len, lerp3, mad, mix, mul, perp, qaxis, qfromto, qinv, qmap, qmul, qtwist, rot, slerp, smooth, sub, unit } from './maths';
@@ -207,7 +207,7 @@ export function resoudre(P: PoseN, E = new Etat(), hausse = 0): Etat {
     }
     E.plans['jambe' + c] = plan(g, o.u, o.l, pelvis);
     const thigh = qmap(o.ul, o.ln, g.u, g.n), soft = qmul(qfromto(unit(rot(q0, o.ul)), g.u), q0);
-    put('upperleg01' + s, slerp(soft, thigh, 0.5)); put('upperleg02' + s, thigh);
+    put('upperleg01' + s, slerp(soft, thigh, 0.5)); put('upperleg02' + s, thigh); fesse(E, c);
     // the first segment is short and turns less: put the knee back where it should be
     const knee = mad(root, g.u, o.u), shin = qmap(o.ll, o.ln, g.l, g.n);
     G[ix['lowerleg01' + s]] = shin; W[ix['lowerleg01' + s]] = knee;
@@ -484,6 +484,14 @@ export function silhouette(E: Etat): number[] {
   for (const c of CHEVEUX) out.push(...add(E.p[i], rot(E.q[i], c)));
   return out;
 }
+/** How far the buttock comes out from under the thigh of a folded leg (m). */
+const FESSE = 0.022;
+/** The bone of the buttock: it turns half as much as the thigh, so that the skin behind the hip opens like a fan and stays round. */
+function fesse({ q: G, p: W }: Etat, c: Cote): void {
+  const s = '.' + C[c], i = ix['upperleg00' + s], o = unit(limb[c].ul), q = qmul(qinv(G[0]), G[ix['upperleg02' + s]]), u = rot(q, o), swing = qfromto(o, u);
+  const demi = qmul(slerp(Q1, swing, 0.5), slerp(Q1, qmul(qinv(swing), q), 0.5)), sort = FESSE * smooth(0.5, 2.3, Math.acos(clamp(dot(o, u), -1, 1))) * smooth(0, 0.6, u[2] + Math.max(0, u[1]));
+  G[i] = qmul(G[0], demi); W[i] = add(W[ix['upperleg01' + s]], rot(G[i], [0, -0.4 * sort, -0.92 * sort]));
+}
 /** What a soft hand or foot sinks into the mat (m). */
 export const MOU = 0.006;
 /** Bends a limb again so that it ends at `to`, its knee or elbow towards `p` (seen from the line of the limb). The hand or foot keeps its direction,
@@ -508,6 +516,7 @@ export function replier(E: Etat, w: 'bras' | 'jambe', c: Cote, to: V3, p: V3, su
     } else if (!/clavicle|shoulder/.test(NOMS[i])) G[i] = qmul(bout, G[i]);
     if (i !== r && !/clavicle|shoulder/.test(NOMS[i])) W[i] = add(W[PARENT[i]], rot(G[PARENT[i]], local[m]));
   });
+  if (leg) fesse(E, c);
 }
 /** Height under which the middle of a knee, of an elbow is in the floor (one that lies on it is 15 mm higher: small things are left to the mat). */
 const ARTICULATION = { jambe: 0.034, bras: 0.024 };

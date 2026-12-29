@@ -41,6 +41,8 @@ test('a new version is there at once at rest, and never in the middle of a sessi
   await ouvrir(page);
   await page.reload();
   expect(await version()).toBe('v1');
+  // the app has been open a moment, its files are read
+  await page.waitForTimeout(3000);
   const revenir = () => page.evaluate(() => void document.dispatchEvent(new Event('visibilitychange')));
   // published while the app is open: seen when the person comes back to it. More than once here: the
   // browser joins this question to the one it asks by itself on opening, if that one is still under way,
@@ -66,7 +68,7 @@ test('a new version is there at once at rest, and never in the middle of a sessi
 });
 
 // (with 3D, hence without CI=1: the browser, busy with the image, did not ask by itself)
-test('opened again, the app asks at once whether there is a new version', async ({ page }) => {
+test('opened again, the app asks by itself whether there is a new version', async ({ page }) => {
   await ouvrir(page);
   await page.waitForTimeout(3000);
   publiee = 'v2';

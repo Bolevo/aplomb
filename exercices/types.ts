@@ -45,6 +45,9 @@ export interface Exercice {
   option: string[]; // ajouté à qui l'a, pour durcir un geste acquis ou pour le confort
   /** Une phrase par accessoire de `materiel` et d'`option`, dite et écrite telle quelle : le prendre, et où le tenir. */
   accessoires?: Record<string, string>;
+  /** Sans tapis, un exercice vient s'il se fait debout. `true` : il tient lieu des gestes au sol, et ne vient que là.
+   *  `false` : il demande un tapis, quoique debout. */
+  sansTapis?: boolean;
   paroles: { position: string; action: string; conseils: string[] };
   /** À lire si on le demande, jamais dit : à quoi il sert, l'erreur à éviter, et comment l'adoucir ou le durcir soi-même. */
   detail: { but: string; eviter: string; plusFacile: string; plusDur: string };
@@ -87,6 +90,8 @@ export interface Seance {
   /** Son thème, un des THEMES. À recopier dans l'historique. */
   theme?: string;
   minutes: number;
+  /** Composée sans tapis : la voix n'en parle pas. */
+  tapis?: false;
   etapes: Etape[];
 }
 
@@ -120,6 +125,8 @@ export interface Demande {
   minutes: number;
   accent?: string;
   materiel: string[];
+  /** `false` : pas de tapis, seuls les pieds et les mains touchent le sol. Absent : il y en a un. */
+  tapis?: boolean;
   exclus: string[];
   favoris: string[];
   /** Un des NIVEAUX, de -1 à 2 ; 0 par défaut. */

@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { expect, noterErreurs, rouvrir, test, USUELLE, type Page } from './essai';
 import { faite, garderFaites, jourDe } from './historique';
 
@@ -10,6 +12,7 @@ test.beforeEach(async ({ page }) => {
 });
 test.afterEach(() => expect(erreurs).toEqual([]));
 
+const DEBOUT = new Set((JSON.parse(readFileSync(join(import.meta.dirname, '../../exercices/donnees/exercices.json'), 'utf8')) as { id: string; position: string }[]).filter((e) => e.position === 'debout').map((e) => e.id));
 const garde = (p: Page) => p.evaluate(() => JSON.parse(localStorage.getItem('/#reglages') ?? '{}'));
 const ouvrirSeance = (p: Page) => p.locator('.dujour').click();
 const type = (p: Page, nom: string) => p.getByRole('group', { name: 'Type de séance' }).getByRole('button', { name: nom, exact: true });
@@ -24,11 +27,12 @@ test.describe('the first time', () => {
     await expect(profil.getByRole('button', { name: 'En forme' })).toHaveAttribute('aria-pressed', 'true'); // the usual choices are made
     await profil.getByRole('button', { name: 'Je me dépasse' }).click();
     await profil.getByRole('button', { name: 'Muscles et abdos' }).click();
+    await expect(profil.getByRole('button', { name: 'Tapis' })).toHaveAttribute('aria-pressed', 'true'); // nearly everyone has one: only who has none says so
     await profil.getByRole('button', { name: 'Poids légers' }).click();
     await profil.getByRole('group', { name: 'Minutes par jour' }).getByRole('button', { name: '20' }).click();
     await voir.click();
     await expect(profil).toBeHidden();
-    expect(await garde(page)).toMatchObject({ profil: true, niveau: 2, accent: 'muscle', materiel: ['poids'], minutes: 20 });
+    expect(await garde(page)).toMatchObject({ profil: true, niveau: 2, accent: 'muscle', materiel: ['poids'], tapis: true, minutes: 20 });
     await expect(page.locator('.dujour')).toContainText('20 min Muscles et abdos');
     await rouvrir(page);
     await expect(page.locator('.app.repos')).toBeVisible();
@@ -87,6 +91,40 @@ test('the equipment of the profile is there by default, and changed for one sess
   await page.getByRole('button', { name: 'Revenir à la séance prévue' }).click();
   await expect(accessoire('Poids légers')).toHaveAttribute('aria-pressed', 'true');
   await expect(accessoire('Élastique')).toHaveAttribute('aria-pressed', 'false');
+});
+
+test('without a mat, for one session: everything is done standing, and the mat is back with the next one', async ({ page }) => {
+  const tapis = page.getByRole('group', { name: 'Accessoires sous la main' }).getByRole('button', { name: 'Tapis' });
+  const faits = async (): Promise<string[]> => {
+    await page.keyboard.press('Escape');
+    await page.locator('.soleil').click();
+    await expect(page.locator('.app.joue')).toBeVisible();
+    await page.keyboard.press('Escape'); // paused, it is written down
+    await expect(page.locator('.app.arrete')).toBeVisible();
+    return page.evaluate(() => JSON.parse(localStorage.getItem('/#encours')!).seance.etapes.map((e: { ex: string }) => e.ex));
+  };
+  // a profile from before the question was asked: there is a mat
+  await page.evaluate(() => localStorage.setItem('/#reglages', '{"profil":true}'));
+  await page.reload();
+  await ouvrirSeance(page);
+  await expect(tapis).toHaveAttribute('aria-pressed', 'true');
+  await tapis.click();
+  await expect(tapis).toHaveAttribute('aria-pressed', 'false');
+  await type(page, 'Abdos').click();
+  await page.keyboard.press('Escape');
+  await rouvrir(page);
+  await ouvrirSeance(page);
+  await expect(tapis).toHaveAttribute('aria-pressed', 'false');
+  expect((await garde(page)).tapis ?? true).toBe(true); // the profile keeps it
+  const exs = await faits();
+  expect(exs.length).toBeGreaterThan(8);
+  expect(exs.filter((x) => !DEBOUT.has(x))).toEqual([]);
+  // given up before anything was done, it is still there to change
+  await page.getByRole('button', { name: 'Quitter la séance' }).click();
+  await ouvrirSeance(page);
+  await page.getByRole('button', { name: 'Revenir à la séance prévue' }).click();
+  await expect(tapis).toHaveAttribute('aria-pressed', 'true');
+  expect((await faits()).some((x) => !DEBOUT.has(x))).toBe(true);
 });
 
 test('starting again: the settings only, or everything', async ({ page }) => {

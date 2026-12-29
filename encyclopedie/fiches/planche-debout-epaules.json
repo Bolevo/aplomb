@@ -1,0 +1,22 @@
+{
+  "noms": ["Walkout with shoulder taps", "Inchworm shoulder tap"],
+  "comme": "planche",
+  "anatomie": [
+    "La planche rejointe depuis debout ; une main quitte alors le sol, et les obliques empêchent le bassin de tourner. [nous]"
+  ],
+  "technique": [
+    "Écarter les pieds avant de lever la première main. [nous]",
+    "Plier les genoux pour poser les mains, puis pour revenir. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin se balance à chaque main.", "corriger": "Ralentir, pieds plus écartés. [nous]" }
+  ],
+  "risques": [
+    "Le vertige en se relevant. [nous]",
+    "Les poignets, qui portent tour à tour. [nous]"
+  ],
+  "prudence": [
+    "Poignets ou équilibre fragiles : garder la planche simple, mains sur une table. [nous]"
+  ],
+  "videos": []
+}

@@ -31,6 +31,8 @@ export interface Exercice {
   option: string[];
   /** for each piece of equipment it can take, the sentence that says how: said and read as it is */
   accessoires?: Record<string, string>;
+  /** true: stands in for the floor exercises, comes only when there is no mat; false: never comes without one */
+  sansTapis?: boolean;
   /** 'cardio': has its own music */
   famille?: string;
 }
@@ -61,6 +63,8 @@ export interface Seance {
   /** the level it was made for (NIVEAUX); that of a step is something else: how far along in the movement */
   niveau?: number;
   minutes: number;
+  /** made without a mat: the voice does not mention one */
+  tapis?: false;
   etapes: Etape[];
   /** set by the app: one exercise tried on its own. Nothing of it is ever written down. */
   seule?: true;
@@ -103,6 +107,8 @@ export interface Demande {
   /** the one of every day: another one, for once, is given in full, without a lighter day */
   routine?: string;
   materiel: string[];
+  /** false: no mat, only the feet and the hands touch the floor; absent: there is one */
+  tapis?: boolean;
   exclus: string[];
   favoris: string[];
   niveau?: number;

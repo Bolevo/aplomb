@@ -1,0 +1,21 @@
+{
+  "noms": ["Standing hamstring stretch", "Heel-forward hamstring stretch", "Oberschenkelrückseite dehnen"],
+  "comme": "demi-ecart",
+  "anatomie": [
+    "Le placement du bassin compte plus que la façon d'étirer : basculé vers l'avant, dos long, dix personnes ont gagné en souplesse en huit séances ; bassin rentré, dix autres n'ont rien gagné de net. [sullivan-1992]"
+  ],
+  "technique": [
+    "Pointe du pied vers soi, talon poussé dans l'appui, puis se pencher depuis les hanches, dos droit. [worcs-etirement]",
+    "Tenir au moins 30 secondes, trois fois, dit la fiche d'un hôpital britannique ; 15 à 30 secondes, dit une kinésithérapeute du sport. [worcs-etirement] [lta-debout] L'app choisit une tenue de cet ordre. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'arrondit.", "corriger": "Remonter la poitrine et reculer les hanches. [nous]" }
+  ],
+  "risques": [
+    "L'arrière du genou, si l'on appuie dessus avec les mains. [nous]"
+  ],
+  "prudence": [
+    "Vertiges tête penchée : garder le buste haut. [nous]"
+  ],
+  "videos": ["yt-ischios-hinge"]
+}

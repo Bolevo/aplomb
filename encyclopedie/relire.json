@@ -3,5 +3,6 @@
   { "quoi": "L'épaule, quand elle porte le corps, bras en arrière", "ex": ["dips-sol", "table-inversee", "planche-inversee", "crabe"] },
   { "quoi": "Le genou, très plié sur une seule jambe", "ex": ["squat-patineur", "squat-pistolet"] },
   { "quoi": "La réception des sauts", "ex": ["fente-sautee", "burpee"] },
+  { "quoi": "La planche rejointe depuis debout, tête en bas puis relevée, sur un sol dur", "ex": ["planche-debout", "planche-debout-epaules", "pompe-debout"] },
   { "quoi": "L'amplitude et la durée des étirements profonds de la hanche et de la nuque", "ex": ["grenouille", "demi-ecart", "nuque"] }
 ]

@@ -1,0 +1,20 @@
+{
+  "noms": ["Bent-over Y raise", "Standing Y raise", "Y-Heben"],
+  "comme": "envol-penche",
+  "anatomie": [
+    "Bras levés dans le prolongement du corps, à plat ventre, le bas du trapèze travaille à son maximum. [ekstrom-2003] Debout, buste penché, le geste est le même, et le dos doit en plus tenir le buste. [nous]"
+  ],
+  "technique": [
+    "Les pouces vers le ciel, les bras ouverts en V : ni en croix, ni parallèles. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les épaules remontent vers les oreilles.", "corriger": "Les faire glisser vers les hanches avant de lever. [nous]" }
+  ],
+  "risques": [
+    "L'épaule et le bas du dos, plus chargés que bras en croix. [nous]"
+  ],
+  "prudence": [
+    "Épaule douloureuse bras levés : rester à l'envol bras en croix. [nous]"
+  ],
+  "videos": ["yt-v-oip"]
+}

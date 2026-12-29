@@ -63,12 +63,13 @@ function associations(e: Exercice): [string, string[]][] {
   ];
 }
 
-/** Part des séances « Complet » de 15 minutes où l'exercice revient, pour chaque niveau : six mois simulés, tous les accessoires. */
+/** Part des séances « Complet » de 15 minutes où l'exercice revient, pour chaque niveau : six mois simulés, tous les accessoires.
+ *  Un exercice qui tient lieu des gestes au sol ne vient que sans tapis : il se mesure sur six mois sans tapis. */
 interface Mesure { nom: string; part: Record<string, number>; lignee: Record<string, number>; blocs: Record<Etape['bloc'], number>; ex: number }
-let mesures: Mesure[] | undefined;
-const mesurer = () =>
-  (mesures ??= NIVEAUX.map(({ id, nom }) => {
-    const { seances } = simuler({ niveau: id, assiduite: 0.85, materiel: MATERIEL.map((m) => m.id), minutes: 15, echec: 0.05 }, 180);
+const mesures: Record<string, Mesure[]> = {};
+const mesurer = (tapis = true) =>
+  (mesures[String(tapis)] ??= NIVEAUX.map(({ id, nom }) => {
+    const { seances } = simuler({ niveau: id, assiduite: 0.85, materiel: MATERIEL.map((m) => m.id), tapis, minutes: 15, echec: 0.05 }, 180);
     const m: Mesure = { nom, part: {}, lignee: {}, blocs: { eveil: 0, corps: 0, retour: 0 }, ex: 0 };
     const compter = (dans: Record<string, number>, x: Iterable<string>) => { for (const k of new Set(x)) dans[k] = (dans[k] ?? 0) + 1 / seances.length; };
     for (const { s } of seances) {
@@ -98,7 +99,7 @@ export const attente = (e: Exercice, niveau: number) => {
   return s === undefined ? s : Math.max(s, e.rang > depart(e, niveau) ? 0 : decouverte(e, niveau));
 };
 function propose(e: Exercice): string {
-  const l = new Map<string, string[]>();
+  const l = new Map<string, string[]>(), sans = e.sansTapis ? 'Seulement dans les séances sans tapis<br>' : '';
   for (const { id, nom } of NIVEAUX) {
     const s = attente(e, id), d = depart(e, id);
     const x = s === undefined ? 'seulement si la personne le demande'
@@ -108,7 +109,7 @@ function propose(e: Exercice): string {
       : 'dès le départ';
     l.set(x, [...(l.get(x) ?? []), nom]);
   }
-  return [...l].map(([x, n]) => (l.size === 1 ? maj(x) : `${t(n.join(', '))} : ${x}`)).join('<br>');
+  return sans + [...l].map(([x, n]) => (l.size === 1 ? maj(x) : `${t(n.join(', '))} : ${x}`)).join('<br>');
 }
 /** La même règle d'un coup d'œil : la difficulté que chaque niveau atteint de lui-même, et le nombre d'exercices que cela ouvre. */
 function niveaux(): string {
@@ -139,7 +140,7 @@ ${ligne('Style', STYLE[e.style])}
 ${ligne('À ménager', zones.length ? `écarté si l’on ménage : ${t(zones.join(', '))}` : 'jamais écarté')}
 ${ligne('Équilibre', e.sollicite.includes('equilibre') ? 'le fait travailler' : '')}
 ${ligne('Proposé', propose(e))}
-${ligne('Fréquence simulée', mesurer().map((f) => `${t(f.nom)} : ${seul ? souvent(f.part[e.id]) : `${souvent(f.lignee[e.lignee])}, celui-ci ${souvent(f.part[e.id])}`}`).join('<br>') + (seul ? '' : '<br><small>D’abord toutes ses variantes ensemble.</small>'))}
+${ligne(`Fréquence simulée${e.sansTapis ? ', sans tapis' : ''}`, mesurer(!e.sansTapis).map((f) => `${t(f.nom)} : ${seul ? souvent(f.part[e.id]) : `${souvent(f.lignee[e.lignee])}, celui-ci ${souvent(f.part[e.id])}`}`).join('<br>') + (seul ? '' : '<br><small>D’abord toutes ses variantes ensemble.</small>'))}
 ${ligne('Identifiant', `<code>${e.id}</code>`)}
 </dl>`;
 }
@@ -300,8 +301,9 @@ function tableau(): string {
 
 /** Ce que les réglages donnent vraiment, en regard de ce qui est recommandé. */
 function seances(): string {
+  const avecTapis = Object.values(EXERCICES).filter((e) => !e.sansTapis).length;
   return `<div class="large"><table><thead><tr>${['Niveau', 'Échauffement', 'Corps de séance', 'Retour au calme', 'Exercices par séance', 'Exercices vus en six mois'].map((x) => `<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>
-${mesurer().map((m) => `<tr><th scope="row">${t(m.nom)}</th><td>${minutes(m.blocs.eveil)}</td><td>${minutes(m.blocs.corps)}</td><td>${minutes(m.blocs.retour)}</td><td>${nombre(m.ex)}</td><td>${Object.keys(m.part).length} sur ${PAR_ID.size}</td></tr>`).join('\n')}</tbody></table></div>`;
+${mesurer().map((m) => `<tr><th scope="row">${t(m.nom)}</th><td>${minutes(m.blocs.eveil)}</td><td>${minutes(m.blocs.corps)}</td><td>${minutes(m.blocs.retour)}</td><td>${nombre(m.ex)}</td><td>${Object.keys(m.part).length} sur ${avecTapis}</td></tr>`).join('\n')}</tbody></table></div>`;
 }
 
 function glossaire(): string {

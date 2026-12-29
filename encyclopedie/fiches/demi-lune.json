@@ -1,0 +1,20 @@
+{
+  "noms": ["Standing side stretch", "Standing crescent moon", "Seitdehnung", "体側ストレッチ"],
+  "comme": "sirene",
+  "anatomie": [
+    "Le même étirement debout : la hanche s'allonge avec les côtes. [nous]"
+  ],
+  "technique": [
+    "Le service de santé britannique conseille une version plus simple encore, la main qui glisse le long de la jambe, trois fois par côté. [nhs-souplesse]"
+  ],
+  "erreurs": [
+    { "quoi": "Le buste tombe vers l'avant.", "corriger": "Penser au dos contre un mur. [nous]" }
+  ],
+  "risques": [
+    "Le bas du dos peut pincer du côté où l'on se penche. [nous]"
+  ],
+  "prudence": [
+    "Bas du dos qui pince : se grandir davantage, se pencher moins. [nous]"
+  ],
+  "videos": ["yt-flexion-cleveland"]
+}

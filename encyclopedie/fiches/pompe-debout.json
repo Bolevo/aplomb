@@ -1,0 +1,22 @@
+{
+  "noms": ["Inchworm push-up", "Walkout push-up", "Raupe mit Liegestütz"],
+  "comme": "pompe",
+  "anatomie": [
+    "Deux pompes au bout de la marche des mains : la poitrine et les bras poussent, le tronc tient, l'arrière des jambes s'étire entre les deux. [nous]"
+  ],
+  "technique": [
+    "Se remettre en ligne avant la première pompe. [nous]",
+    "Plier les genoux pour poser les mains, puis pour revenir. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin s'affaisse à la seconde pompe.", "corriger": "N'en faire qu'une, ou plier les bras à moitié. [nous]" }
+  ],
+  "risques": [
+    "Le vertige en se relevant. [nous]",
+    "Les poignets, sur un sol dur. [nous]"
+  ],
+  "prudence": [
+    "Vertiges, poignets ou épaules fragiles : des pompes contre un mur ou une table, sans descendre au sol. [nous]"
+  ],
+  "videos": ["yt-pompe-debout-fb"]
+}

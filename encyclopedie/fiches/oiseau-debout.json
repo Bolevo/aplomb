@@ -1,0 +1,24 @@
+{
+  "noms": ["Standing bird dog", "Single-leg hip hinge with reach", "Warrior III reach", "Standwaage"],
+  "comme": "oiseau-chien",
+  "anatomie": [
+    "Debout sur une jambe, le fessier et l'arrière de la cuisse d'appui portent le buste, et l'équilibre s'ajoute : c'est plus difficile qu'à quatre pattes. [nous]"
+  ],
+  "technique": [
+    "Le buste ne descend que d'autant que la jambe monte : ils forment une seule ligne. [nous]",
+    "Fixer un point au sol, un peu devant le pied. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "La hanche de la jambe levée s'ouvre.", "corriger": "Tourner les orteils vers le sol. [nous]" },
+    { "quoi": "Le dos s'arrondit.", "corriger": "Se pencher moins. [nous]" }
+  ],
+  "risques": [
+    "L'équilibre, sur une jambe. [nous]",
+    "Le bas du dos, si le buste se penche dos rond. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : une main sur une chaise, ou la pointe du pied arrière au sol. [nous]",
+    "Vertiges tête penchée : garder le buste plus haut et remonter lentement. [nous]"
+  ],
+  "videos": []
+}

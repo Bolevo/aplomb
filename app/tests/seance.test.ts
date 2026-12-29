@@ -212,18 +212,22 @@ describe('what is heard', () => {
 });
 
 describe('the sessions of exercices/', async () => {
-  const { dureeVoix } = await import('../src/modules');
+  const { dureeVoix, texteDe } = await import('../src/modules');
   const demande = { jour: '2026-12-28', materiel: [], exclus: [], favoris: [], historique: [], graine: 3 };
   it.each([5, 15, 30, 40])('fit the timeline (%i min)', (minutes) => {
-    for (const { id } of exercices.ACCENTS) for (const materiel of [[], exercices.MATERIEL.map((m) => m.id)]) {
+    for (const { id } of exercices.ACCENTS) for (const materiel of [[], exercices.MATERIEL.map((m) => m.id)]) for (const tapis of [true, false]) {
       const pour = { accessoires: exercices.accessoiresDe, duree: dureeVoix, dejaFait: () => 0 };
-      const s = laisserParler(exercices.composer({ ...demande, materiel, minutes, accent: id }), pour);
+      const s = laisserParler(exercices.composer({ ...demande, materiel, tapis, minutes, accent: id }), pour);
       expect(laisserParler(s, pour)).toBe(s); // nothing more to add
       const f = friseDe(s);
       // the notes of the start are heard alone
       const e = evenementsDe(f, { ...pour, exercice: (x) => exercices.EXERCICES[x] });
       const departs = e.filter((x) => x.cle.startsWith('depart')).map((x) => x.t);
       for (const v of e.filter((x) => x.type === 'voix')) expect(departs.filter((t) => t > v.t && t < v.t + v.s - 0.01), v.cle).toEqual([]);
+      const dits = e.filter((x) => x.type === 'voix').map((x) => texteDe(x.cle)!);
+      expect(dits[0]).toBe(texteDe(tapis ? 'app.debut' : 'app.debut.debout'));
+      expect(dits.at(-1)).toBe(texteDe(tapis ? 'app.fin' : 'app.fin.debout'));
+      if (!tapis) expect(dits.filter((x) => /tapis|relever|allonge/i.test(x))).toEqual([]);
       expect(f.segments.length).toBeGreaterThan(1);
       expect(Math.abs(f.total / 60 - minutes)).toBeLessThan(1.5);
       for (const g of f.segments) {

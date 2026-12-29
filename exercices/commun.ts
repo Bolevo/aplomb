@@ -6,6 +6,9 @@ import type { Etape, Exercice, Famille, Position } from './types';
 
 export const TOUS = liste as unknown as Exercice[];
 export const PAR_ID = new Map(TOUS.map((e) => [e.id, e]));
+/** Sans ceux qui tiennent lieu des gestes au sol : ce qui se calcule sur la liste entière ne doit rien leur devoir, pour
+ *  qu'ajouter un exercice debout ne change aucune séance de qui a un tapis. */
+const DE_BASE = TOUS.filter((e) => !e.sansTapis);
 export const REGLAGES = reglages;
 
 /** Exercices de chaque lignée, du plus simple au plus difficile. */
@@ -72,7 +75,7 @@ export const partDe = (e: Exercice) => (estCardio(e) ? 'cardio' : e.groupe);
 
 /** Muscles que chaque partie travaille d'abord, d'après ses exercices sans accessoire. */
 export const MUSCLES: Record<string, string[]> = {};
-for (const e of TOUS) {
+for (const e of DE_BASE) {
   if (!COEUR.includes(e.famille) || estCardio(e) || e.materiel.length) continue;
   const l = (MUSCLES[partDe(e)] ??= []);
   for (const m of e.muscles.principaux) if (!l.includes(m)) l.push(m);
@@ -180,7 +183,7 @@ const voulues = (de: string, vers: string): number | undefined => (durees as Rec
 export const PASSAGE = (() => {
   const p = Object.keys(reglages.positions) as Position[];
   const d = Object.fromEntries(p.map((a) => [a, Object.fromEntries(p.map((b) => [b, a === b ? 0 : 99]))])) as Record<Position, Record<Position, number>>;
-  for (const a of TOUS) for (const b of TOUS) d[a.position][b.position] = Math.min(d[a.position][b.position], voulues(a.id, b.id) ?? 99);
+  for (const a of DE_BASE) for (const b of DE_BASE) d[a.position][b.position] = Math.min(d[a.position][b.position], voulues(a.id, b.id) ?? 99);
   return d;
 })();
 

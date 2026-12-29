@@ -95,6 +95,20 @@ Une simulation de 90 jours, muscle par muscle, montrait trois manques : l'arriè
 - **Progresser à la maison** : répétitions, séries, descente plus lente, amplitude, version plus dure, une jambe, repos plus court ([CUNY](https://pressbooks.cuny.edu/homefitness/chapter/progressive-overload-at-home/), lu) ; augmenter le volume avant l'intensité ([Freeletics](https://freeletics.com/en/blog/posts/the-principle-of-progressive-overload/), lu).
 - **Dos** : gainage latéral, bras et jambe opposés, et un tout petit enroulé où le bas du dos ne bouge pas, les [trois mouvements du Pr McGill](https://www.health.harvard.edu/staying-healthy/three-moves-for-better-spine-health) (lu). Le thème « Dos » reprend les deux premiers ; le troisième n'a pas de fiche, et les enroulés complets en sont écartés.
 
+### Sans tapis : le lot de 30 exercices debout du 29/12
+
+Sur un sol dur, ni le dos, ni les genoux, ni les coudes ne peuvent se poser. L'app avait déjà de quoi faire les jambes, le cardio et une partie du haut du corps debout ; il manquait les abdos, les étirements et le souffle de la fin.
+
+| Source | Dans l'app |
+|---|---|
+| Six exercices d'abdominaux debout, choisis par une physiologiste du sport de la Cleveland Clinic : montée de genou, flexion de côté, jambe de côté, rotation, main au pied opposé, geste du bûcheron, dix à quinze fois. ([aponet.de](https://www.aponet.de/artikel/bauchmuskeltraining-im-stehen-6-effektive-uebungen-ohne-matte-32199), portail des pharmaciens allemands, lu) | Les mêmes familles de gestes, lentes et tenues ; la rotation simple existait déjà |
+| La planche fait travailler le grand droit plus que des squats ou un développé debout, avec des charges légères à moyennes. 10 personnes. ([Comfort et al. 2011](https://pubmed.ncbi.nlm.nih.gov/21157393/), résumé lu) | Debout, les abdos travaillent moins fort qu'au sol. La planche reste donc, rejointe en marchant avec les mains depuis la position debout : seuls les mains et les pieds se posent |
+| Forcer un muscle contre un autre, sans charge, renforce les deux en douze semaines. 16 jeunes hommes, biceps et triceps, effort maximal. ([Maeo et al. 2014](https://pubmed.ncbi.nlm.nih.gov/24368554/), résumé lu) | « Genou contre mains » et « Paumes pressées ». Rien ne le prouve pour le ventre ou la poitrine |
+| Jambe levée sur le côté, debout : c'est la hanche d'appui qui travaille le plus. 16 adultes. ([Bolgla et Uhl 2005](https://pubmed.ncbi.nlm.nih.gov/16187509/), résumé lu) | « Jambe de côté » et « Jambe arrière » : toute la série sur la même jambe d'appui, sans reposer l'autre |
+| Étirements debout d'un hôpital britannique (cuisse, arrière de la cuisse, mollet, trente secondes au moins) et d'une kinésithérapeute du tennis britannique (neuf étirements, quinze à trente secondes). ([Worcestershire](https://www.worcsacute.nhs.uk/leaflets/stretching-exercises-physiotherapy/), [LTA](https://www.lta.org.uk/play/tennis-at-home/at-home-standing-stretches), lus) | Douze étirements debout, au moins un pour chaque zone que les étirements au sol couvrent, sauf le ventre |
+
+Ce que l'on perd sans tapis, et que rien ne remplace vraiment debout : les enroulés allongés, le gainage latéral, l'oiseau-chien à quatre pattes, le dos à plat ventre, le souffle allongé. Les séances restent équilibrées, avec moins de variété.
+
 ### Où sont les pieds, dans les exercices allongés
 
 | Constat | Dans l'app |

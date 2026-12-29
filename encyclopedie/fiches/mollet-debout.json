@@ -1,0 +1,24 @@
+{
+  "noms": ["Standing calf stretch", "Wadendehnung", "カーフストレッチ", "小腿拉伸"],
+  "anatomie": [
+    "Jambe arrière tendue, ce sont les jumeaux du mollet qui s'étirent ; genou un peu plié, le soléaire, plus profond. [nous]",
+    "Étiré régulièrement, le mollet laisse la cheville plier de 5° de plus environ, dans vingt études. [medeiros-2018]"
+  ],
+  "technique": [
+    "Le talon arrière reste au sol, la jambe arrière aussi droite que possible. [nhs-souplesse]",
+    "Plier ensuite le genou arrière, talon au sol, pour le muscle profond. [worcs-etirement] [lta-debout]",
+    "Tenir au moins 30 secondes, trois fois, dit la fiche d'un hôpital britannique ; 15 à 30 secondes, dit une kinésithérapeute du sport. [worcs-etirement] [lta-debout] L'app choisit une tenue de cet ordre. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le pied arrière tourne vers l'extérieur.", "corriger": "Tourner le talon vers l'extérieur, les orteils droit devant. [nous]" },
+    { "quoi": "Le talon se lève.", "corriger": "Raccourcir le pas. [nous]" }
+  ],
+  "risques": [
+    "Le tendon d'Achille, si l'on rebondit. [nous]"
+  ],
+  "prudence": [
+    "Tendon d'Achille douloureux : pas plus loin que la gêne, sans à-coup, et demander un avis si elle dure. [nous]",
+    "Mollet chaud, gonflé ou douloureux d'un seul côté, sans effort : ne pas l'étirer, consulter le jour même. [nous]"
+  ],
+  "videos": ["yt-mollet-hss"]
+}

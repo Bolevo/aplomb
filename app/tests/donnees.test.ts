@@ -29,6 +29,10 @@ describe('saved data', () => {
     for (const x of [null, 3, 'a', [], { minutes: 'x', materiel: 4, voix: NaN }]) expect(lireReglages(x)).toEqual(DEFAUTS);
     expect(lireReglages({ minutes: 500, voix: 3, niveau: 7, exclus: ['a', 'a'], favoris: ['a', 'b'] })).toMatchObject({ minutes: 60, voix: 1, niveau: 2, profil: false, exclus: ['a'], favoris: ['b'] });
   });
+  it('there is a mat, unless the person said there is none', () => {
+    for (const x of [{}, { tapis: 'non' }, { tapis: null }, { tapis: true }]) expect(lireReglages(x).tapis).toBe(true);
+    expect(lireReglages({ tapis: false }).tapis).toBe(false);
+  });
   it('a routine that is no longer one gives way to the usual one', () => {
     for (const accent of ['abdos', 'disparue']) expect(lireReglages({ accent }).accent).toBe(DEFAUTS.accent);
   });
@@ -52,7 +56,8 @@ describe('saved data', () => {
   });
   it('what was asked for the day survives anything', () => {
     for (const x of [null, 3, [], { jour: 4, n: 0 }, { jour: '2026-01-01' }]) expect(lireDuJour(x)).toBeNull();
-    expect(lireDuJour({ jour: '2026-01-01', n: 1, minutes: 500, accent: 3, materiel: ['tapis', 4], autre: null })).toEqual({ jour: '2026-01-01', n: 1, minutes: 60, materiel: ['tapis'] });
+    expect(lireDuJour({ jour: '2026-01-01', n: 1, minutes: 500, accent: 3, materiel: ['balle', 4], tapis: 'non', autre: null })).toEqual({ jour: '2026-01-01', n: 1, minutes: 60, materiel: ['balle'] });
+    expect(lireDuJour({ jour: '2026-01-01', n: 0, tapis: false })).toEqual({ jour: '2026-01-01', n: 0, tapis: false });
   });
   it('keeps what was really done', () => {
     const fait = (faits: number[]) => bilanDe({ seance, faits, debut: 0, jour: '2026-01-01' }, true);

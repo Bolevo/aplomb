@@ -1,0 +1,24 @@
+{
+  "noms": ["Isometric chest squeeze", "Prayer press", "Palm press"],
+  "anatomie": [
+    "Une main pousse l'autre : les pectoraux serrent, les triceps et l'avant des épaules tendent les bras. [nous]",
+    "Forcer un muscle contre un autre, sans charge, peut suffire à le renforcer : chez neuf jeunes hommes, douze semaines de contractions maximales du biceps contre le triceps ont augmenté la force des deux, et un peu leur épaisseur. [maeo-2014] Pour la poitrine, nous n'avons pas trouvé d'étude. [nous]"
+  ],
+  "technique": [
+    "La pression ne baisse pas quand les bras se tendent : c'est là qu'on la perd. [nous]",
+    "Les poignets restent droits dans la ligne des avant-bras tant que possible. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les épaules montent.", "corriger": "Descendre les coudes d'une main. [nous]" },
+    { "quoi": "On retient son souffle.", "corriger": "Souffler en tendant les bras. [nous]" }
+  ],
+  "risques": [
+    "La tension artérielle, si l'on bloque sa respiration en poussant. [nous]",
+    "Les poignets, pliés paume contre paume. [nous]"
+  ],
+  "prudence": [
+    "Hypertension : à moitié de sa force, souffle continu. [nous]",
+    "Poignets douloureux : presser les poings l'un contre l'autre, ou un coussin. [nous]"
+  ],
+  "videos": []
+}

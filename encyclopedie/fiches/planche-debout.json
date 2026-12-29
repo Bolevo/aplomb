@@ -1,0 +1,24 @@
+{
+  "noms": ["Walkout", "Walkout plank", "Plank walkout", "Inchworm hold"],
+  "comme": "planche",
+  "anatomie": [
+    "Chez dix jeunes adultes, la planche a fait travailler le grand droit plus que des squats ou un développé debout, avec des charges légères à moyennes. [comfort-2011] C'est pourquoi elle reste là sans tapis, seuls les mains et les pieds au sol. [nous]",
+    "L'arrière des jambes s'étire à l'aller et au retour. [nous]"
+  ],
+  "technique": [
+    "Plier les genoux autant qu'il faut pour poser les mains à plat. [nous]",
+    "De petits pas de mains, et le ventre serré avant le dernier. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le bassin tombe en arrivant en planche.", "corriger": "S'arrêter plus tôt, les mains à peine plus loin que les épaules. [nous]" },
+    { "quoi": "On remonte d'un coup.", "corriger": "Se relever en un souffle entier, genoux souples. [nous]" }
+  ],
+  "risques": [
+    "La tête descend sous le cœur puis remonte : le vertige en se relevant. [nous]",
+    "Les poignets, sur un sol dur. [nous]"
+  ],
+  "prudence": [
+    "Vertiges en se relevant, ou poignets douloureux : les mains sur une table ou une chaise calée, sans descendre au sol. [nous]"
+  ],
+  "videos": ["yt-marche-mains-cb"]
+}

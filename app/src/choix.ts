@@ -34,7 +34,7 @@ export async function relireChoix() {
 }
 
 // ------------------------------------------------------------------ what is computed from it
-const VOULU = ['minutes', 'accent', 'materiel'] as const;
+const VOULU = ['minutes', 'accent', 'materiel', 'tapis'] as const;
 type Voulu = Pick<Reglages, (typeof VOULU)[number]>;
 const faitesAujourdhui = () => historique.value.filter((s) => s.jour === jour.value).length;
 export const faiteAujourdhui = computed(() => faiteLe(historique.value, jour.value));
@@ -42,8 +42,8 @@ export const faiteAujourdhui = computed(() => faiteLe(historique.value, jour.val
 const duJour = computed(() => (demandee.value?.jour === jour.value && demandee.value.n === faitesAujourdhui() ? demandee.value : null));
 /** What the next session is made for: the profile, unless something else was asked for today. */
 export const voulu = computed<Voulu>(() => {
-  const { minutes, accent, materiel } = { ...reglages.value, ...duJour.value };
-  return { minutes, accent, materiel };
+  const { minutes, accent, materiel, tapis } = { ...reglages.value, ...duJour.value };
+  return { minutes, accent, materiel, tapis };
 });
 
 /** Not animated yet: not proposed. */
@@ -53,13 +53,14 @@ const ensemble = (l: string[]) => [...new Set(l)].sort();
 const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 export function demande(): Demande {
   const r = reglages.value;
-  const { minutes, accent, materiel } = voulu.value;
+  const { minutes, accent, materiel, tapis } = voulu.value;
   return {
     jour: jour.value,
     minutes,
     accent,
     routine: r.accent,
     materiel: ensemble(materiel),
+    ...(tapis ? {} : { tapis }),
     exclus: ensemble([...r.exclus, ...inconnus]),
     favoris: ensemble(r.favoris),
     menager: ensemble(r.menager),

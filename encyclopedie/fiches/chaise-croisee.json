@@ -1,0 +1,22 @@
+{
+  "noms": ["Standing figure four", "Standing pigeon", "Eka pada utkatasana"],
+  "comme": "figure-quatre",
+  "anatomie": [
+    "Le même étirement, debout sur une jambe : la cuisse d'appui et l'équilibre travaillent pendant que la fesse croisée s'étire. [nous]"
+  ],
+  "technique": [
+    "Poser la cheville au-dessus du genou, jamais dessus. [nous]",
+    "Reculer les hanches et avancer le buste : c'est ce qui étire, pas la profondeur. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le genou d'appui rentre.", "corriger": "Le garder au-dessus du pied, descendre moins. [nous]" }
+  ],
+  "risques": [
+    "L'équilibre, sur une jambe. [nous]",
+    "Le genou d'appui, plié sous tout le poids. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : une main sur un dossier, ou la même chose assis sur une chaise. [nous]"
+  ],
+  "videos": ["yt-quatre-physiotrax"]
+}

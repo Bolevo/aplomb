@@ -3,7 +3,7 @@ import { regler, reglages } from '../choix';
 import { MINUTES, ROUTINES } from '../donnees/reglages';
 import { panneau } from '../etat';
 import { exercices } from '../modules';
-import { bascule, Cartes, Choix } from './Choix';
+import { Accessoires, bascule, Cartes, Choix } from './Choix';
 import { nomDuType } from './textes';
 
 const ZONES = exercices.ZONES.map((z) => [z.id, z.nom] as [string, string]);
@@ -30,7 +30,7 @@ export function Profil({ premier }: { premier?: boolean }) {
       <p class="etiquette">Minutes par jour</p>
       <Choix nom="Minutes par jour" large valeurs={MINUTES.map((m) => [m, String(m)] as [number, string])} choisi={(m) => m === r.minutes} choisir={(minutes) => regler({ minutes })} />
       <p class="etiquette">Vous avez</p>
-      <Choix nom="Vous avez" plusieurs valeurs={exercices.MATERIEL.map((m) => [m.id, m.nom] as [string, string])} choisi={(m) => r.materiel.includes(m)} choisir={(m) => regler({ materiel: bascule(r.materiel, m) })} />
+      <Accessoires nom="Vous avez" a={r} choisir={regler} />
       <p class="etiquette">À ménager</p>
       <Choix nom="À ménager" plusieurs valeurs={ZONES} choisi={(z) => r.menager.includes(z)} choisir={(z) => regler({ menager: bascule(r.menager, z) })} />
       {premier && (

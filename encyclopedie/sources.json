@@ -2556,5 +2556,274 @@
     "lu": "resume",
     "vu": "2026-12-28",
     "note": "Conducteurs de tracteur et employés de bureau."
+  },
+  "aponet-debout": {
+    "type": "institution",
+    "titre": "Bauchmuskeltraining im Stehen: 6 effektive Übungen ohne Matte",
+    "auteur": "aponet.de, portail de santé des pharmaciens allemands",
+    "annee": 2025,
+    "langue": "de",
+    "url": "https://www.aponet.de/artikel/bauchmuskeltraining-im-stehen-6-effektive-uebungen-ohne-matte-32199",
+    "lu": "page",
+    "vu": "2026-12-29",
+    "note": "Six exercices choisis par une physiologiste du sport de la Cleveland Clinic."
+  },
+  "lta-debout": {
+    "type": "pratique",
+    "titre": "Nine standing stretches to do at home",
+    "auteur": "LTA, fédération britannique de tennis",
+    "langue": "en",
+    "url": "https://www.lta.org.uk/play/tennis-at-home/at-home-standing-stretches",
+    "lu": "page",
+    "vu": "2026-12-29",
+    "note": "Écrit par une kinésithérapeute de la fédération."
+  },
+  "worcs-etirement": {
+    "type": "institution",
+    "titre": "Stretching Exercises, Physiotherapy",
+    "auteur": "Worcestershire Acute Hospitals NHS Trust",
+    "langue": "en",
+    "url": "https://www.worcsacute.nhs.uk/leaflets/stretching-exercises-physiotherapy/",
+    "lu": "page",
+    "vu": "2026-12-29",
+    "note": "Fiche remise aux patients par le service de kinésithérapie."
+  },
+  "comfort-2011": {
+    "type": "etude",
+    "titre": "An electromyographical comparison of trunk muscle activity during isometric trunk and dynamic strengthening exercises",
+    "auteur": "Comfort et coll., J Strength Cond Res",
+    "annee": 2011,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21157393/",
+    "lu": "resume",
+    "vu": "2026-12-29",
+    "note": "Dix personnes de 22 ans environ."
+  },
+  "maeo-2014": {
+    "type": "etude",
+    "titre": "Neuromuscular adaptations following 12-week maximal voluntary co-contraction training",
+    "auteur": "Maeo et coll., Eur J Appl Physiol",
+    "annee": 2014,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24368554/",
+    "lu": "resume",
+    "vu": "2026-12-29",
+    "note": "Seize jeunes hommes, dont neuf entraînés."
+  },
+  "bolgla-2005": {
+    "type": "etude",
+    "titre": "Electromyographic analysis of hip rehabilitation exercises in a group of healthy subjects",
+    "auteur": "Bolgla et Uhl, J Orthop Sports Phys Ther",
+    "annee": 2005,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16187509/",
+    "lu": "resume",
+    "vu": "2026-12-29",
+    "note": "Seize adultes en bonne santé, six exercices."
+  },
+  "mcclure-2007": {
+    "type": "etude",
+    "titre": "A randomized controlled comparison of stretching procedures for posterior shoulder tightness",
+    "auteur": "McClure et coll., J Orthop Sports Phys Ther",
+    "annee": 2007,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17416125/",
+    "lu": "resume",
+    "vu": "2026-12-29",
+    "note": "Cinquante-quatre personnes sans douleur. Le groupe sans étirement avait des épaules moins raides au départ."
+  },
+  "mine-2017": {
+    "type": "etude",
+    "titre": "Effectiveness of Stretching on Posterior Shoulder Tightness and Glenohumeral Internal-Rotation Deficit: A Systematic Review of Randomized Controlled Trials",
+    "auteur": "Mine et coll., J Sport Rehabil",
+    "annee": 2017,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27632891/",
+    "lu": "resume",
+    "vu": "2026-12-29"
+  },
+  "medeiros-2018": {
+    "type": "etude",
+    "titre": "Chronic effect of different types of stretching on ankle dorsiflexion range of motion: Systematic review and meta-analysis",
+    "auteur": "Medeiros et Martini, Foot",
+    "annee": 2018,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29223884/",
+    "lu": "resume",
+    "vu": "2026-12-29",
+    "note": "Vingt études, personnes en bonne santé."
+  },
+  "sullivan-1992": {
+    "type": "etude",
+    "titre": "Effect of pelvic position and stretching method on hamstring muscle flexibility",
+    "auteur": "Sullivan et coll., Med Sci Sports Exerc",
+    "annee": 1992,
+    "langue": "en",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1470022/",
+    "lu": "resume",
+    "vu": "2026-12-29",
+    "note": "Vingt personnes, huit séances."
+  },
+  "yt-cote-soh": {
+    "type": "video",
+    "titre": "How to do Standing Side Crunch",
+    "auteur": "Joanna Soh",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=dsK2L5ifOvg",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-bucheron-abs": {
+    "type": "video",
+    "titre": "Bodyweight Wood Chop - Standing Ab Exercise",
+    "auteur": "AbsExperiment",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=zuYmYoQxcDQ",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-ecartee-vna": {
+    "type": "video",
+    "titre": "Standing Hip Abduction | Physical Therapy Exercises",
+    "auteur": "Visiting Nurse Association Health Group",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=l96rtpWwRbs",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-arriere-vna": {
+    "type": "video",
+    "titre": "Standing Hip Extension | Physical Therapy Exercises",
+    "auteur": "Visiting Nurse Association Health Group",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=7WrpeftqVPQ",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-quadriceps-vigeo": {
+    "type": "video",
+    "titre": "The CORRECT Way to do a Standing Quad Stretch",
+    "auteur": "VIGEO",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=aNXGOpP37CY",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-mollet-hss": {
+    "type": "video",
+    "titre": "Standing Calf Stretch (HSS)",
+    "auteur": "Hospital for Special Surgery",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=mafo7o7OnFo",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-ischios-hinge": {
+    "type": "video",
+    "titre": "How to Do a Standing Hamstring Stretch: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=5f5aHVj-f9Q",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-triceps-hinge": {
+    "type": "video",
+    "titre": "How to Do a Tricep Stretch: A Guide from Physical Therapists",
+    "auteur": "Hinge Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=MWzR-WE_nhU",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-quatre-physiotrax": {
+    "type": "video",
+    "titre": "Standing Figure 4 Stretch",
+    "auteur": "Physio Trax",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=lHiAZG5oikI",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-v-oip": {
+    "type": "video",
+    "titre": "Bent Over Y-Raise",
+    "auteur": "Orthopedic Institute Performance",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=lvX2c8ghAxY",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-pompe-debout-fb": {
+    "type": "video",
+    "titre": "Inchworm Pushup",
+    "auteur": "Functional Bodybuilding",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=NH7kkB2gs8A",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-flexion-cleveland": {
+    "type": "video",
+    "titre": "How to do a standing side bend.",
+    "auteur": "Cleveland Clinic",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=Vko-SJok-fk",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-grand-v-adriene": {
+    "type": "video",
+    "titre": "Standing Wide-Legged Forward Fold | Prasarita Padottanasana",
+    "auteur": "Yoga With Adriene",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=F7you4Sw1o0",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-fente-haute-nico": {
+    "type": "video",
+    "titre": "How To: Crescent Lunge Tips & Modifications",
+    "auteur": "Black Yogi Nico Marie",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=mLCS5r1TdoY",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-poitrine-livestrong": {
+    "type": "video",
+    "titre": "Chest Stretches With Clasped Hands Behind the Back",
+    "auteur": "LIVESTRONG",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=EswbusODZ7o",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-dos-soh": {
+    "type": "video",
+    "titre": "How to do Standing Upper Back Stretch",
+    "auteur": "Joanna Soh",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=Cus9IRgnvcY",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-pied-army": {
+    "type": "video",
+    "titre": "Conditioning Drill 3 Exercise 4 - Front Kick Alternate Toe Touch",
+    "auteur": "U.S. Army Holistic Health and Fitness",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=m72dVST5-wg",
+    "lu": "titre",
+    "vu": "2026-12-29"
+  },
+  "yt-bras-baptist": {
+    "type": "video",
+    "titre": "Cross Arm Stretch",
+    "auteur": "Baptist Health",
+    "langue": "en",
+    "url": "https://www.youtube.com/watch?v=-1K0m5ywRcY",
+    "lu": "titre",
+    "vu": "2026-12-29"
   }
 }

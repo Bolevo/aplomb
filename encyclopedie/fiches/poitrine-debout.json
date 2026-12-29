@@ -1,0 +1,22 @@
+{
+  "noms": ["Standing chest stretch", "Hands clasped behind back", "Brustdehnung im Stehen"],
+  "comme": "poitrine-coussin",
+  "anatomie": [
+    "Bras derrière le dos, c'est surtout l'avant de l'épaule et le biceps qui s'étirent, avec les pectoraux. [nous]"
+  ],
+  "technique": [
+    "Éloigner les mains du dos plutôt que les lever. [nous]",
+    "Tenir une serviette si les mains ne se rejoignent pas. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Les épaules roulent vers l'avant.", "corriger": "Serrer d'abord les omoplates, tendre les bras ensuite. [nous]" },
+    { "quoi": "Le dos se creuse.", "corriger": "Garder les côtes du bas rentrées. [nous]" }
+  ],
+  "risques": [
+    "L'avant de l'épaule, si l'on force vers le haut. [nous]"
+  ],
+  "prudence": [
+    "Épaule qui s'est déjà déboîtée ou douloureuse à l'avant : mains au creux du dos, coudes en arrière. [nous]"
+  ],
+  "videos": ["yt-poitrine-livestrong"]
+}

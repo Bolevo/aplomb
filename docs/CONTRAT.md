@@ -44,6 +44,10 @@ Des fonctions pures : ni écran, ni réseau, ni heure. La même demande donne la
   à la suivante ; « garder » veut dire que Nanou ne le lâche pas. L'app dit « Posez… » avant le nom, le
   reste juste après, même pour un exercice connu, et montre la phrase dans la fiche. « Gardez… » et
   « Posez… » sont dans `app/paroles.json`, une phrase de chaque par accessoire de `MATERIEL`.
+- **Le tapis n'est pas un accessoire comme les autres** : son absence restreint, sa présence n'ajoute rien.
+  `tapis: false` ne donne que des exercices debout, y compris en remplaçant ou en allongeant ; la séance
+  rendue le porte aussi, et l'app dit alors `app.debut.debout` et `app.fin.debout`. Absent, il y a un tapis :
+  c'est le cas de toute donnée plus ancienne.
 - `programme` annonce des thèmes : le premier est celui que donnerait `composer` avec la même demande.
 - **Une demande est un état.** Elle dit les choix tels qu'ils sont, jamais comment on y est arrivé : ni
   « vient de changer », ni « pour une fois ». `accent` est le type voulu aujourd'hui, `routine` celui de

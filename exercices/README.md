@@ -29,6 +29,8 @@ Une recette peut aussi préférer ou éviter des gestes (`mouvements`, d'après 
 
 **Le thème commande, les accessoires suivent.** Les parts sont décidées sans regarder les accessoires, puis ceux-ci ajoutent des exercices au choix dans chaque partie, ou durcissent un geste acquis. Cocher « Poids légers » ne met donc jamais de bras dans une séance de souplesse. Un seul accessoire par séance, le coussin mis à part. On le sort une fois, si possible, et les exercices qui s'en servent se suivent. Seule exception : sans rien, « Bras et épaules » manque d'exercices et se complète avec le dos.
 
+**Sans tapis, tout se fait debout.** `tapis: false` dans la demande : seuls les pieds et les mains touchent le sol. Le thème, les parts, les doses et la progression ne changent pas ; seul le choix se réduit (`surPlace`, dans `composer.ts`). Trente fiches portent `sansTapis: true` : elles tiennent lieu, debout, des abdos, des étirements et du souffle final qui se font d'ordinaire au sol, et **ne viennent que là**. Avec un tapis, elles n'existent pas pour le compositeur, même en favori : aucune séance ne change. `sansTapis: false` est l'inverse, un exercice debout qui demande un tapis. `tests/tapis.test.ts` vérifie les deux côtés.
+
 La même demande donne toujours la même séance, quel que soit l'ordre des listes : rouvrir l'app ne change rien.
 
 ## Le cardio
@@ -46,10 +48,11 @@ Une lignée peut mener du renforcement au cardio : squat, squat avec pause, squa
 Du plus fort au plus faible, sans exception :
 
 1. ce que la personne écarte : `exclus`, puis `menager` ;
-2. le type de séance : son cardio ou non, les parties du corps de sa recette, les accessoires qu'elle refuse (`sans`) ;
-3. les accessoires qu'elle a : ils ouvrent des choix, ils n'orientent rien ;
-4. le thème du jour, puis les muscles en retard ;
-5. ses goûts (`favoris`), la fraîcheur, un peu de hasard.
+2. l'absence de tapis ;
+3. le type de séance : son cardio ou non, les parties du corps de sa recette, les accessoires qu'elle refuse (`sans`) ;
+4. les accessoires qu'elle a : ils ouvrent des choix, ils n'orientent rien ;
+5. le thème du jour, puis les muscles en retard ;
+6. ses goûts (`favoris`), la fraîcheur, un peu de hasard.
 
 Tout écarter d'un genre revient à ne pas le demander : « Complet avec cardio » sans aucun cardio permis donne exactement « Complet sans cardio ». `tests/choix.test.ts` vérifie ces règles sur des centaines de combinaisons.
 

@@ -1,0 +1,24 @@
+{
+  "noms": ["Wide-legged forward fold", "Prasarita padottanasana", "Grätsche", "双角式"],
+  "anatomie": [
+    "L'intérieur et l'arrière des cuisses s'étirent ensemble ; la tête et le dos pendent, relâchés. [nous]"
+  ],
+  "technique": [
+    "Pieds aussi écartés que c'est confortable, se plier depuis les hanches, mains vers le sol. [lta-debout]",
+    "Les genoux restent souples, les pieds parallèles ou un peu ouverts. [nous]",
+    "Tenir au moins 30 secondes, trois fois, dit la fiche d'un hôpital britannique ; 15 à 30 secondes, dit une kinésithérapeute du sport. [worcs-etirement] [lta-debout] L'app choisit une tenue de cet ordre. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le dos s'arrondit dès le départ.", "corriger": "Plier les genoux et reculer les hanches. [nous]" },
+    { "quoi": "Les pieds glissent.", "corriger": "Les rapprocher ; pieds nus ou chaussures, jamais en chaussettes. [nous]" }
+  ],
+  "risques": [
+    "Le vertige en se relevant. [nous]",
+    "L'intérieur du genou, pieds très écartés. [nous]"
+  ],
+  "prudence": [
+    "Sciatique : l'étirement des ischio-jambiers peut l'aggraver. [arthrite-dos]",
+    "Vertiges : les mains sur une table, dos plat, tête à la hauteur du cœur. [nous]"
+  ],
+  "videos": ["yt-grand-v-adriene"]
+}

@@ -11,6 +11,7 @@ export interface DuJour {
   minutes?: number;
   accent?: string;
   materiel?: string[];
+  tapis?: boolean;
   /** the session as they changed it; `pour`: what the one they changed was made from */
   retouche?: { pour: string; seance: Seance };
 }
@@ -18,13 +19,14 @@ export interface DuJour {
 export function lireDuJour(brut: unknown): DuJour | null {
   const d = brut as DuJour | null;
   if (!d || typeof d !== 'object' || typeof d.jour !== 'string' || !Number.isFinite(d.n)) return null;
-  const { jour, n, minutes, accent, materiel, retouche } = d;
+  const { jour, n, minutes, accent, materiel, tapis, retouche } = d;
   return {
     jour,
     n,
     ...(Number.isFinite(minutes) ? { minutes: Math.min(exercices.DUREE.max, Math.max(exercices.DUREE.min, minutes!)) } : {}),
     ...(exercices.ACCENTS.some((a) => a.id === accent) ? { accent } : {}),
     ...(Array.isArray(materiel) ? { materiel: materiel.filter((m) => typeof m === 'string') } : {}),
+    ...(typeof tapis === 'boolean' ? { tapis } : {}),
     ...(typeof retouche?.pour === 'string' && Array.isArray(retouche.seance?.etapes) ? { retouche } : {}),
   };
 }

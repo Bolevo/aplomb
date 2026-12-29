@@ -1,0 +1,21 @@
+{
+  "noms": ["Standing hip abduction", "Bein seitlich heben", "立位股関節外転"],
+  "comme": "jambe-cote",
+  "anatomie": [
+    "Des deux hanches, c'est surtout celle de la jambe d'appui qui travaille : son moyen fessier porte le corps et la jambe levée. Celui de la jambe levée travaille moins que dans le même geste fait allongé sur le côté. [bolgla-2005]"
+  ],
+  "technique": [
+    "Les orteils pointent devant, la jambe revient aussi lentement qu'elle monte, 10 à 15 fois par côté. [aponet-debout]"
+  ],
+  "erreurs": [
+    { "quoi": "Le buste se penche de l'autre côté.", "corriger": "Lever moins haut, en se grandissant. [nous]" }
+  ],
+  "risques": [
+    "L'équilibre, sur une jambe. [nous]"
+  ],
+  "prudence": [
+    "Équilibre incertain : les mains sur une table ou un dossier. [nous]",
+    "Douleur sur le côté de la hanche d'appui : alterner les jambes, ou poser la pointe du pied. [nous]"
+  ],
+  "videos": ["yt-ecartee-vna"]
+}

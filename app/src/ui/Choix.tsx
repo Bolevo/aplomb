@@ -1,3 +1,5 @@
+import type { Reglages } from '../donnees/reglages';
+import { exercices } from '../modules';
 import { Point } from './Theme';
 
 /** The list with x in, or out if it was in. */
@@ -14,6 +16,22 @@ export function Choix<T extends string | number>({ nom, valeurs, choisi, choisir
         </button>
       ))}
     </div>
+  );
+}
+
+type Avoir = Pick<Reglages, 'tapis' | 'materiel'>;
+const TAPIS = 'tapis';
+const OBJETS: [string, string][] = [[TAPIS, 'Tapis'], ...exercices.MATERIEL.map((m): [string, string] => [m.id, m.nom])];
+/** What the person has: a mat, unless they said no, and what they hold. */
+export function Accessoires({ nom, a, choisir }: { nom: string; a: Avoir; choisir: (p: Partial<Avoir>) => void }) {
+  return (
+    <Choix
+      nom={nom}
+      plusieurs
+      valeurs={OBJETS}
+      choisi={(m) => (m === TAPIS ? a.tapis : a.materiel.includes(m))}
+      choisir={(m) => choisir(m === TAPIS ? { tapis: !a.tapis } : { materiel: bascule(a.materiel, m) })}
+    />
   );
 }
 

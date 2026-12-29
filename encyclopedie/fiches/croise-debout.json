@@ -1,0 +1,16 @@
+{
+  "noms": ["Standing cross crunch", "Standing oblique twist crunch", "Crunch im Stehen"],
+  "comme": "coude-genou-debout",
+  "anatomie": [
+    "Le même geste, lent et tenu : on cherche ici la taille, pas le souffle. [nous]"
+  ],
+  "technique": [
+    "Souffler pendant que les côtes se rapprochent du bassin, et tenir là. [nous]"
+  ],
+  "erreurs": [
+    { "quoi": "Le coude avance seul, le buste reste de face.", "corriger": "Tourner le sternum vers le genou, coudes ouverts. [nous]" }
+  ],
+  "risques": [],
+  "prudence": [],
+  "videos": ["yt-velo-debout"]
+}

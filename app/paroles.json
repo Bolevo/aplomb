@@ -1,5 +1,6 @@
 {
   "debut": "Installez-vous sur le tapis. On commence.",
+  "debut.debout": "Mettez-vous debout. On commence.",
   "cote": "Même chose de l'autre côté.",
   "cote.G": "À gauche.",
   "cote.D": "À droite.",
@@ -9,6 +10,7 @@
   "reprise": "On reprend.",
   "retour": "On ralentit. Respirez par le nez.",
   "fin": "C'est terminé. Prenez votre temps pour vous relever.",
+  "fin.debout": "C'est terminé. Prenez un instant avant de repartir.",
   "garder.poids": "Gardez les poids.",
   "poser.poids": "Posez les poids.",
   "garder.elastique": "Gardez l'élastique.",

@@ -4,11 +4,11 @@ import exercices from '../exercices/donnees/exercices.json';
 import { lireCorps } from './corps';
 import { compiler, poseA, type Position } from './mouvement';
 import { MOUVEMENTS } from './mouvements';
-import { chemin, surChemin } from './passage';
-import type { Cote } from './pose';
+import { chemin, RETOURNER, surChemin, VOIES } from './passage';
+import { type Cote, normaliser } from './pose';
 import { resoudrePassage, tenir } from './chair';
 import { brasDedans, traverse } from './controle';
-import { articulations, Etat, hauteurs, NOMS } from './solveur';
+import { articulations, Etat, hauteurs, NOMS, resoudre } from './solveur';
 
 beforeAll(() => {
   const b = readFileSync(new URL('./corps.bin', import.meta.url));
@@ -83,6 +83,20 @@ test('on the way, a free arm goes round the head and not through the face', () =
       const { p, sol } = surChemin(c, t / c.s);
       for (const [ou, fond] of Object.entries(traverse(resoudrePassage(p, sol, E), 0))) if (/arm/.test(ou) && /head/.test(ou)) expect(fond, `${a} > ${z} at ${t.toFixed(2)} s: ${ou}`).toBeLessThan(0.06);
     }
+  }
+});
+
+// what is written in the floor is brought back above it, wherever that is: an elbow 14 cm down sent the hand up through the face
+test('no pose met on the way is written with a limb in the floor', () => {
+  for (const [nom, cles] of [...VOIES.map(([a, b, , l]) => [`${a} > ${b}`, l] as const), ['side to side', RETOURNER] as const])
+    for (const [u, p] of cles) for (const [part, y] of Object.entries(hauteurs(resoudre(normaliser(p))))) expect(-y, `${nom} at ${u}: ${part}, m`).toBeLessThan(0.04);
+});
+test.each([...parPosition.get('cote')!])('%s: lying down on the side and getting up, no arm goes through the head', (n) => {
+  const E = new Etat(), tete = () => Math.max(0, ...Object.entries(traverse(E, 0)).filter(([ou]) => /arm|hand/.test(ou) && /head/.test(ou)).map(([, fond]) => fond));
+  for (const [a, z] of [[n, 'chat-vache'], ['chat-vache', n], [n, 'pont'], ['pont', n]]) for (const cote of ['G', 'D'] as Cote[]) {
+    const c = chemin(bout(a, cote, true), bout(z, cote, false)), N = Math.ceil(c.s * 15), l = Array.from({ length: N + 1 }, (_, k) => { const q = surChemin(c, k / N); resoudrePassage(q.p, q.sol, E); return tete(); });
+    // at both ends, the arm is where the exercise has it: the head may lie on it
+    expect(Math.max(...l) - Math.max(l[0], l[N]), `${a} > ${z}, ${cote}, m`).toBeLessThan(0.03);
   }
 });
 

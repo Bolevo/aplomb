@@ -14,7 +14,7 @@ const X: V3 = [1, 0, 0], Y: V3 = [0, 1, 0], Z: V3 = [0, 0, 1];
 const BASE = qaxis(Y, Math.PI / 2);
 const ry = (d: number) => qaxis(Y, d * RAD), rz = (d: number) => qaxis(Z, d * RAD), rx = (d: number) => qaxis(X, d * RAD);
 
-export interface Contacts { part: string; p: Float32Array; b: Uint8Array; w: Float32Array }
+export interface Contacts { part: string; p: Float32Array; b: Uint8Array; w: Float32Array; /** which way is out */ n?: Float32Array }
 let contacts: Contacts[] = [];
 /** The sample of the skin used to find the floor (see corps.ts). */
 export function poserContacts(c: Contacts[]) { contacts = c; }
@@ -499,9 +499,9 @@ export const MOU = 0.006;
 export function replier(E: Etat, w: 'bras' | 'jambe', c: Cote, to: V3, p: V3, suit: number): void {
   const G = E.q, W = E.p, leg = w === 'jambe', s = '.' + C[c], o = limb[c], a = leg ? o.u : o.a, b = leg ? o.l : o.b;
   const r = ix[(leg ? 'upperleg01' : 'upperarm01') + s], j = ix[(leg ? 'lowerleg01' : 'lowerarm01') + s], e = ix[(leg ? 'foot' : 'wrist') + s], root = W[r];
-  const u0 = unit(sub(W[j], root)), l0 = unit(sub(W[e], W[j])), ax = unit(sub(W[e], root)), n0 = cross(mad(u0, ax, -dot(u0, ax)), ax);
-  if (len(n0) < 1e-4) return;
-  const d = sub(to, root), L = clamp(len(d), Math.abs(a - b) * 1.02, (a + b) * 0.99995), u = unit(d), k = (a * a + L * L - b * b) / (2 * a * L);
+  const u0 = unit(sub(W[j], root)), l0 = unit(sub(W[e], W[j])), ax = unit(sub(W[e], root)); let n0 = cross(mad(u0, ax, -dot(u0, ax)), ax);
+  const d = sub(to, root), L = clamp(len(d), Math.abs(a - b) * 1.02, (a + b) * 0.99995), u = unit(d); if (len(n0) < 1e-4) n0 = cross(rot(qfromto(u, ax), p), ax); // a straight limb has no bend yet: the one it is given
+  const k = (a * a + L * L - b * b) / (2 * a * L);
   const u1 = mad(mul(u, k), p, Math.sqrt(Math.max(0, 1 - k * k))), l1 = unit(sub(mul(u, L), mul(u1, a))), n1 = cross(p, u);
   // an arm that ends nearly straight has no side the elbow points to: it goes there without rolling, and the hand, which stays, does not twist it
   const plie = leg ? 1 : smooth(0.12, 0.6, Math.acos(clamp(dot(u1, l1), -1, 1))), tourne = (d0: V3, d1: V3) => { const n = perp(unit(n0), d0); return qmap(d0, n, d1, plie < 1 ? unit(lerp3(rot(qfromto(d0, d1), n), perp(n1, d1), plie)) : n1); };

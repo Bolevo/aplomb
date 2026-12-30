@@ -9,6 +9,8 @@ export const LE_LONG: Bras = { lev: 7, plan: 70, coude: 10, paume: -10 };
 export const AU_CIEL: Bras = { lev: 172, plan: 60, coude: 6, paume: 0, poing: 0.08 };
 export const HANCHES: Bras = { main: [-0.017, 0.123, 0.193], sur: 'bassin', versCoude: [-0.47, 0.13, 0.87], doigts: [0.6, -0.8, 0.02], versPaume: [-0.2, -0.17, -0.96], poing: 0.2 };
 export const NUQUE: Bras = { main: [-0.05, 0.07, 0.12], sur: 'tete', versCoude: [0.25, 0.1, 1], doigts: [-0.45, 0.25, -1], versPaume: [1, 0.1, -0.35], poing: 0.15 };
+/** A plank or on all fours, the palm on the opposite shoulder. */
+export const EPAULE: Bras = { main: [0.17, 0.075, -0.05], sur: 'buste', versCoude: [0.6, -0.8, 0.8], doigts: [-0.07, 0.06, -0.11], versPaume: [-0.5, -0.8, -0.3], poing: 0.15 };
 export const MAINS_JOINTES: Bras = { main: [0.2, -0.02, 0.02], sur: 'buste', versCoude: [-0.2, -1, 0.9], doigts: [0.35, 1, -0.05], versPaume: [0, 0, -1], poing: 0.05 };
 // feet
 export const PIED_PLAT: Jambe = { pied: 0 };
@@ -57,8 +59,8 @@ export const JAMBES_DEVANT: PoseDef = {
 };
 export const TAILLEUR: PoseDef = {
   en: [-0.12, null, 0], pel: 2, buste: 3, tete: 2,
-  bras: { main: [0.1, 0.185, 0.24], versCoude: [-0.52, -0.85, -0.07], doigts: [0.94, -0.06, 0.33], versPaume: [0.17, 0.94, -0.31], poing: 0.3 }, // the elbows hang under the shoulders: the palms can only face up from there
-  jambeD: { cheville: [0.139, 0.087, -0.102], versGenou: [0.46, 0.18, 0.87], pied: 14, ouv: -56, tranche: 80 },
+  bras: { main: [0.1, 0.185, 0.24], versCoude: [-0.52, -0.85, -0.07], doigts: [0.94, -0.06, 0.33], versPaume: [0.17, 0.94, -0.36], poing: 0.3 }, // the elbows hang under the shoulders: the palms can only face up from there
+  jambeD: { cheville: [0.122, 0.087, -0.102], versGenou: [0.46, 0.18, 0.87], pied: 14, ouv: -56, tranche: 80 },
   jambeG: { cheville: [0.25, 0.087, -0.088], versGenou: [0.48, 0.2, 0.85], pied: 14, ouv: -48, tranche: 80 },
 };
 
@@ -67,5 +69,5 @@ export const COTE: PoseDef = {
   en: [0, null, 0], pel: 90, roul: 90, buste: 90, tete: 90, tincl: -18,
   brasG: { lev: 172, plan: 12, coude: 20, paume: 0, poing: 0.1 },
   brasD: { main: [0.28, -0.12, 0.0], sur: 'buste', versCoude: [0.2, -0.4, 1], doigts: [0.3, 1, -0.4], versPaume: [0, 0, -1], poing: 0.1 },
-  jambeG: { lev: 45, plan: 4, genou: 90, pointe: 10 }, jambeD: { lev: 46.7, plan: -20.6, genou: 86.9, rot: -1.7, pointe: 12.9 },
+  jambeG: { lev: 45, plan: 4, genou: 90, pointe: 10 }, jambeD: { lev: 46.8, plan: -20.4, genou: 87.6, rot: -3.7, pointe: 12.9 },
 };

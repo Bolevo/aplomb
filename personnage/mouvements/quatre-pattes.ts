@@ -1,6 +1,6 @@
 import { alterner, type Cle, type Mouvement } from '../mouvement';
 import { type Bras, type Jambe, type PoseDef, varier as v } from '../pose';
-import { AU_CIEL, AVANT_BRAS, CORPS_TENDU, DESSUS_DU_PIED, MAIN_PLATE, PIED_PLAT, PLANCHE_COUDES, PLANCHE_HAUTE, QUATRE_PATTES as QP, SUR_ORTEILS } from './bases';
+import { EPAULE, AU_CIEL, AVANT_BRAS, CORPS_TENDU, DESSUS_DU_PIED, MAIN_PLATE, PIED_PLAT, PLANCHE_COUDES, PLANCHE_HAUTE, QUATRE_PATTES as QP, SUR_ORTEILS } from './bases';
 
 const base: Pick<Mouvement, 'position' | 'tour'> = { position: 'quatre-pattes', tour: 16 };
 /** Hand flat on the floor: forward, outward; the elbow points back unless told otherwise. */
@@ -31,7 +31,6 @@ const longueOuverte = v(longue, { rot: 58, trot: 34, buste: 72, brasD: { lev: 92
 /** On the knees: shins and top of the feet lie on the floor, whatever the lean. */
 const surGenoux = (pel: number, a = -0.42): PoseDef => ({ ancre: 'genoux', en: [a, null, 0], pel, buste: pel, tete: pel, jambes: { lev: 0, genou: 84.5 - pel, ...DESSUS_DU_PIED } });
 const plancheLarge = v(PLANCHE_HAUTE, { jambes: { lev: 6, plan: 90, genou: 0, ...SUR_ORTEILS } });
-const EPAULE: Bras = { main: [0.12, 0.05, -0.09], sur: 'buste', versCoude: [0.6, -0.8, 0.8], doigts: [-0.35, 0.35, -1], versPaume: [-1, -0.1, 0.2], poing: 0.15 };
 const ours = v(QP, { ancre: 'balles', en: [-0.52, null, 0], pel: 88, buste: 86, tete: 86, jambes: { lev: 88, genou: 98, ...SUR_ORTEILS, pied: 88 }, bras: sol(0.31, 0.16) });
 const genouPoitrine = v(PLANCHE_HAUTE, { ancre: 'balle', cote: 'G', en: [-0.8, null, 0.09], pel: 71, buste: 82, tete: 82, jambeD: { lev: 116, genou: 132, pointe: 40 } });
 const enRoute = v(genouPoitrine, { buste: 76, tete: 78, jambeD: { lev: 48, genou: 92, pointe: 40 } });
@@ -110,10 +109,10 @@ export const QUATRE: Record<string, Mouvement> = {
   'chien-planche': { ...base, depart: chien(), phases: { avancer: planchePieds, reculer: chien() } },
   dauphin: { ...base, depart: dauphin, phases: { avancer: [[0.5, dauphinMi], [1, dauphinBas]], repousser: [[0.5, dauphinMi], [1, dauphin]] } },
   'chien-tete-bas': tenue(v(chien(136), { en: [-0.2, 0.7, 0], pel: 124, buste: 134, jambes: { balle: [-0.5, null, 0.09], pied: 12, solOrteils: 0, versGenou: [1, 0, 0.1] } })),
-  enfant: tenue({ en: [-0.42, 0.2, 0], pel: 84, buste: 94, tete: 97, bras: { ...sol(0.46, 0.17, [-0.2, 0.2, 1]), epaule: [10, 0] }, jambes: { cheville: [-0.46, null, 0.07], ...DESSUS_DU_PIED, ouv: 30, versGenou: [1, -0.1, 0.55] } }),
+  enfant: tenue({ en: [-0.42, 0.2, 0], pel: 84, buste: 94, tete: 97, bras: { ...sol(0.46, 0.17, [-0.2, 0.2, 1]), epaule: [10, 0] }, jambes: { cheville: [-0.46, null, 0.07], ...DESSUS_DU_PIED, ouv: 15, versGenou: [1, -0.1, 0.55] } }),
   chiot: tenue({ ancre: 'genoux', en: [-0.32, null, 0], pel: 108, buste: 118, tete: 104, bras: sol(0.53, 0.17, [-0.2, 0.2, 1]), jambes: { lev: 108, genou: 90, ...DESSUS_DU_PIED } }),
   'fente-basse': tenue(fenteBasse),
-  'fente-quadriceps': tenue(v(fenteBasse, { en: [-0.02, 0.383, 0], pel: 6, buste: -4, tete: 0, rot: -14, brasD: { main: [0.02, 0.09, 0.02], sur: 'tibia', versCoude: [-0.6, 0, 1], doigts: [1, -0.4, 0], versPaume: [-0.4, -1, 0], poing: 0.25 }, jambeG: { lev: 17.4, plan: 176.7, genou: 151.7, rot: -2.5, pied: 228 }, brasG: { main: [0.024, -0.031, 0.052], sur: 'pied', versCoude: [-0.41, 0.27, 0.87], doigts: [-0.32, -0.29, -0.9], versPaume: [0.54, -0.84, 0.07], oriente: 'pied', poing: 0.5 } })),
+  'fente-quadriceps': tenue(v(fenteBasse, { en: [-0.02, 0.383, 0], pel: 6, buste: -4, tete: 0, rot: -14, brasD: { main: [0.02, 0.09, 0.02], sur: 'tibia', versCoude: [-0.6, 0, 1], doigts: [1, -0.4, 0], versPaume: [-0.4, -1, 0], poing: 0.25 }, jambeG: { lev: 17.4, plan: 176.7, genou: 151.7, rot: -2.5, pied: 228 }, brasG: { main: [0.04, -0.05, 0.05], sur: 'pied', versCoude: [-0.41, 0.27, 0.87], doigts: [-0.32, -0.29, -0.9], versPaume: [0.54, -0.84, 0.07], oriente: 'pied', poing: 0.5 } })),
   'demi-ecart': tenue({ en: [-0.2, 0.413, 0], pel: 56, buste: 82, tete: 72, bras: { main: [0.28, 0.15, 0.17], versCoude: [-1, 0.1, 0.5], doigts: [0.5, -1, 0], versPaume: [-1, -0.5, 0], poing: 0.08 }, jambeG: { cheville: [-0.6, null, 0.09], ...DESSUS_DU_PIED, versGenou: [0.6, -1, 0] }, jambeD: { cheville: [0.46, null, 0.09], pied: -58, versGenou: [0.2, 1, 0] } }),
   pigeon: { ...tenue({ en: [-0.12, 0.165, 0], pel: 46, buste: 66, tete: 70, bras: { main: [0.55, null, 0.2], versCoude: [-0.3, -1, 0.7], doigts: [1, 0, -0.1], versPaume: [0, -1, 0], plat: 1, poing: 0 }, jambeD: { cheville: [0.14, null, -0.16], pied: 14, ouv: -57, tranche: 104, versGenou: [0.45, 0, 0.89] }, jambeG: { cheville: [-0.88, null, 0.09], ...DESSUS_DU_PIED, versGenou: [0, -1, 0] } }, 44), oeil: 14 }, // the shin on the floor shows between the arms
   grenouille: { ...tenue({ ancre: 'genoux', en: [-0.1, null, 0], pel: 82, buste: 76, tete: 78, bras: { main: [0.5, null, 0.12], versCoude: [-0.4, -1, 0.2], doigts: [1, 0, 0], versPaume: [0, -1, 0], plat: 1, poing: 0 }, jambes: { lev: 84, plan: 66, genou: 88, rot: 64, pied: 10, ouv: 90, tranche: -90, solOrteils: 6 } }, 66), oeil: 21 }, // from above and almost in front: the knees are seen wide apart

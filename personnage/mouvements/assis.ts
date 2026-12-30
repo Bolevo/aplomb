@@ -19,14 +19,14 @@ const pose = v(appui, { en: [-0.2, null, 0], pel: -26, buste: -18, tete: -8, bra
 const inversee: PoseDef = { en: [-0.1, 0.345, 0], pel: -70, buste: -68, tete: -58, bras: { ...DERRIERE, main: [-0.5, null, 0.17] }, jambes: { cheville: [0.61, null, 0.07], versGenou: [0.2, 1, 0], pied: -34 } };
 /** The crab: seat off the floor, then a hand to the opposite foot. */
 const crabe: PoseDef = v(appui, { en: [-0.08, 0.215, 0], pel: -54, buste: -42, tete: -16 });
-const crabeD = v(crabe, { en: [-0.045, 0.205, -0.005], pel: -50, buste: -29, tete: -9, rot: -18, trot: 8, jambeG: { lev: 122, plan: 2, genou: 19, pointe: -14 }, brasD: { lev: 102, plan: -2, coude: 4, paume: -30, poing: 0.06, epaule: [0, 10] } });
+const crabeD = v(crabe, { en: [-0.045, 0.205, -0.005], pel: -50, buste: -29, tete: -9, rot: -18, trot: 8, jambeG: { lev: 122, plan: 2, genou: 19, pointe: -14 }, brasD: { lev: 102, plan: -2, coude: 14, paume: -30, poing: 0.06, epaule: [0, 10] } });
 
 const rame = v(JAMBES_DEVANT, { en: [-0.3, null, 0], pel: 0, buste: 2, jambes: { cheville: [0.45, null, 0.08], pied: -84, versGenou: [0.1, 1, 0] }, bras: { lev: 74, plan: 2, coude: 6, paume: 0, poing: 0.9, ecart: 4 } });
 const tire = v(rame, { buste: -3, bras: { lev: -32, plan: 0, coude: 96, paume: 0, poing: 0.9, ecart: 16, epaule: [0, -10] } });
 
 const pince = v(JAMBES_DEVANT, { en: [-0.3, null, 0], pel: 34, buste: 62, tete: 66, jambes: { cheville: [0.45, null, 0.08], pied: -84, versGenou: [0.1, 1, 0] }, bras: { main: [0.42, 0.14, 0.12], versCoude: [-0.2, -0.2, 1], doigts: [1, -0.1, -0.2], versPaume: [0, -0.2, -1], poing: 0.25 } });
 const ecart = v(JAMBES_DEVANT, { en: [-0.2, null, 0], pel: 20, buste: 40, tete: 32, jambes: { lev: 104.5, plan: 50, genou: 3, rot: 50, pointe: -4 }, bras: { main: [0.32, null, 0.13], versCoude: [-0.6, 0, 1], doigts: [1, 0, -0.1], versPaume: [0, -1, 0], plat: 1, poing: 0 } });
-const papillon = v(ASSIS, { en: [-0.16, null, 0], pel: 8, buste: 14, tete: 12, jambes: { cheville: [0.17, null, 0.045], versGenou: [0.42, 0.22, 1], pied: 10, ouv: 4, tranche: 72 }, bras: { main: [0.2, 0.12, 0.09], versCoude: [-0.5, -0.2, 1], doigts: [0.6, -0.5, -0.6], versPaume: [-0.2, -1, -0.3], poing: 0.4 } });
+const papillon = v(ASSIS, { en: [-0.16, null, 0], pel: 8, buste: 14, tete: 12, jambes: { cheville: [0.17, null, 0.07], versGenou: [0.42, 0.22, 1], pied: 10, ouv: 4, tranche: 72 }, bras: { main: [0.17, 0.12, 0.14], versCoude: [-0.5, -0.2, 1], doigts: [0.6, -0.5, -0.6], versPaume: [-0.2, -1, -0.3], poing: 0.4 } });
 const torsion: PoseDef = {
   en: [-0.2, null, 0], pel: -2, buste: 2, tete: 0, rot: 48, trot: 26,
   jambeG: { cheville: [0.55, null, 0.09], pied: -80, versGenou: [0.1, 1, 0] }, jambeD: { cheville: [0.2, null, -0.18], ...PIED_PLAT, ouv: -16, tranche: 14, versGenou: [0.25, 1, -0.1] },
@@ -41,7 +41,7 @@ const tailleur: Pick<Mouvement, 'position' | 'tour'> = { position: 'tailleur', t
 const COTE_SOL: Bras = { main: [0, null, 0.36], versCoude: [-0.6, 0, 1], doigts: [0.3, 0, 1], versPaume: [0, -1, 0], plat: 1, poing: 0 };
 const penche = v(TAILLEUR, { incl: 32, tincl: 6, brasD: { ...COTE_SOL, main: [0, null, 0.39] }, brasG: { lev: 158, plan: 90, coude: 30, paume: 30, poing: 0.06 } });
 const droit = v(TAILLEUR, { brasD: { ...COTE_SOL, main: [0, 0.155, 0.28], doigts: [0.15, -1, 0.35], versPaume: [0.1, -0.35, -1], plat: 0, poing: 0.08 }, brasG: { lev: 170, plan: 80, coude: 6, paume: 0, poing: 0.06 } });
-const nuque = v(TAILLEUR, { tincl: 30, brasG: { ...COTE_SOL, main: [-0.14, null, 0.34], doigts: [0.1, 0, 1], epaule: [-6, 0] }, brasD: { main: [0.0, 0.235, -0.01], sur: 'tete', versCoude: [0.1, 0.5, 1], doigts: [0, -1, -0.62], versPaume: [0, -0.62, 1], poing: 0.1 } });
+const nuque = v(TAILLEUR, { tincl: 30, brasG: { ...COTE_SOL, main: [-0.14, null, 0.34], doigts: [0.1, 0, 1], epaule: [-6, 0] }, brasD: { main: [0.0, 0.235, -0.01], sur: 'tete', versCoude: [0.1, 0.5, 1], doigts: [0, -0.85, -0.75], versPaume: [0, -0.75, 0.85], poing: 0.1 } });
 
 export const ASSIS_: Record<string, Mouvement> = {
   'rotation-assise': { ...assis, tour: 52, depart: incline, phases: alterner({ 'tourner-d': tourne, 'revenir-d': incline }) },
@@ -56,7 +56,7 @@ export const ASSIS_: Record<string, Mouvement> = {
   papillon: tenue(papillon, 66),
   'torsion-assise': tenue(torsion, 52),
   'genoux-bascules': { ...assis, tour: 62, oeil: 14, depart: large(-1), phases: alterner({ 'basculer-d': [[0.5, large(0)], [1, large(1)]] }) },
-  sirene: { ...tailleur, depart: v(TAILLEUR, { brasD: COTE_SOL, brasG: { lev: 12, plan: 80, coude: 12, paume: -20 } }), phases: { pencher: penche, revenir: droit } },
+  sirene: { ...tailleur, depart: v(TAILLEUR, { bras: COTE_SOL }), phases: { pencher: penche, revenir: droit } },
   nuque: { ...tailleur, depart: nuque, phases: { tenir: nuque } },
   'respiration-assise': { ...tailleur, tour: 66, souffle: 'ample', yeux: 'clos', depart: TAILLEUR, phases: { inspirer: v(TAILLEUR, { buste: 1, tete: 0, bras: { ...TAILLEUR.bras!, epaule: [2, -3] } }), souffler: TAILLEUR } },
 };

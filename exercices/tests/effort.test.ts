@@ -11,10 +11,10 @@ const corps = (s: Seance) => pas(s).filter((x) => x.bloc === 'corps');
 const vif = (e: Exercice) => e.effort >= 5 || e.sollicite.includes('impact');
 
 const simulees = new Map<string, { n: number; s: Seance }[]>();
-/** Un mois, tous les jours, calculé une seule fois par routine, niveau et durée. */
-function mois(accent: string, niveau: number, minutes = 15) {
-  const cle = `${accent} ${niveau} ${minutes}`;
-  if (!simulees.has(cle)) simulees.set(cle, simuler({ accent, niveau, assiduite: 1, materiel: [], minutes, echec: 0.05 }, 30).seances);
+/** Un mois, tous les jours, calculé une seule fois par routine, niveau et durée ; `graine` : une autre personne. */
+function mois(accent: string, niveau: number, minutes = 15, graine = 1) {
+  const cle = `${accent} ${niveau} ${minutes} ${graine}`;
+  if (!simulees.has(cle)) simulees.set(cle, simuler({ accent, niveau, assiduite: 1, materiel: [], minutes, echec: 0.05 }, 30, graine).seances);
   return simulees.get(cle)!;
 }
 const cas = (accents: string[], minutes = [15]) => accents.flatMap((a) => NIVEAUX.flatMap(({ id }) => minutes.map((m) => [a, id, m] as const)));
@@ -62,7 +62,7 @@ describe('une série a une fin', () => {
       return max;
     };
     for (const [accent, niveau, minutes] of cas(['equilibre', 'muscle', 'pilates', 'dos'])) {
-      const l = mois(accent, niveau, minutes);
+      const l = [1, 2, 3].flatMap((graine) => mois(accent, niveau, minutes, graine)); // un mois ne suffit pas pour dire « rarement »
       expect(part(l, ({ s }) => plusLongue(s, (e) => e.sollicite.includes('poignets')) > 180), `${accent} ${niveau}, mains`).toBeLessThan(0.1);
       expect(part(l, ({ s }) => plusLongue(s, (e) => e.position === 'ventre') > 150), `${accent} ${niveau}, ventre`).toBeLessThan(0.15);
     }

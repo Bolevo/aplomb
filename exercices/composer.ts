@@ -5,7 +5,7 @@ import {
   RECETTES, REGLAGES, themeDuGroupe, TOUS, type Accent, type Recette,
 } from './commun';
 import { orienter, pourUneFois, prevu, reperes } from './programme';
-import { auDela, type Bilan, decouverte, degreDuJour, limite, lire, palierDe, rangDe } from './progression';
+import { auDela, type Bilan, decouverte, degreDe, degreDuJour, limite, lire, palierDe, rangDe } from './progression';
 import type { Demande, Etape, Exercice, Phase, Position, Seance } from './types';
 
 type Bloc = Etape['bloc'];
@@ -170,7 +170,7 @@ function fraicheur(c: Contexte, e: Exercice): number {
 }
 
 function gout(c: Contexte, e: Exercice): number {
-  const sauts = c.bilan.lignees.get(e.lignee)?.sauts ?? 0;
+  const sauts = c.bilan.sauts.get(e.lignee) ?? 0;
   return (c.d.favoris.includes(e.id) ? 1.2 : 0) - Math.min(1.5, sauts * 0.4);
 }
 
@@ -359,8 +359,10 @@ function choisirCorps(c: Contexte, budget: number, dedans: Groupe[], max = 99): 
       for (const p of ps) {
         const v = servir(p, choisis, (e) => garder(e) && !tropNeuf(c, e, choisis), note);
         if (!v) continue;
-        // Ni l'un ni l'autre n'est là pour durer : la dose du deuxième palier au plus.
-        const g = { ...groupe(c, { ...v, palier: Math.min(2, v.palier) }, 'corps'), ...plus };
+        // Ni l'un ni l'autre n'est là pour durer : la dose du deuxième palier au plus. Mais ce qui commence debout ne vient
+        // guère qu'ici, et n'avancerait jamais : le troisième palier y est permis quand il mène à la variante suivante.
+        const mene = !plus.final && rangDe(degreDuJour(c.bilan, v.e.lignee)) === v.e.rang && v.e.rang < limite(c.bilan, v.e.lignee);
+        const g = { ...groupe(c, { ...v, palier: Math.min(mene ? 3 : 2, v.palier) }, 'corps'), ...plus };
         ajouter(g);
         return g;
       }
@@ -933,8 +935,9 @@ function substituer(s: Seance, index: number, d: Demande, choisir: (c: Contexte,
   c.accessoire = gs.flatMap((g) => g.avec).find((m) => !deConfort(m)) ?? null;
   const autre = choisir(c, vise, gs);
   if (!autre) return s;
-  // Même durée que l'ancien, à une répétition près. Seules les étapes touchées changent.
-  const jumeaux = gs.map((g, i) => (i === rang || (i > rang && g.e.id === vise.e.id) ? { ...autre, fort: g.fort } : null));
+  // Même durée que l'ancien, à une répétition près. Seules les étapes touchées changent. Un geste plus léger, ou d'une autre
+  // position, sort du temps fort.
+  const jumeaux = gs.map((g, i) => (i === rang || (i > rang && g.e.id === vise.e.id) ? { ...autre, fort: g.fort && enchainables(vise.e, autre.e) } : null));
   const out: Etape[] = [];
   let k = 0;
   gs.forEach((g, i) => {
@@ -991,8 +994,12 @@ export function remplacer(s: Seance, index: number, d: Demande): Seance {
 /** Le même geste, en plus simple (-1) ou plus dur (+1). Rend la séance inchangée s'il n'y a rien au-delà. */
 export function varier(s: Seance, index: number, sens: -1 | 1, d: Demande): Seance {
   return substituer(s, index, d, (c, vise) => {
-    const choisi = <G extends Groupe | null>(g: G) => g && { ...g, choisi: true };
-    const exos = LIGNEES.get(vise.e.lignee)!.filter((e) => possible(c, e));
+    // Un geste allégé, à l'échauffement ou un jour doux, est en deçà de ce qui est gagné : tant qu'il y reste, le changer ne
+    // dit rien de là où en est la personne.
+    const gagne = degreDuJour(c.bilan, vise.e.lignee);
+    const choisi = (g: Groupe): Groupe => (g.allege || (vise.allege && degreDe(g.e.rang, g.palier) <= gagne) ? { ...g, allege: true, choisi: false } : { ...g, choisi: true });
+    // Pas de saut ni d'effort extrême avant d'avoir chaud.
+    const exos = LIGNEES.get(vise.e.lignee)!.filter((e) => possible(c, e) && (vise.bloc !== 'eveil' || !vif(e)));
     const autre = sens > 0 ? exos.find((e) => e.rang > vise.e.rang) : exos.filter((e) => e.rang < vise.e.rang).at(-1);
     if (autre) return choisi(memeDuree(groupe(c, { e: autre, palier: sens > 0 ? 1 : 2 }, vise.bloc), effort(vise)));
     // Même geste, autre dose : celle du palier voisin ou, au bout de la lignée, un tiers en moins ou en

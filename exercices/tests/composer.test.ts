@@ -572,4 +572,21 @@ describe('modifier une séance', () => {
     }
     expect(sans / n).toBeLessThan(0.02);
   });
+
+  it('ce qui remplace un effort du temps fort n’en est que s’il s’y enchaîne', () => {
+    let n = 0;
+    for (const jour of jours) for (const niveau of [0, 2]) {
+      const d = { ...base, jour, niveau };
+      const s = composer(d);
+      s.etapes.forEach((x, i) => {
+        if (!x.fort || x.cote === 'G') return;
+        for (const v of [remplacer(s, i, d), varier(s, i, 1, d), varier(s, i, -1, d)]) {
+          const e = EXERCICES[v.etapes[i]!.ex]!;
+          if (v.etapes[i]!.fort) expect([e.position, e.effort >= 3], `${x.ex} puis ${e.id}`).toEqual([EXERCICES[x.ex]!.position, true]);
+          else n++;
+        }
+      });
+    }
+    expect(n).toBeGreaterThan(0);
+  });
 });

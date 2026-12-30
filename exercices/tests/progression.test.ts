@@ -153,3 +153,42 @@ describe('au plafond et après une pause', () => {
     expect(degreDuJour(lire({ ...base, historique: reprise, jour: plusTard(48) }), 'pompe')).toBeGreaterThanOrEqual(avant);
   });
 });
+
+describe('ce que l’on fait compte, là où on le fait', () => {
+  it('ce qui ne vient guère qu’au début de la séance avance aussi, jusqu’au plafond du niveau', () => {
+    const { historique, seances } = vivre(110, () => ({ niveau: 0 }));
+    const fois = new Map<string, number>();
+    for (const x of seances.flatMap((s) => s.etapes)) if (x.bloc === 'corps' && x.cote !== 'G' && x.variante !== 'allege') fois.set(EXERCICES[x.ex]!.lignee, (fois.get(EXERCICES[x.ex]!.lignee) ?? 0) + 1);
+    const b = lire({ ...base, niveau: 0, jour: plusTard(110), historique });
+    const souvent = [...fois].filter(([, n]) => n >= 15).map(([lignee]) => lignee);
+    expect(souvent.length).toBeGreaterThan(10);
+    expect(souvent.filter((lignee) => rangDe(degreDuJour(b, lignee)) < plafond(lignee, 0))).toEqual([]);
+  });
+
+  it('un exercice seulement passé revient moins, sans passer pour pratiqué', () => {
+    const b = lire({ ...base, jour: plusTard(7), historique: seul('pompe', 3, { fait: 0 }).map((s) => ({ ...s, etapes: [...s.etapes, { ex: 'squat', duree: 40, niveau: 1, fait: 1 }] })) });
+    expect([b.lignees.has('pompe'), b.sauts.get('pompe'), b.lignees.has('squat')]).toEqual([false, 3, true]);
+  });
+
+  it('changer l’échauffement ne fait jamais reculer, et ne donne rien de vif avant d’avoir chaud', () => {
+    const vif = (ex: string) => EXERCICES[ex]!.effort >= 5 || EXERCICES[ex]!.sollicite.includes('impact');
+    let n = 0;
+    for (const niveau of [0, 2]) for (const jours of [0, 20]) {
+      const { historique } = vivre(jours, () => ({ niveau }));
+      for (let k = jours; k < jours + 8; k++) {
+        const d = { ...base, niveau, jour: plusTard(k), historique };
+        const s = composer(d);
+        s.etapes.forEach((x, i) => {
+          if (x.bloc !== 'eveil' || x.cote === 'G') return;
+          const { lignee } = EXERCICES[x.ex]!;
+          const apres = (z: Seance) => degreDuJour(lire({ ...d, jour: plusTard(k + 1), historique: [...historique, faite(z, d.jour)] }), lignee);
+          for (let v = varier(s, i, 1, d), fois = 0; v !== s && fois < 3; v = varier(v, i, 1, d), fois++, n++) {
+            expect(vif(v.etapes[i]!.ex), `${x.ex} puis ${v.etapes[i]!.ex}`).toBe(false);
+            expect(apres(v), `${x.ex} puis ${v.etapes[i]!.ex}`).toBeGreaterThanOrEqual(apres(s));
+          }
+        });
+      }
+    }
+    expect(n).toBeGreaterThan(50);
+  });
+});

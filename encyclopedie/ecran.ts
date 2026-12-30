@@ -1,7 +1,7 @@
 // Ce que la page fait en plus d'être lue : chercher, filtrer, ouvrir le bon exercice, imprimer, montrer Nanou en mouvement.
 // Sans ce script, tout le contenu est là et se déplie.
 import type { Scene } from '../personnage/index';
-import { EXERCICES } from '../exercices/index';
+import type { Exercice } from '../exercices/types';
 
 const $ = <T extends Element>(s: string, de: ParentNode = document) => de.querySelector<T>(s)!;
 const $$ = <T extends Element>(s: string, de: ParentNode = document) => [...de.querySelectorAll<T>(s)];
@@ -233,15 +233,16 @@ document.addEventListener('error', (e) => e.target instanceof HTMLImageElement &
 
 // ───────────── Nanou en mouvement : une seule scène, posée dans l'exercice qu'on regarde
 
-interface Theatre { boite: HTMLElement; toile: HTMLCanvasElement; scene: Scene; ex: string; t: number; joue: boolean; avec: string[]; dernier: number }
+interface Theatre { boite: HTMLElement; toile: HTMLCanvasElement; scene: Scene; fiches: Record<string, Exercice>; ex: string; t: number; joue: boolean; avec: string[]; dernier: number }
 let theatre: Promise<Theatre> | undefined;
 
 async function ouvrirTheatre(): Promise<Theatre> {
   const boite = Object.assign(document.createElement('div'), { className: 'theatre' });
   boite.innerHTML = '<canvas></canvas><p><button type="button" class="pause">Pause</button><span class="phase" aria-live="off"></span></p><p><span class="avec"></span><small>Glissez sur l’image pour tourner autour.</small></p>';
   const toile = $<HTMLCanvasElement>('canvas', boite);
-  const { creerScene } = await import('../personnage/index');
-  const x: Theatre = { boite, toile, scene: await creerScene(toile, true), ex: '', t: 0, joue: true, avec: [], dernier: 0 };
+  // la scène et les fiches sont lourdes, et la page se lit sans elles
+  const [{ creerScene }, { EXERCICES: fiches }] = await Promise.all([import('../personnage/index'), import('../exercices/index')]);
+  const x: Theatre = { boite, toile, scene: await creerScene(toile, true), fiches, ex: '', t: 0, joue: true, avec: [], dernier: 0 };
   let de: { x: number; y: number } | null = null;
   toile.addEventListener('pointerdown', (e) => { de = { x: e.clientX, y: e.clientY }; toile.setPointerCapture(e.pointerId); });
   toile.addEventListener('pointermove', (e) => { if (!de) return; x.scene.tourner(e.clientX - de.x, e.clientY - de.y); de = { x: e.clientX, y: e.clientY }; });
@@ -262,7 +263,7 @@ async function ouvrirTheatre(): Promise<Theatre> {
 }
 /** Où en est le mouvement à l'instant `t` : les phases de la fiche, l'une après l'autre, à leur vraie durée. */
 function dessiner(x: Theatre, vie: number) {
-  const e = EXERCICES[x.ex]!, [i, s] = e.phases[0]!.respiration ?? [3, 4];
+  const e = x.fiches[x.ex]!, [i, s] = e.phases[0]!.respiration ?? [3, 4];
   const total = e.phases.reduce((n, p) => n + p.s, 0);
   let phase = 0, avance = 1, reste = x.t % total;
   if (e.mode === 'cycles') {
@@ -293,7 +294,7 @@ async function montrer(a: HTMLElement) {
   b.disabled = true;
   try {
     const x = await (theatre ??= ouvrirTheatre());
-    const e = EXERCICES[a.id]!, ailleurs = x.boite.closest('article');
+    const e = x.fiches[a.id]!, ailleurs = x.boite.closest('article');
     if (ailleurs) rangerNanou(ailleurs);
     Object.assign(x, { ex: a.id, t: 0, joue: true, avec: [...e.materiel] });
     $('.pause', x.boite).textContent = 'Pause';

@@ -45,6 +45,8 @@ interface Passage extends Chemin { de: number; vers: number; nuages?: (Float32Ar
 /** The most an image is made of, whatever the screen: 2300 × 1300. */
 const PIXELS = 3e6;
 const FOV = 16, D2R = Math.PI / 180, TAN = Math.tan((FOV / 2) * D2R);
+/** How low a finger can bring the camera above the floor, in metres. */
+const PLANCHER = 0.08;
 /** Bones that breathe: name, how much to the sides, how much to the front. The ribs first, the belly a little. */
 const TETE = NOMS.indexOf('head');
 const SOUFFLE: [number, number, number][] = ([['spine01', 0.022, 0.03], ['spine02', 0.045, 0.07], ['spine03', 0.03, 0.075], ['spine04', 0.012, 0.05]] as const).map(([n, x, z]) => [S.noms.indexOf(n), x, z]);
@@ -152,7 +154,8 @@ export async function creerScene(canvas: HTMLCanvasElement, seule = false): Prom
     return { mid, w, top: clamp(top, 1.55, 3.6), plante: { x: plante, z: MUR + 0.35 }, chien: { x: chien, z: MUR + 0.5 } };
   };
   const poser = (v: Vue) => {
-    const tour = v.tour + drag.x, oeil = clamp(v.oeil + drag.y, 2, 42), dist = v.h / 2 / TAN; // higher, the room is only a floor
+    const dist = v.h / 2 / TAN, bas = (Math.asin(clamp(PLANCHER / Math.hypot(v.y, dist), -1, 1)) - Math.atan2(v.y, dist)) / D2R; // lower, the camera would be under the floor
+    const tour = v.tour + drag.x, oeil = clamp(v.oeil + drag.y, Math.min(v.oeil, Math.max(2, bas)), 42); // higher, the room is only a floor
     drag.y = oeil - v.oeil; // a finger that goes on past the limit is felt at once when it comes back
     stage.rotation.y = -tour * D2R; auSol.uTourne.value.set(Math.cos(-tour * D2R), Math.sin(-tour * D2R));
     cam.rotation.set(-oeil * D2R, 0, 0);

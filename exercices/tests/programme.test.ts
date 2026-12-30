@@ -133,7 +133,8 @@ describe('le programme', () => {
 describe('chaque séance reste complète', () => {
   const ZONES = ['jambes', 'haut', 'abdos'];
   it.each(['equilibre', 'equilibre-sans-cardio', 'muscle'].flatMap((a) => NIVEAUX.map((n) => [a, n.id] as const)))('%s, niveau %i : tout le corps, et le thème se sent', (accent, niveau) => {
-    const { seances } = simuler({ accent, niveau, assiduite: 1, materiel: [], minutes: 15, echec: 0.05 }, 70);
+    // trois personnes : en dix semaines, un thème ne revient qu'une dizaine de fois, trop peu pour une moyenne
+    const seances = [14, 15, 16].flatMap((minutes) => simuler({ accent, niveau, assiduite: 1, materiel: [], minutes, echec: 0.05 }, 70).seances);
     const fortes = seances.filter(({ s }) => s.recette !== 'doux');
     let completes = 0;
     const parts: Record<string, number[]> = {};

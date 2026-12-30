@@ -74,6 +74,18 @@ test.each(PAIRES.map((l, i) => [i, l] as const))('between two exercises, the bod
   }
 });
 
+test('on the way, a free arm goes round the head and not through the face', () => {
+  const E = new Etat();
+  for (const [a, z] of [['figure-quatre', 'demi-lune'], ['demi-lune', 'jambe-cote']]) {
+    const c = chemin(bout(a, 'D', true), bout(z, 'D', false));
+    // (at both ends, the arm is where the exercise has it: under the head, or beside it)
+    for (let t = 0.4; t < c.s - 1.1; t += 1 / 20) {
+      const { p, sol } = surChemin(c, t / c.s);
+      for (const [ou, fond] of Object.entries(traverse(resoudrePassage(p, sol, E), 0))) if (/arm/.test(ou) && /head/.test(ou)) expect(fond, `${a} > ${z} at ${t.toFixed(2)} s: ${ou}`).toBeLessThan(0.06);
+    }
+  }
+});
+
 test('figure-quatre: the arm leaves by the hole between the legs, and the legs uncross before they cross the other way', () => {
   for (const [a, b, cote] of [['figure-quatre', 'figure-quatre', 'G'], ['pont', 'figure-quatre', 'D'], ['figure-quatre', 'chat-vache', 'D']] as [string, string, Cote][]) {
     const c = chemin(bout(a, 'D', true), bout(b, cote, false)), E = new Etat(), n = Math.round(c.s * 30);

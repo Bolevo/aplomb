@@ -58,9 +58,10 @@ export const VIDE: Charge = [0, 0];
 /** A weight in the hand: its two ends on each side of the palm, and its thickness. */
 const POIDS = [-0.08, 0.08], EPAIS = 0.032;
 /** Moves the arms out of the legs and the trunk, with the weights they hold (`charge`). A hand that is laid somewhere stays there: only its elbow moves.
- *  `trou`: the arms that go through the hole between the legs; they leave a leg by the side they are on, not outwards. */
-export function contourner(E: Etat, f2: number[], trou: Cote[] = [], charge: Charge = VIDE): void {
-  const corps = [...TRONC, ...JAMBES].map((m) => poserVolume(E, m)), haut = ix('spine01');
+ *  `trou`: the arms that go through the hole between the legs; they leave a leg by the side they are on, not outwards.
+ *  `tete`: how much of the head they go round, 0 to 1: not at all in an exercise, where a hand may hold it, all of it on the way to the next. */
+export function contourner(E: Etat, f2: number[], trou: Cote[] = [], charge: Charge = VIDE, tete = 0): void {
+  const corps = [...TRONC, ...JAMBES, ...(tete > 0 ? TETE.map((m) => ({ ...m, ra: m.ra * tete, rb: m.rb * tete })) : [])].map((m) => poserVolume(E, m)), haut = ix('spine01');
   for (const c of ['G', 'D'] as Cote[]) {
     const s = c === 'G' ? '.L' : '.R', r = ix('upperarm02' + s), j = ix('lowerarm01' + s), e = ix('wrist' + s), h = ix('finger3-2' + s), f = f2[c === 'G' ? 0 : 1];
     const dehors = (i: number) => rot(E.q[i], [c === 'G' ? 1 : -1, 0, 0]), bas = dehors(0), chest = dehors(haut);
@@ -127,7 +128,7 @@ function poser(P: PoseN, E: Etat, hausse = 0): void {
 /** What the arms need on top of `d` not to go through the body. */
 export function detour(P: PoseN, d: Detour, route: number, E: Etat, trou: Cote[] = [], charge: Charge = VIDE): Detour {
   poser(P, E); const f = libres(P, E, route); devier(E, d, f);
-  const avant = COUDES.map((i) => E.p[i]), q = qinv(E.q[0]); contourner(E, f, trou, charge);
+  const avant = COUDES.map((i) => E.p[i]), q = qinv(E.q[0]); contourner(E, f, trou, charge, route);
   return COUDES.flatMap((i, n) => rot(q, sub(E.p[i], avant[n])));
 }
 

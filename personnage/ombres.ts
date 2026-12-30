@@ -16,7 +16,7 @@ uniform vec4 uA[${MAX}];uniform vec3 uB[${MAX}];
 ${DISTANCE}
 float occlusion(vec3 p,vec3 n){
   float o=1.;
-  for(int i=0;i<${MAX};i++){float r=uA[i].w;if(r<=0.)continue;vec3 d=proche(p+n*.004,uA[i].xyz,uB[i]);float k=length(d),h=dot(n,d)/k;o*=1.-.62*clamp(max(0.,h)*r*r/(k*k),0.,1.);}
+  for(int i=0;i<${MAX};i++){float r=uA[i].w;if(r<=0.)continue;vec3 d=proche(p+n*.004,uA[i].xyz,uB[i]);float k=max(length(d),1e-5),h=dot(n,d)/k;o*=1.-.62*clamp(max(0.,h)*r*r/(k*k),0.,1.);}
   return mix(1.,o,.85);
 }
 /** How much the head (the fifth cylinder) stands between a point and the sun: it ties the head to the neck. */

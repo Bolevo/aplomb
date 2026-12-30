@@ -66,6 +66,7 @@ export interface Accessoires {
   montrer(l: Tenu[], E: Etat, x?: number): void;
   /** The round pieces that give shade, for what is shown now: from, to, thickness. */
   ombres: [V3, V3, number][];
+  liberer(): void;
 }
 const BANDE = 40;
 export function creerAccessoires(): Accessoires {
@@ -124,6 +125,16 @@ export function creerAccessoires(): Accessoires {
           }
         }
       }
+    },
+    liberer() {
+      const mats = new Set<THREE.Material>();
+      for (const o of groupe.children) {
+        if (o instanceof THREE.Mesh) {
+          o.geometry.dispose();
+          for (const m of Array.isArray(o.material) ? o.material : [o.material]) mats.add(m);
+        }
+      }
+      for (const m of mats) m.dispose();
     },
   };
 }

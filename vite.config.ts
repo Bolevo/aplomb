@@ -25,7 +25,25 @@ function appVersion(): Plugin {
 /** Where the project lives, for the pages that lead to it (`|depot|`): the repository being built on GitHub, so that a
  *  copy leads to itself; elsewhere, the one of package.json. */
 const DEPOT = process.env.GITHUB_REPOSITORY || repository.replace('github:', '');
-const adresse = (): Plugin => ({ name: 'adresse', transformIndexHtml: { order: 'pre', handler: (html) => html.replaceAll('|depot|', DEPOT) } });
+const echappe = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+const adresse = (): Plugin => ({ name: 'adresse', transformIndexHtml: { order: 'pre', handler: (html) => html.replaceAll('|depot|', echappe(DEPOT)) } });
+
+/** The app never reads `tete` (only Python voice tooling does): strip it from the bundled copy. */
+function voixLegere(): Plugin {
+  return {
+    name: 'voix-legere',
+    enforce: 'pre',
+    transform(code, id) {
+      if (!id.replace(/\\/g, '/').endsWith('/audio/voix/index.json')) return;
+      const brut = JSON.parse(code) as Record<string, Record<string, unknown>>;
+      const leger = Object.fromEntries(Object.entries(brut).map(([k, v]) => {
+        const { tete: _, ...reste } = v;
+        return [k, reste];
+      }));
+      return { code: JSON.stringify(leger), map: null };
+    },
+  };
+}
 
 /** The encyclopedia is written from the data each time it is asked for: its whole text is in the page. */
 function encyclopedie(): Plugin {
@@ -51,10 +69,12 @@ export default defineConfig({
     preact(),
     appVersion(),
     adresse(),
+    voixLegere(),
     encyclopedie(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icone.svg'],
+      includeAssets: [],
+      includeManifestIcons: false,
       workbox: {
         // the sounds are not precached (tens of MB): each file is kept the first time it is read,
         // and son/horsLigne.ts reads them all, quietly, once the app is there

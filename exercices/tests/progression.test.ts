@@ -152,4 +152,28 @@ describe('au plafond et après une pause', () => {
     const reprise = [...h, ...seul('pompe-descente', 3, { niveau: 3 }).map((s, i) => ({ ...s, jour: plusTard(45 + i) }))];
     expect(degreDuJour(lire({ ...base, historique: reprise, jour: plusTard(48) }), 'pompe')).toBeGreaterThanOrEqual(avant);
   });
+
+  it('biceps progresse en au-delà avec des poids seuls, et biceps-elastique est indépendant', () => {
+    const avecPoids: Demande = { ...base, jour: plusTard(50), historique: seul('biceps', 25, { niveau: 3 }), materiel: ['poids'], niveau: 0 };
+    expect(auDela(degreDuJour(lire(avecPoids), 'biceps'))).toBeGreaterThan(0);
+    expect(rangDe(degreDuJour(lire({ ...base, materiel: ['poids'], niveau: 0 }), 'biceps'))).toBe(1);
+    expect(rangDe(degreDuJour(lire({ ...base, materiel: ['elastique'], niveau: 0 }), 'biceps-elastique'))).toBe(1);
+  });
+
+  it('un exercice sauté n’entre pas dans les lignées pratiquées, et l’ordre de l’historique ne change rien', () => {
+    const saute: SeanceFaite[] = [{ id: 's', jour: plusTard(0), debut: 0, duree: 60, compte: true, accent: 'equilibre', niveau: 0, etapes: [{ ex: 'pompe', duree: 40, niveau: 1, fait: 0 }, { ex: 'squat', duree: 40, niveau: 1, fait: 1 }] }];
+    const b = lire({ ...base, jour: plusTard(1), historique: saute });
+    expect(b.lignees.has('pompe')).toBe(false);
+    expect(b.sauts.get('pompe')).toBe(1);
+    const triees = [...seul('pompe', 6, { niveau: 2 }), ...seul('squat', 3, { niveau: 2 }, { jour: plusTard(20) })];
+    const desordre = [...triees].reverse();
+    expect(lire({ ...base, jour: plusTard(25), historique: desordre }).lignees).toEqual(lire({ ...base, jour: plusTard(25), historique: triees }).lignees);
+  });
+
+  it('pointes-pieds et squat-sumo franchissent le palier 3 vers la variante suivante', () => {
+    const { historique } = vivre(120, () => ({ niveau: 0, accent: 'equilibre', minutes: 15 }));
+    const b = lire({ ...base, jour: plusTard(121), historique, niveau: 0 });
+    expect(rangDe(degreDuJour(b, 'mollets'))).toBeGreaterThanOrEqual(2);
+    expect(rangDe(degreDuJour(b, 'squat-large'))).toBeGreaterThanOrEqual(2);
+  });
 });

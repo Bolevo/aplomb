@@ -34,7 +34,8 @@ function ecart(f, a, b) {
 }
 let autres = 0;
 try {
-  for (const m of ['corps', 'chien']) if (!lancer(process.env.PYTHON ?? 'python', [join(ici, m, 'modeler.py'), tmp])) throw new Error(`${m}/modeler.py failed: nothing was changed`);
+  const py = process.env.PYTHON ?? (spawnSync('python', ['--version'], { stdio: 'ignore' }).status === 0 ? 'python' : 'python3');
+  for (const m of ['corps', 'chien']) if (!lancer(py, [join(ici, m, 'modeler.py'), tmp])) throw new Error(`${m}/modeler.py failed: nothing was changed`);
   for (const f of ['corps.bin', 'squelette.json', 'choirzy.bin']) {
     const a = readFileSync(join(la, f)), b = readFileSync(join(tmp, f)), e = a.equals(b) ? '' : ecart(f, a, b), meme = !e; if (!meme) autres++;
     console.log(meme ? `${f}: same as the sources${a.equals(b) ? '' : ' (but for the rounding of this machine)'}` : `${f}: ${ecrire ? 'replaced' : 'NOT the one of the sources'} (${e})`);

@@ -4,7 +4,7 @@
 export type Sens = 'ArrowLeft' | 'ArrowRight' | 'ArrowUp' | 'ArrowDown';
 export const estFleche = (k: string): k is Sens => /^Arrow(Left|Right|Up|Down)$/.test(k);
 
-const CIBLES = 'button:not(:disabled), a[href], input:not([type=file]), select, summary';
+const CIBLES = 'button:not(:disabled), a[href], input:not([type=file]), select, summary, [tabindex="0"]';
 /** Straight ahead first: a step aside costs this many times a step forward. */
 const ECART = 2.5;
 

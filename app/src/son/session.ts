@@ -16,6 +16,7 @@ export interface Commandes {
 
 export class SessionMedia {
   private el: HTMLAudioElement | null = null;
+  private urlSilence: string | null = null;
   private ms = typeof navigator !== 'undefined' ? navigator.mediaSession : undefined;
   private active = false;
   // events of ours not come yet: the others are the system's
@@ -40,7 +41,8 @@ export class SessionMedia {
   /** Inside the gesture that starts the session (required on iPhone). */
   demarrer() {
     if (!this.el) {
-      this.el = new Audio(URL.createObjectURL(silentWav()));
+      this.urlSilence ??= URL.createObjectURL(silentWav());
+      this.el = new Audio(this.urlSilence);
       this.el.loop = true;
       this.el.addEventListener('pause', () => {
         if (this.nosPauses > 0) this.nosPauses--;

@@ -7,10 +7,10 @@
   --trait: #e4d4bc;
   --lien: #1d5f5e;
   /* la carte des muscles : ce qui travaille est chaud, ce qui s'étire est froid */
-  --principal: #d4502a;
-  --secondaire: #f0ab86;
-  --etire: #3e9a98;
-  --repos: #e6dac6;
+  --principal: #c9441f;
+  --secondaire: #d98254;
+  --etire: #1f7d7b;
+  --repos: #ebe1d0;
   color-scheme: light;
 }
 @media screen and (prefers-color-scheme: dark) {
@@ -21,10 +21,10 @@
     --doux: #bcc5c0;
     --trait: #2b4c5e;
     --lien: #f2c45f;
-    --principal: #ee7046;
-    --secondaire: #a9624a;
-    --etire: #63c0be;
-    --repos: #35566a;
+    --principal: #f27449;
+    --secondaire: #c97f5c;
+    --etire: #56c2c0;
+    --repos: #2c4a5c;
     color-scheme: dark;
   }
 }

@@ -16,7 +16,18 @@ export function tirerVersLeBas(fermer: () => void) {
     const { y, t, feuille } = de;
     de = null;
     const dy = e.clientY - y;
-    if (!annule && (dy > LOIN || (dy > 24 && dy / Math.max(1, e.timeStamp - t) > VITE))) return fermer();
+    if (Math.abs(dy) > 8) {
+      const el = e.currentTarget;
+      const stop = (ev: Event) => ev.stopPropagation();
+      el.addEventListener('click', stop, { capture: true, once: true });
+      setTimeout(() => el.removeEventListener('click', stop, true), 0);
+    }
+    if (!annule && (dy > LOIN || (dy > 24 && dy / Math.max(1, e.timeStamp - t) > VITE))) {
+      feuille.style.transform = '';
+      feuille.style.animation = '';
+      feuille.style.transition = '';
+      return fermer();
+    }
     feuille.style.transition = 'transform 0.25s';
     feuille.style.transform = '';
   };
@@ -43,9 +54,10 @@ export function tirerVersLeHaut(ouvrir: () => void) {
   return {
     onClick: ouvrir,
     onPointerDown: (e: Pointeur) => {
+      if (!e.isPrimary) return;
       y = e.clientY;
       e.currentTarget.setPointerCapture(e.pointerId);
     },
-    onPointerUp: (e: Pointeur) => void (y - e.clientY > 30 && ouvrir()),
+    onPointerUp: (e: Pointeur) => void (e.isPrimary && y - e.clientY > 30 && ouvrir()),
   };
 }

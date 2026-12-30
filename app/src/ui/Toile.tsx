@@ -27,13 +27,14 @@ function marges(place: HTMLElement, l: number, h: number): Marges {
   return { gauche: x, haut: y, droite: l - x - offsetWidth, bas: h - y - offsetHeight };
 }
 
+const pixelSable = typeof document === 'undefined' ? null : Object.assign(document.createElement('canvas'), { width: 1, height: 1 }).getContext('2d', { willReadFrequently: true });
+const reduit = typeof matchMedia === 'undefined' ? null : matchMedia('(prefers-reduced-motion: reduce)');
 /** The texts written on the floor are outlined in its colour, which changes with the hour: read from the
  *  picture just drawn, in its lower left corner. */
 function teinterSable(canvas: HTMLCanvasElement) {
-  const c = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
-  if (!c) return;
-  c.drawImage(canvas, canvas.width * 0.01, canvas.height * 0.98, 1, 1, 0, 0, 1, 1);
-  const [r, v, b, a] = c.getImageData(0, 0, 1, 1).data;
+  if (!pixelSable) return;
+  pixelSable.drawImage(canvas, canvas.width * 0.01, canvas.height * 0.98, 1, 1, 0, 0, 1, 1);
+  const [r, v, b, a] = pixelSable.getImageData(0, 0, 1, 1).data;
   if (a === 255) document.documentElement.style.setProperty('--sable', `rgb(${r} ${v} ${b})`);
 }
 
@@ -133,7 +134,7 @@ export function Toile() {
         teinter = false;
         teinterSable(canvas);
       }
-      halo?.style.setProperty('transform', `scale(${(1 + souffle * 0.3).toFixed(3)})`);
+      if (!reduit?.matches) halo?.style.setProperty('transform', `scale(${(1 + souffle * 0.3).toFixed(3)})`);
     };
 
     const salir = () => (sale = true);
@@ -182,6 +183,7 @@ export function Toile() {
         offs.push(
           seance.subscribe((x) => void (x && s.precharger([...new Set(x.etapes.map((e) => e.ex))]).then(salir, () => {}))),
           historique.subscribe(eclairer),
+          jour.subscribe(eclairer),
         );
       })
       .catch((e) => console.warn('scene', e));

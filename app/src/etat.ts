@@ -102,8 +102,8 @@ function lectureDe(f: Frise): Lecture {
     adresse: ({ type, cle, n }) => (type === 'voix' ? adresseVoix(cle, n) : type === 'son' ? adresseSon(cle) : reglages.value.coupes.includes('respiration') ? undefined : adresseSouffle(cle)),
     musique: (x) => {
       if (x > f.total - cloture(f.seance) * 0.6) return null; // the closing bowl rings alone
-      const { i, etape } = segmentA(f, x);
-      return musiqueDe(sortes[i], etape.bloc);
+      const { i } = segmentA(f, x);
+      return musiqueDe(sortes[i], sortes[i]);
     },
   };
 }
@@ -124,8 +124,8 @@ const tourDe = (sorte: Sorte) => {
   const [a, b] = pisteDe(sorte)?.boucle ?? [0, 0];
   return b - a;
 };
-function musiqueDe(sorte: Sorte, bloc: Bloc): MusiqueVoulue {
-  const la = (c: { couche?: string; blocs?: Bloc[] }) => !!c.couche && !reglages.value.coupes.includes(c.couche) && (c.blocs?.includes(bloc) ?? true);
+function musiqueDe(sorte: Sorte, bloc: Bloc | 'elan'): MusiqueVoulue {
+  const la = (c: { couche?: string; blocs?: (Bloc | 'elan')[] }) => !!c.couche && !reglages.value.coupes.includes(c.couche) && (c.blocs?.includes(bloc) ?? true);
   return { plage: pisteDe(sorte) ?? pistesDuJour()[0] ?? null, couches: plages.filter(la), notes: notes.find(la) ?? null };
 }
 let lecture: { f: Frise; l: Lecture } | null = null;
@@ -232,8 +232,9 @@ function suivreLien() {
   const ex = lien();
   if (!ex) return;
   history.replaceState(history.state, '', location.pathname + location.search);
+  if (enSeance.value && !seule.value) return;
+  if (!exercices.EXERCICES[ex] || inconnus.includes(ex)) return;
   if (seule.value) arreter('effacer');
-  if (enSeance.value || !exercices.EXERCICES[ex] || inconnus.includes(ex)) return;
   choisir(ex);
   panneau.value = 'exercices';
 }
@@ -243,13 +244,15 @@ export function fermer() {
 }
 
 // ------------------------------------------------------------------ playing
+let tourLancement = 0;
 /** Begins the session shown, or this one; under way, goes on with it. */
 export async function lancer(s = seance.value) {
   if (!s || enLecture.value) return;
   // every exercise has been put aside: to where they are taken back
   if (!s.etapes.length) return void (panneau.value = 'exercices');
+  const monTour = ++tourLancement;
   const m = son();
-  void m.reveiller(); // in the gesture, before anything asynchronous
+  const reveil = m.reveiller(); // in the gesture, before anything asynchronous
   media.demarrer();
   if (!enSeance.value) {
     batch(() => {
@@ -267,19 +270,34 @@ export async function lancer(s = seance.value) {
     panneau.value = null;
     enLecture.value = true;
   });
+  const depart = t;
   const l = lectureActuelle();
   quittee = t;
   const r = repriseA(frise.value!, l.evenements, t);
   elanPrevu = r.elan;
   m.placer(r.t);
-  await m.preparer(l, r.t, r.elan);
-  if (!enLecture.value || m.enLecture) return; // paused meanwhile
-  compteJusqua = quittee; // what is done again counts once
-  m.lire(lectureActuelle(), r.t, r.elan);
+  await Promise.all([m.preparer(l, r.t, r.elan), Promise.race([reveil, new Promise((res) => setTimeout(res, 1200))])]);
+  if (monTour !== tourLancement || !enLecture.value || m.enLecture) return; // paused or replaced meanwhile
+  if (t !== depart) {
+    while (monTour === tourLancement && enLecture.value && !m.enLecture) {
+      const cible = t;
+      await m.preparer(lectureActuelle(), cible, 0);
+      if (monTour !== tourLancement || !enLecture.value || m.enLecture) return;
+      if (t === cible) {
+        compteJusqua = cible;
+        m.lire(lectureActuelle(), cible, 0);
+        break;
+      }
+    }
+  } else {
+    compteJusqua = quittee; // what is done again counts once
+    m.lire(lectureActuelle(), r.t, r.elan);
+  }
   suivre();
   annoncer();
 }
 export function pause() {
+  ++tourLancement;
   if (!enLecture.value) return;
   compter();
   if (moteur?.enLecture) {
@@ -313,8 +331,11 @@ export function aller(x: number) {
   compter();
   t = Math.max(0, Math.min(f.total - 0.5, x));
   compteJusqua = t;
-  if (enLecture.value && moteur?.enLecture) moteur.lire(lectureActuelle(), t);
-  else {
+  if (enLecture.value) {
+    elanPrevu = 0;
+    if (moteur?.enLecture) moteur.lire(lectureActuelle(), t);
+    else moteur?.placer(t);
+  } else {
     moteur?.placer(t);
     essai.value = enSeance.value;
   }
@@ -378,6 +399,7 @@ function noter() {
 
 // ------------------------------------------------------------------ the end
 function clore() {
+  ++tourLancement;
   moteur?.pause();
   media.fermer();
   const s = enCours.value;
@@ -455,6 +477,13 @@ export function gouterSon(quoi: 'voix' | 'sons' | 'musique' | 'souffle') {
 }
 /** The music to keep first for offline use: the day's. */
 export const estDuJour = (p: { ambiance?: string }) => !p.ambiance || p.ambiance === ambianceDuJour();
+/** The sound files needed by the session currently prepared. */
+export function sonsDuJour(): string[] {
+  const f = frise.value;
+  if (!f) return [];
+  const l = lectureActuelle();
+  return [...new Set(l.evenements.map((e) => l.adresse(e)).filter((u): u is string => !!u))];
+}
 // ------------------------------------------------------------------ opening the app
 function reprendre(e: EnCours) {
   debut = e.debut;
@@ -462,6 +491,16 @@ function reprendre(e: EnCours) {
   enCours.value = e.seance;
   t = Math.max(0, Math.min(friseDe(e.seance).total - 1, e.t));
   retenir();
+}
+/** Another window may have finished or moved the session forward while this one sat paused. */
+function reconcilierEnCours() {
+  if (!enSeance.value || enLecture.value || seule.value) return;
+  const e = chargerEnCours();
+  if (!e) clore();
+  else if (e.debut === debut && e.t > t) {
+    reprendre(e);
+    suivre();
+  }
 }
 /** A session that will not go on is filed as it was left. */
 function classer(e: EnCours) {
@@ -503,6 +542,7 @@ export async function ouvrir() {
     if (document.hidden) {
       partir();
     } else {
+      reconcilierEnCours();
       jourSuivant();
       void relireChoix();
     }
@@ -510,6 +550,7 @@ export async function ouvrir() {
   document.addEventListener('visibilitychange', cacher);
   // another window has written something, other than where its session has come to
   addEventListener('storage', (e) => {
+    if (e.key === CLE_EN_COURS) reconcilierEnCours();
     if (e.key !== CLE_EN_COURS || !e.newValue) void relireChoix();
   });
   addEventListener('pagehide', partir);
@@ -519,6 +560,7 @@ export async function ouvrir() {
 function jourSuivant() {
   const j = jourDe(Date.now());
   if (j === jour.value || enLecture.value) return;
+  if ((enSeance.value || finie.value) && Date.now() - vuA < 30 * 60_000) return;
   const e = enSeance.value ? chargerEnCours() : null;
   jour.value = j;
   if (e) classer(e);

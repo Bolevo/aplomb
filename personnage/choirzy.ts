@@ -69,7 +69,9 @@ export function vie(t: number, dort: number, vers: number, axe: number): Vie {
 }
 
 export async function creerChoirzy(): Promise<Choirzy> {
-  const b = await (await fetch(adresse)).arrayBuffer(), [nv, nt] = new Uint32Array(b, 0, 2), k = new Float32Array(b, 8, 15);
+  const res = await fetch(adresse);
+  if (!res.ok) throw new Error(String(res.status));
+  const b = await res.arrayBuffer(), [nv, nt] = new Uint32Array(b, 0, 2), k = new Float32Array(b, 8, 15);
   const OEIL = [k[9], k[10]], R_OEIL = [k[11], k[12]], HAUT = k[13], RAYON = k[14]; // an eye from the neck, its two radii, top and radius of the cushion
   let at = 68; const part = <T>(C: new (b: ArrayBuffer, o: number, n: number) => T, n: number, bytes: number) => { const a = new C(b, at, n); at += n * bytes; return a; };
   const geo = new THREE.BufferGeometry();

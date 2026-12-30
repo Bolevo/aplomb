@@ -39,7 +39,7 @@ export function Panneaux() {
       {/* above the exercises, the character shows the one chosen, and can be turned round */}
       {p !== 'exercices' && <div class={`voile${p === 'son' ? ' clair' : ''}`} onClick={p === 'profil' ? undefined : fermer} />}
       {/* the session: the sun, beside the panel, is its button too */}
-      <div class={`tapis p-${p}`} data-feuille role="dialog" aria-modal={p !== 'seance'} aria-label={NOMS[p]} tabIndex={-1} ref={ref}>
+      <div key={p} class={`tapis p-${p}`} data-feuille role="dialog" aria-modal={p !== 'seance'} aria-label={NOMS[p]} tabIndex={-1} ref={ref}>
         <div class="contenu" ref={contenu}>{p === 'seance' ? <LaSeance /> : p === 'exercices' ? <Exercices /> : p === 'parcours' ? <Parcours /> : p === 'reglages' ? <LesReglages /> : p === 'son' ? <LeSon /> : p === 'profil' ? <Profil premier /> : <Arret />}</div>
         {p !== 'profil' && <div class="poignee" {...tirerVersLeBas(fermer)} />}
         {/* a cross would seem to give up what has just been changed there: that has its own button, as during a pause */}
@@ -106,6 +106,7 @@ function LaSeance() {
                   <div class="choix">
                     <button onClick={() => remplacer(l.debut)}>Remplacer</button>
                     <button
+                      disabled={lignes.length <= 1}
                       onClick={() => {
                         retirer(l.debut);
                         setOuvert(null);
@@ -353,8 +354,8 @@ function LesReglages() {
       const l: SeanceFaite[] = lireHistorique(d.historique);
       const avant = historique.value.length;
       const plus = fusionner(historique.value, l).length - avant;
-      importer(l, d.reglages ? lireReglages(d.reglages) : undefined);
-      setMessage(plus ? `${plus} séance${plus > 1 ? 's' : ''} ajoutée${plus > 1 ? 's' : ''}.` : 'Tout y était déjà.');
+      const ok = await importer(l, d.reglages ? lireReglages(d.reglages) : undefined);
+      setMessage(!ok ? 'Cet appareil refuse de garder les séances.' : plus ? `${plus} séance${plus > 1 ? 's' : ''} ajoutée${plus > 1 ? 's' : ''}.` : 'Tout y était déjà.');
     } catch {
       setMessage('Ce fichier ne vient pas d’Aplomb.');
     }

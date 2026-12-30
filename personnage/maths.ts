@@ -6,7 +6,7 @@ export type Q = [number, number, number, number]; // x, y, z, w
 export const RAD = Math.PI / 180;
 export const clamp = (x: number, a: number, b: number) => (x < a ? a : x > b ? b : x);
 export const mix = (a: number, b: number, k: number) => a + (b - a) * k;
-export const smooth = (a: number, b: number, x: number) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+export const smooth = (a: number, b: number, x: number) => { if (a === b) return x < a ? 0 : 1; const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
 
 export const add = (a: V3, b: V3): V3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
 export const sub = (a: V3, b: V3): V3 => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];

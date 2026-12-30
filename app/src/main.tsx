@@ -4,7 +4,7 @@ import { useEffect } from 'preact/hooks';
 import '@fontsource-variable/gabarito';
 import './themes.css';
 import './styles.css';
-import { basculer, enLecture, enSeance, estDuJour, fermer, finie, lancer, lien, ouvrir, panneau, partie, pause, precedent, pret, suivant, veiller } from './etat';
+import { basculer, enLecture, enSeance, estDuJour, fermer, finie, lancer, lien, ouvrir, panneau, partie, pause, precedent, pret, sonsDuJour, suivant, veiller } from './etat';
 import { garderSons } from './son/horsLigne';
 import { Accueil, Bande, Consigne, Pause, pleinEcran, Soleil } from './ui/Ecran';
 import { allerVers, estFleche } from './ui/fleches';
@@ -52,13 +52,17 @@ function suivreRetour() {
 function touches(e: KeyboardEvent) {
   const cible = e.target as HTMLElement;
   if (e.ctrlKey || e.altKey || e.metaKey) return;
-  // a slider takes left and right for itself; a list opens with Enter
+  // a slider takes left and right for itself; a list opens with Enter and lets left/right move focus
   if (cible.closest('input, select')) {
     if (e.key === 'Enter' && cible instanceof HTMLSelectElement) {
-      cible.showPicker?.();
-      return e.preventDefault();
+      if (typeof cible.showPicker === 'function') {
+        cible.showPicker();
+        return e.preventDefault();
+      }
+      return;
     }
-    if (e.key !== 'Escape' && e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+    if (cible.closest('input') && e.key !== 'Escape' && e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+    if (cible.closest('select') && e.key !== 'Escape' && e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
   }
   const bouton = !!cible.closest('button, a, summary');
   const k = e.key;
@@ -88,7 +92,7 @@ function App() {
     void ouvrir();
     const offs = [suivreRetour(), veiller(), suivreVersion(auRepos)];
     addEventListener('keydown', touches);
-    garderSons(estDuJour);
+    garderSons(estDuJour, sonsDuJour);
     return () => {
       offs.forEach((o) => o());
       removeEventListener('keydown', touches);

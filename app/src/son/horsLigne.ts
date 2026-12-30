@@ -6,15 +6,16 @@
 import type { Plage } from '../contrat';
 import { tousLesSons } from '../modules';
 
-export function garderSons(duJour: (p: Plage) => boolean) {
+export function garderSons(duJour: (p: Plage) => boolean, prioritaires: () => string[] = () => []) {
   const sw = navigator.serviceWorker as ServiceWorkerContainer | undefined;
   if (!sw || !('caches' in window)) return;
   const reseau = (navigator as Navigator & { connection?: { saveData?: boolean; type?: string } }).connection;
   const lire = async (adresse: string) => {
+    if (!sw.controller) return;
     // the name Workbox gives to what it keeps: that of the address, as for the rest (donnees/garde.ts)
     const cache = await caches.open(`workbox-runtime-${adresse}`);
     const la = new Set((await cache.keys()).map((r) => r.url));
-    const { aujourdhui, ensuite } = tousLesSons(duJour);
+    const { aujourdhui, ensuite } = tousLesSons(duJour, prioritaires());
     const entiere = (u: string) => new URL(u, document.baseURI).href;
     // those of an older version of the app
     const connus = new Set([...aujourdhui, ...ensuite].map(entiere));
@@ -24,9 +25,10 @@ export function garderSons(duJour: (p: Plage) => boolean) {
       if (la.has(u)) continue;
       if (!navigator.onLine) return;
       // a new version of the app waits for these readings to stop; it goes on with them once open
-      if ((await sw.getRegistration())?.waiting) return;
+      const reg = await sw.getRegistration();
+      if (reg?.installing || reg?.waiting) return;
       await fetch(u, { priority: 'low' } as RequestInit)
-        .then((r) => r.arrayBuffer())
+        .then((r) => r.blob())
         .catch(() => {});
     }
   };

@@ -1,7 +1,7 @@
 // Ce que la page fait en plus d'être lue : chercher, filtrer, ouvrir le bon exercice, imprimer, montrer Nanou en mouvement.
 // Sans ce script, tout le contenu est là et se déplie.
 import type { Scene } from '../personnage/index';
-import { EXERCICES } from '../exercices/index';
+import type { Exercice } from '../exercices/types';
 
 const $ = <T extends Element>(s: string, de: ParentNode = document) => de.querySelector<T>(s)!;
 const $$ = <T extends Element>(s: string, de: ParentNode = document) => [...de.querySelectorAll<T>(s)];
@@ -208,14 +208,18 @@ async function imprimer(choisi?: HTMLElement) {
 $('[data-tout-imprimer]').addEventListener('click', () => void imprimer());
 $('[data-imprimer-tableau]').addEventListener('click', () => void imprimer($('#tableau')));
 // un titre de colonne trie, puis dans l'autre sens
-$$<HTMLElement>('#tableau thead th').forEach((th, i, tous) => th.addEventListener('click', (e) => {
-  e.preventDefault();
-  const sens = th.ariaSort === 'ascending' ? -1 : 1;
-  tous.forEach((x) => x.removeAttribute('aria-sort'));
-  th.ariaSort = sens > 0 ? 'ascending' : 'descending';
-  const mot = (l: HTMLElement) => l.children[i]!.textContent!;
-  $('#tableau tbody').append(...[...lignes].sort((a, b) => Number(!mot(a)) - Number(!mot(b)) || sens * mot(a).localeCompare(mot(b), 'fr', { numeric: true })));
-}));
+$$<HTMLElement>('#tableau thead th').forEach((th, i, tous) => {
+  const trierColonne = (e: Event) => {
+    e.preventDefault();
+    const sens = th.ariaSort === 'ascending' ? -1 : 1;
+    tous.forEach((x) => x.removeAttribute('aria-sort'));
+    th.ariaSort = sens > 0 ? 'ascending' : 'descending';
+    const mot = (l: HTMLElement) => l.children[i]!.textContent!;
+    $('#tableau tbody').append(...[...lignes].sort((a, b) => Number(!mot(a)) - Number(!mot(b)) || sens * mot(a).localeCompare(mot(b), 'fr', { numeric: true })));
+  };
+  th.addEventListener('click', trierColonne);
+  th.addEventListener('keydown', (e) => { if (e.key === ' ') trierColonne(e); });
+});
 document.addEventListener('click', (e) => {
   const b = (e.target as Element).closest<HTMLElement>('[data-copier],[data-imprimer],[data-voir]');
   if (!b) return;
@@ -233,15 +237,31 @@ document.addEventListener('error', (e) => e.target instanceof HTMLImageElement &
 
 // ───────────── Nanou en mouvement : une seule scène, posée dans l'exercice qu'on regarde
 
-interface Theatre { boite: HTMLElement; toile: HTMLCanvasElement; scene: Scene; ex: string; t: number; joue: boolean; avec: string[]; dernier: number }
+interface Theatre { boite: HTMLElement; toile: HTMLCanvasElement; scene: Scene; exercices: Record<string, Exercice>; materiel: Record<string, string>; ex: string; t: number; joue: boolean; avec: string[]; dernier: number; raf: number }
 let theatre: Promise<Theatre> | undefined;
+
+function animerTheatre(x: Theatre) {
+  if (x.raf) return;
+  x.dernier = performance.now();
+  const image = (ms: number) => {
+    if (!x.boite.isConnected) { x.raf = 0; return; }
+    x.raf = requestAnimationFrame(image);
+    const dt = Math.min(0.1, (ms - x.dernier) / 1000);
+    x.dernier = ms;
+    if (!x.boite.offsetParent || document.hidden) return;
+    if (x.joue) x.t += dt;
+    dessiner(x, ms / 1000);
+  };
+  x.raf = requestAnimationFrame(image);
+}
 
 async function ouvrirTheatre(): Promise<Theatre> {
   const boite = Object.assign(document.createElement('div'), { className: 'theatre' });
-  boite.innerHTML = '<canvas></canvas><p><button type="button" class="pause">Pause</button><span class="phase" aria-live="off"></span></p><p><span class="avec"></span><small>Glissez sur l’image pour tourner autour.</small></p>';
+  boite.innerHTML = '<canvas role="img" aria-label="Animation 3D de Nanou"></canvas><p><button type="button" class="pause">Pause</button><span class="phase" aria-live="off"></span></p><p><span class="avec"></span><small>Glissez sur l’image pour tourner autour.</small></p>';
   const toile = $<HTMLCanvasElement>('canvas', boite);
-  const { creerScene } = await import('../personnage/index');
-  const x: Theatre = { boite, toile, scene: await creerScene(toile, true), ex: '', t: 0, joue: true, avec: [], dernier: 0 };
+  const [{ creerScene }, { PAR_ID, REGLAGES }] = await Promise.all([import('../personnage/index'), import('../exercices/commun')]);
+  const materiel = Object.fromEntries(REGLAGES.materiel.map((m) => [m.id, m.court.toLowerCase()]));
+  const x: Theatre = { boite, toile, scene: await creerScene(toile, true), exercices: Object.fromEntries(PAR_ID), materiel, ex: '', t: 0, joue: true, avec: [], dernier: 0, raf: 0 };
   let de: { x: number; y: number } | null = null;
   toile.addEventListener('pointerdown', (e) => { de = { x: e.clientX, y: e.clientY }; toile.setPointerCapture(e.pointerId); });
   toile.addEventListener('pointermove', (e) => { if (!de) return; x.scene.tourner(e.clientX - de.x, e.clientY - de.y); de = { x: e.clientX, y: e.clientY }; });
@@ -250,23 +270,15 @@ async function ouvrirTheatre(): Promise<Theatre> {
   const pause = $<HTMLButtonElement>('.pause', boite);
   pause.addEventListener('click', () => { x.joue = !x.joue; pause.textContent = x.joue ? 'Pause' : 'Reprendre'; });
   $('.avec', boite).addEventListener('change', (e) => { const c = e.target as HTMLInputElement; x.avec = c.checked ? [...x.avec, c.value] : x.avec.filter((m) => m !== c.value); });
-  requestAnimationFrame(function image(ms) {
-    requestAnimationFrame(image);
-    const dt = Math.min(0.1, (ms - x.dernier) / 1000);
-    x.dernier = ms;
-    if (!boite.isConnected || !boite.offsetParent || document.hidden) return;
-    if (x.joue) x.t += dt;
-    dessiner(x, ms / 1000);
-  });
   return x;
 }
 /** Où en est le mouvement à l'instant `t` : les phases de la fiche, l'une après l'autre, à leur vraie durée. */
 function dessiner(x: Theatre, vie: number) {
-  const e = EXERCICES[x.ex]!, [i, s] = e.phases[0]!.respiration ?? [3, 4];
+  const e = x.exercices[x.ex]!, [i, s] = e.phases[0]!.respiration ?? [3, 4];
   const total = e.phases.reduce((n, p) => n + p.s, 0);
   let phase = 0, avance = 1, reste = x.t % total;
   if (e.mode === 'cycles') {
-    while (reste >= e.phases[phase]!.s) reste -= e.phases[phase++]!.s;
+    while (phase < e.phases.length - 1 && reste >= e.phases[phase]!.s) reste -= e.phases[phase++]!.s;
     avance = reste / e.phases[phase]!.s;
   }
   const u = x.t % (i + s), souffle = 0.5 - 0.5 * Math.cos(Math.PI * (u < i ? u / i : 1 + (u - i) / s));
@@ -283,6 +295,7 @@ function rangerNanou(de?: Element): boolean {
   const boite = document.querySelector('.theatre'), a = boite?.closest<HTMLElement>('article');
   if (!boite || !a || (de ? a !== de : !a.hidden && volet(a).open)) return false;
   boite.remove();
+  void theatre?.then((x) => { if (x.raf) { cancelAnimationFrame(x.raf); x.raf = 0; } });
   dire($('[data-voir]', a), 'Voir Nanou bouger');
   return true;
 }
@@ -293,12 +306,13 @@ async function montrer(a: HTMLElement) {
   b.disabled = true;
   try {
     const x = await (theatre ??= ouvrirTheatre());
-    const e = EXERCICES[a.id]!, ailleurs = x.boite.closest('article');
+    const e = x.exercices[a.id]!, ailleurs = x.boite.closest('article');
     if (ailleurs) rangerNanou(ailleurs);
     Object.assign(x, { ex: a.id, t: 0, joue: true, avec: [...e.materiel] });
     $('.pause', x.boite).textContent = 'Pause';
-    $('.avec', x.boite).innerHTML = e.option.map((m) => `<label><input type="checkbox" value="${m}"> ${{ poids: 'poids', elastique: 'élastique', coussin: 'coussin' }[m]}</label>`).join('');
+    $('.avec', x.boite).innerHTML = e.option.map((m) => `<label><input type="checkbox" value="${m}"> ${x.materiel[m] ?? m}</label>`).join('');
     $('.outils', a).after(x.boite);
+    animerTheatre(x);
     x.boite.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     dire(b, 'Fermer');
   } catch {

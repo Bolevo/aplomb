@@ -45,15 +45,28 @@ export async function oublierTout(): Promise<void> {
   await magasin('readwrite', (m) => promisifyRequest(m.clear())).catch(() => {});
 }
 
+const jourValide = (j: unknown): j is string => {
+  if (typeof j !== 'string' || !/^\d{4}-\d\d-\d\d$/.test(j)) return false;
+  const ms = Date.parse(`${j}T12:00:00Z`);
+  return !Number.isNaN(ms) && new Date(ms).toISOString().slice(0, 10) === j;
+};
 /** Any saved or imported list, cleaned: damaged entries are left out, the oldest first. */
 export function lireHistorique(brut: unknown): SeanceFaite[] {
   if (!Array.isArray(brut)) return [];
   const vus = new Set<string>();
   return brut
-    .filter((s): s is SeanceFaite => !!s && typeof s === 'object' && typeof s.id === 'string' && /^\d{4}-\d\d-\d\d$/.test(s.jour) && Number.isFinite(s.debut) && Number.isFinite(s.duree) && Array.isArray(s.etapes))
-    .map((s) => ({ ...s, compte: s.compte !== false, accent: String(s.accent ?? ''), etapes: s.etapes.filter((e) => e && typeof e.ex === 'string' && Number.isFinite(e.fait)) }))
+    .filter((s): s is SeanceFaite => !!s && typeof s === 'object' && typeof s.id === 'string' && jourValide(s.jour) && Number.isFinite(s.debut) && Number.isFinite(s.duree) && s.duree >= 0 && Array.isArray(s.etapes))
+    .map((s) => ({
+      ...s,
+      compte: s.compte !== false,
+      accent: String(s.accent ?? ''),
+      ...(s.ressenti === -1 || s.ressenti === 0 || s.ressenti === 1 ? { ressenti: s.ressenti } : { ressenti: undefined }),
+      etapes: s.etapes
+        .filter((e) => e && typeof e.ex === 'string' && Number.isFinite(e.fait) && (e.duree === undefined || (Number.isFinite(e.duree) && e.duree >= 0)))
+        .map((e) => ({ ...e, fait: Math.max(0, Math.min(1, e.fait)) })),
+    }))
     .filter((s) => !vus.has(s.id) && vus.add(s.id))
-    .sort((a, b) => a.debut - b.debut);
+    .sort((a, b) => a.jour.localeCompare(b.jour) || a.debut - b.debut);
 }
 
 /** Two lists in one: nothing lost, nothing twice; the first has the last word on a session both have. */

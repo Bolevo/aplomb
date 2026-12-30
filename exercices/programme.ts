@@ -38,7 +38,8 @@ export function themeDe(s: SeanceFaite): string | undefined {
 function passees(d: Demande): Passee[] {
   const jour = jourNumero(d.jour);
   const l: Passee[] = [];
-  for (const s of d.historique) {
+  const ordre = [...d.historique].sort((a, b) => a.jour.localeCompare(b.jour) || a.debut - b.debut);
+  for (const s of ordre) {
     const j = jourNumero(s.jour);
     // Horloge changée, donnée abîmée, ou séance que la personne n'a pas voulu compter.
     if (!Number.isFinite(j) || j > jour || s.compte === false || !s.etapes.some((x) => x.fait > 0)) continue;

@@ -234,7 +234,7 @@ export interface Plage {
   /** the part of the session it is for; `elan`: the cardio exercises */
   bloc?: Bloc | 'elan';
   /** for a layer: the parts of the session where it is heard */
-  blocs?: Bloc[];
+  blocs?: (Bloc | 'elan')[];
   /** a layer mixed under the music, and the name the settings turn it off by */
   couche?: string;
   /** dB */
@@ -245,7 +245,7 @@ export interface Notes {
   id: string;
   nom: string;
   couche: string;
-  blocs: Bloc[];
+  blocs: (Bloc | 'elan')[];
   /** Hz, left ear then right */
   notes: [number, number];
   /** level of the note, dB */

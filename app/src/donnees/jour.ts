@@ -1,7 +1,8 @@
 /** The local day of a moment, YYYY-MM-DD. Before 4 in the morning, still the day before: a session
  *  begun at 23:50 or done at 1 a.m. belongs to the evening it ends. */
 export function jourDe(ms: number): string {
-  const d = new Date(ms - 4 * 3600_000);
+  const d = new Date(ms);
+  d.setHours(d.getHours() - 4);
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 /** Days from a to b (b - a). */

@@ -12,6 +12,7 @@ export interface Decor {
   arche(x: number, w: number, h: number): void;
   feuilles(n: number): void;
   heure(h: number): void;
+  liberer(): void;
 }
 /** The floor and the mat: one colour, and the shade of the body laid on it. `tourne`: cosine and sine of the turn of the mat. */
 export const auSol = { uOmbre: { value: null as THREE.Texture | null }, uTourne: { value: new THREE.Vector2(1, 0) }, uPot: { value: new THREE.Vector2(9, 9) }, uPanier: { value: new THREE.Vector2(9, 9) } };
@@ -73,10 +74,12 @@ export function creerDecor(): Decor {
   salle.add(voute, pan, mesh(new THREE.BoxGeometry(60, 0.1, 0.03), uni(P.plinthe), 0, 0.03, MUR + 0.02));
   const floor = mesh(new THREE.PlaneGeometry(60, 24), sol(P.sol, P.solOmbre), 0, -0.012, MUR + 12); floor.rotation.x = -Math.PI / 2;
   salle.add(floor);
-  for (let i = 0; i < 9; i++) { const l = mesh(new THREE.PlaneGeometry(60, 0.006), uni(P.rainure), 0, -0.0112, MUR + 0.35 + i * 0.5); l.rotation.x = -Math.PI / 2; salle.add(l); }
+  const rainure = uni(P.rainure);
+  for (let i = 0; i < 9; i++) { const l = mesh(new THREE.PlaneGeometry(60, 0.006), rainure, 0, -0.0112, MUR + 0.35 + i * 0.5); l.rotation.x = -Math.PI / 2; salle.add(l); }
 
   tapis.add(mesh(new THREE.BoxGeometry(1.95, 0.012, 0.68), sol(P.tapis, P.tapisOmbre), 0, -0.006, 0));
-  for (const z of [-0.31, 0.31]) tapis.add(mesh(new THREE.BoxGeometry(1.95, 0.001, 0.01), uni(P.filet), 0, 0.0002, z));
+  const filet = uni(P.filet);
+  for (const z of [-0.31, 0.31]) tapis.add(mesh(new THREE.BoxGeometry(1.95, 0.001, 0.01), filet, 0, 0.0002, z));
 
   const plante = new THREE.Group();
   plante.add(mesh(new THREE.CylinderGeometry(0.15, 0.11, 0.26, 32), aplat(P.pot, P.potOmbre), 0, 0.13, 0));
@@ -101,6 +104,16 @@ export function creerDecor(): Decor {
       let i = 0; while (i < JOUR.length - 2 && h >= JOUR[i + 1][0]) i++;
       const [a, ca] = JOUR[i], [b, cb] = JOUR[i + 1], k = smooth(a, b, h);
       heure.teinte.value.setRGB(mix(ca[0], cb[0], k), mix(ca[1], cb[1], k), mix(ca[2], cb[2], k));
+    },
+    liberer() {
+      const mats = new Set<THREE.Material>();
+      for (const root of [salle, tapis]) root.traverse((o) => {
+        if (o instanceof THREE.Mesh) {
+          o.geometry.dispose();
+          for (const m of Array.isArray(o.material) ? o.material : [o.material]) mats.add(m);
+        }
+      });
+      for (const m of mats) m.dispose();
     },
   };
 }

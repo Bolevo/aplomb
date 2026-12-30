@@ -572,4 +572,28 @@ describe('modifier une séance', () => {
     }
     expect(sans / n).toBeLessThan(0.02);
   });
+
+  it('ne met pas de sauts à froid en échauffement via varier, et garde le Temps Fort cohérent au remplacement', () => {
+    const d = { ...base, accent: 'equilibre', niveau: 1, graine: 1 };
+    const s = composer(d);
+    const iEveil = s.etapes.findIndex((x) => x.bloc === 'eveil' && x.ex === 'pas-ouverts');
+    if (iEveil >= 0) {
+      const v = varier(s, iEveil, 1, d);
+      expect(EXERCICES[v.etapes[iEveil]!.ex]!.sollicite).not.toContain('impact');
+    }
+    const d2 = { ...base, accent: 'equilibre', niveau: 1, graine: 3 };
+    const s2 = composer(d2);
+    const iFort = s2.etapes.findIndex((x) => x.fort);
+    if (iFort >= 0) {
+      const r = remplacer(s2, iFort, d2);
+      const forts = r.etapes.filter((x) => x.fort);
+      if (forts.length > 1) {
+        const pos = new Set(forts.map((x) => EXERCICES[x.ex]!.position));
+        expect(pos.size).toBe(1);
+      }
+    }
+    expect(composer({ ...base, minutes: 2 }).minutes).toBe(5);
+    expect(ajuster(s, 1, 0, d).minutes).toBe(5);
+    expect(seul('inexistant').etapes.length).toBeGreaterThan(0);
+  });
 });

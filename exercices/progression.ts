@@ -14,11 +14,12 @@ export interface Etat {
   reussites: number;
   echecs: number;
   dernier: number; // numéro du jour
-  sauts: number; // fois où l'exercice a été passé récemment
 }
 
 export interface Bilan {
   lignees: Map<string, Etat>;
+  /** Fois où chaque lignée a été passée récemment, sans créer d'état de progression. */
+  sauts: Map<string, number>;
   /** Par lignée, le rang que la personne a demandé en dernier : « Plus dur », « Plus facile », « Trop facile ». */
   demandes: Map<string, number>;
   /** Par lignée, le rang de son favori le plus dur. */
@@ -147,12 +148,13 @@ export function lire(d: Demande): Bilan {
   const niveau = niveauDe(d.niveau);
   const aimes = TOUS.filter((e) => d.favoris.includes(e.id)).sort((x, y) => x.rang - y.rang);
   const b: Bilan = {
-    lignees: new Map(), demandes: new Map(), favoris: new Map(aimes.map((e) => [e.lignee, e.rang])), volume: {}, recent: {}, etire: {}, dernierExercice: new Map(), seances: 0, choisi: niveau, niveau,
+    lignees: new Map(), sauts: new Map(), demandes: new Map(), favoris: new Map(aimes.map((e) => [e.lignee, e.rang])), volume: {}, recent: {}, etire: {}, dernierExercice: new Map(), seances: 0, choisi: niveau, niveau,
   };
   let precedent: number | null = null;
   const ressentis: number[] = []; // ceux donnés à ce niveau
+  const ordre = [...d.historique].sort((a, b) => a.jour.localeCompare(b.jour) || a.debut - b.debut);
 
-  for (const s of d.historique) {
+  for (const s of ordre) {
     const j = jourNumero(s.jour);
     if (!Number.isFinite(j) || j > jour) continue; // horloge changée, donnée abîmée
     const faits = regrouper(s);
@@ -180,17 +182,17 @@ export function lire(d: Demande): Bilan {
 
 function progresser(b: Bilan, f: Fait, vu: { j: number; age: number; auNiveau: boolean; ressenti: number; cherche: boolean }) {
   const { e } = f;
+  if (f.fait < P.faitPartiel) {
+    if (f.compte && vu.age < 30) b.sauts.set(e.lignee, (b.sauts.get(e.lignee) ?? 0) + 1);
+    return;
+  }
   const joue = degreDe(e.rang, borner(f.palier, 1, PALIERS));
   let x = b.lignees.get(e.lignee);
   if (!x) {
-    // Fait pour la première fois à un autre niveau, ou dans une version allégée : cela ne dit pas où commencer à celui-ci.
+    // Fait pour la première fois à un autre niveau, ou en version allégée : cela ne dit pas où commencer à celui-ci.
     const degre = vu.auNiveau && !f.allege ? joue : degreInitial(e.lignee, b.niveau);
-    x = { degre, sommet: degre, reussites: 0, echecs: 0, dernier: vu.j, sauts: 0 };
+    x = { degre, sommet: degre, reussites: 0, echecs: 0, dernier: vu.j };
     b.lignees.set(e.lignee, x);
-  }
-  if (f.fait < P.faitPartiel) {
-    if (f.compte && vu.age < 30) x.sauts++;
-    return;
   }
   x.dernier = vu.j;
   if (f.allege) return;

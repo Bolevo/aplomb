@@ -39,7 +39,10 @@ describe('saved data', () => {
   it('the history leaves out what is damaged, and joins two devices without doubles', () => {
     const a = faite('2026-01-02');
     const b = faite('2026-01-01');
-    expect(lireHistorique([a, null, { id: 3 }, { ...b, etapes: 'x' }, b]).map((s) => s.jour)).toEqual(['2026-01-01', '2026-01-02']);
+    expect(lireHistorique([a, null, { id: 3 }, { ...b, etapes: 'x' }, { ...b, id: 'bad-date', jour: '2026-02-31' }, { ...b, id: 'bad-month', jour: '2026-12-99' }, { ...b, id: 'neg', duree: -10 }, b]).map((s) => s.jour)).toEqual(['2026-01-01', '2026-01-02']);
+    const nettoye = lireHistorique([{ ...a, ressenti: 'haut' as never, etapes: [{ ex: 'planche', fait: 2, duree: 30 }, { ex: 'squat', fait: 1, duree: NaN }] }])[0]!;
+    expect(nettoye.ressenti).toBeUndefined();
+    expect(nettoye.etapes).toEqual([{ ex: 'planche', fait: 1, duree: 30 }]);
     expect(fusionner([a], [a, b])).toHaveLength(2);
   });
   it('two sessions made from the same one are two sessions', () => {

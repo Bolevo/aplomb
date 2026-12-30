@@ -172,7 +172,7 @@ centroid varying vec3 vR,vN,vV;centroid varying vec4 vT;centroid varying float v
 ${TON}${EN_TETE}${PEINTURE}${OEIL}
 void main(){
   grain=max(length(fwidth(vR))*.6,1e-5);maille=max(fwidth(vT.w)*24.,1e-4);rang=max(fwidth(vT.z)*.75,1e-4);
-  vec3 n=normalize(vN);float l=jour(n)*vO,view=max(0.,dot(n,normalize(vV)));vec3 c;
+  vec3 n=normalize(vN);float l=jour(n)*vO,view=clamp(dot(n,normalize(vV)),0.,1.);vec3 c;
   if(vT.x>.95)c=oeil(vR,l);
   else{
     vec3 a,b;teinture(vR,vT,vF,a,b);c=ton(a,b,l);

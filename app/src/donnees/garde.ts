@@ -1,6 +1,8 @@
 /** The name of what the app keeps on the device: it bears the address the app is served at. All the pages of a site share one
  *  store, and two versions of the app on the same site (a copy to try things in) must not touch what is the other's. */
-const ICI = typeof document === 'undefined' ? '/' : new URL('.', document.baseURI).pathname;
+const POUR = typeof location === 'undefined' ? null : new URLSearchParams(location.search).get('pour');
+const PROFIL = POUR && /^[a-zA-Z0-9_-]{1,24}$/.test(POUR) ? `?pour=${POUR}` : '';
+const ICI = (typeof document === 'undefined' ? '/' : new URL('.', document.baseURI).pathname) + PROFIL;
 export const chez = (nom: string) => `${ICI}#${nom}`;
 
 // One value kept on the device under its own name. The device can refuse (private window, no room left):

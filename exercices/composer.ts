@@ -170,7 +170,7 @@ function fraicheur(c: Contexte, e: Exercice): number {
 }
 
 function gout(c: Contexte, e: Exercice): number {
-  const sauts = c.bilan.lignees.get(e.lignee)?.sauts ?? 0;
+  const sauts = c.bilan.sauts.get(e.lignee) ?? 0;
   return (c.d.favoris.includes(e.id) ? 1.2 : 0) - Math.min(1.5, sauts * 0.4);
 }
 
@@ -359,8 +359,10 @@ function choisirCorps(c: Contexte, budget: number, dedans: Groupe[], max = 99): 
       for (const p of ps) {
         const v = servir(p, choisis, (e) => garder(e) && !tropNeuf(c, e, choisis), note);
         if (!v) continue;
-        // Ni l'un ni l'autre n'est là pour durer : la dose du deuxième palier au plus.
-        const g = { ...groupe(c, { ...v, palier: Math.min(2, v.palier) }, 'corps'), ...plus };
+        // Ni l'un ni l'autre n'est là pour durer (dose du deuxième palier au plus), mais le thème du jour ou un repère peut franchir le troisième.
+        const voulu = cyclesPrevus(c, v.e, Math.min(2, v.palier), 'corps');
+        const palier = !plus.final && (c.zone === 'jambes' || c.reperes.has(v.e.lignee)) && v.e.rang < limite(c.bilan, v.e.lignee) ? v.palier : Math.min(2, v.palier);
+        const g = { ...groupe(c, { ...v, palier }, 'corps'), cycles: Math.max(1, Math.round(voulu)), voulu, ...plus };
         ajouter(g);
         return g;
       }
@@ -848,16 +850,16 @@ export function composer(d: Demande): Seance {
   const minutes = borner(d.minutes, REGLAGES.duree.min, REGLAGES.duree.max);
   const c = contexte({ ...d, minutes }, accent, recette, theme, bilan, graine);
   const gs = ajusterAuTemps(c, assembler(c));
-  return { id: `${d.jour}-${graine.toString(36)}`, titre: PAR_THEME.get(theme)!.nom, accent: accent.id, recette, theme, niveau: niveauDe(d.niveau), minutes: d.minutes, ...(d.tapis === false ? { tapis: false } : {}), etapes: etapes(gs) };
+  return { id: `${d.jour}-${graine.toString(36)}`, titre: PAR_THEME.get(theme)!.nom, accent: accent.id, recette, theme, niveau: niveauDe(d.niveau), minutes, ...(d.tapis === false ? { tapis: false } : {}), etapes: etapes(gs) };
 }
 
 /** Une séance d'un seul exercice, pour voir et essayer un geste : consigne entière, dose du premier palier.
  *  `avec` : les accessoires voulus parmi ceux de sa fiche ; l'indispensable y est toujours. Ne se range pas dans l'historique. */
 export function seul(ex: string, avec: string[] = []): Seance {
-  const e = PAR_ID.get(ex)!;
+  const e = PAR_ID.get(ex) ?? TOUS[0]!;
   const g: Groupe = { e, bloc: 'corps', palier: 1, cycles: e.doses[0], avec: [...e.materiel, ...e.option.filter((m) => avec.includes(m) && !e.materiel.includes(m))] };
   const xs = etapesDe(g, null);
-  return { id: `seul-${ex}`, titre: e.nom, accent: ACCENTS[0]!.id, minutes: Math.ceil(dureeTotale(xs) / 60), etapes: xs };
+  return { id: `seul-${e.id}`, titre: e.nom, accent: ACCENTS[0]!.id, minutes: Math.ceil(dureeTotale(xs) / 60), etapes: xs };
 }
 
 // ───────────── Modifier une séance en cours
@@ -887,10 +889,11 @@ function regrouper(s: Seance, figees: number, d: Demande): Groupe[] {
 const recetteDe = (s: Seance) => (RECETTES[s.recette ?? ''] ? s.recette! : accentDe(s.accent).recette);
 
 export function ajuster(s: Seance, minutes: number, depuis: number, d: Demande): Seance {
-  const c = contexte({ ...d, minutes }, accentDe(s.accent), recetteDe(s), s.theme, lire(d), empreinte(`${s.id}|${minutes}|${depuis}`));
+  const m = borner(minutes, REGLAGES.duree.min, REGLAGES.duree.max);
+  const c = contexte({ ...d, minutes: m, ...(s.tapis === false ? { tapis: false } : {}) }, accentDe(s.accent), recetteDe(s), s.theme, lire(d), empreinte(`${s.id}|${m}|${depuis}`));
   let gs = regrouper(s, depuis, d);
   const { cible } = c;
-  c.accessoire = gs.flatMap((g) => g.avec).find((m) => !deConfort(m)) ?? c.accessoire;
+  c.accessoire = gs.flatMap((g) => g.avec).find((x) => !deConfort(x)) ?? c.accessoire;
   // Le souffle de la fin garde sa part de la séance.
   gs = gs.map((g) => (!g.fige && g.bloc === 'retour' && g.e.mouvement === 'respiration' ? souffler(c, { ...g, cycles: Math.min(g.cycles, g.e.doses[2]) }) : g));
   // Plus court : on retire d'abord les reprises, puis ce qui est le moins central.
@@ -920,7 +923,7 @@ export function ajuster(s: Seance, minutes: number, depuis: number, d: Demande):
     const fin = gs.findIndex((g) => !g.fige && g.e.mouvement === 'respiration' && g.bloc === 'retour');
     if (fin >= 0) gs.push(...gs.splice(fin, 1));
   }
-  return { ...s, minutes, etapes: etapes(ajusterAuTemps(c, gs)) };
+  return { ...s, minutes: m, etapes: etapes(ajusterAuTemps(c, gs)) };
 }
 
 function substituer(s: Seance, index: number, d: Demande, choisir: (c: Contexte, g: Groupe, gs: Groupe[]) => Groupe | null): Seance {
@@ -929,22 +932,23 @@ function substituer(s: Seance, index: number, d: Demande, choisir: (c: Contexte,
   const rang = gs.findIndex((g) => (vu += g.fige?.length ?? cotes(g)) > index);
   const vise = gs[rang];
   if (!vise) return s;
-  const c = contexte(d, accentDe(s.accent), recetteDe(s), s.theme, lire(d), empreinte(`${s.id}|${index}|${vise.e.id}`));
+  const c = contexte({ ...d, ...(s.tapis === false ? { tapis: false } : {}) }, accentDe(s.accent), recetteDe(s), s.theme, lire(d), empreinte(`${s.id}|${index}|${vise.e.id}`));
   c.accessoire = gs.flatMap((g) => g.avec).find((m) => !deConfort(m)) ?? null;
   const autre = choisir(c, vise, gs);
   if (!autre) return s;
-  // Même durée que l'ancien, à une répétition près. Seules les étapes touchées changent.
-  const jumeaux = gs.map((g, i) => (i === rang || (i > rang && g.e.id === vise.e.id) ? { ...autre, fort: g.fort } : null));
+  // Même durée que l'ancien, à une répétition près. Seules les étapes touchées changent ; un temps fort ne survit que s'il reste enchaînable.
+  const brut = gs.map((g, i) => (i === rang || (i > rang && g.e.id === vise.e.id) ? { ...autre, fort: !!(g.fort && enchainables(vise.e, autre.e)) } : g));
+  const final = garderTempsFort(brut);
   const out: Etape[] = [];
   let k = 0;
   gs.forEach((g, i) => {
     const n = g.fige?.length ?? cotes(g);
-    const avant = i > 0 ? (jumeaux[i - 1] ?? gs[i - 1]!) : null;
-    const neuf = jumeaux[i];
-    if (neuf) out.push(...etapesDe(neuf, avant));
+    const avant = i > 0 ? final[i - 1]! : null;
+    const neuf = final[i]!;
+    if (neuf !== g) out.push(...etapesDe(neuf.fige ? { ...neuf, fige: undefined } : neuf, avant));
     else {
       const es = s.etapes.slice(k, k + n);
-      if (jumeaux[i - 1]) es[0] = { ...es[0]!, prep: placement(g, avant) };
+      if (i > 0 && final[i - 1] !== gs[i - 1]) es[0] = { ...es[0]!, prep: placement(g, avant) };
       out.push(...es);
     }
     k += n;
@@ -992,7 +996,7 @@ export function remplacer(s: Seance, index: number, d: Demande): Seance {
 export function varier(s: Seance, index: number, sens: -1 | 1, d: Demande): Seance {
   return substituer(s, index, d, (c, vise) => {
     const choisi = <G extends Groupe | null>(g: G) => g && { ...g, choisi: true };
-    const exos = LIGNEES.get(vise.e.lignee)!.filter((e) => possible(c, e));
+    const exos = LIGNEES.get(vise.e.lignee)!.filter((e) => possible(c, e) && !c.recette.jamais?.includes(e.lignee) && (vise.bloc !== 'eveil' || !vif(e) || vif(vise.e)));
     const autre = sens > 0 ? exos.find((e) => e.rang > vise.e.rang) : exos.filter((e) => e.rang < vise.e.rang).at(-1);
     if (autre) return choisi(memeDuree(groupe(c, { e: autre, palier: sens > 0 ? 1 : 2 }, vise.bloc), effort(vise)));
     // Même geste, autre dose : celle du palier voisin ou, au bout de la lignée, un tiers en moins ou en

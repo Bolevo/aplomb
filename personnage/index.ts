@@ -52,8 +52,20 @@ const SOUFFLE: [number, number, number][] = ([['spine01', 0.022, 0.03], ['spine0
 /** `seule`: without the plant nor the dog, for a picture where nothing but the movement is to be read. */
 export async function creerScene(canvas: HTMLCanvasElement, seule = false): Promise<Scene> {
   const chiot = seule ? null : creerChoirzy().catch((e) => { console.warn('choirzy', e); return null; }); // the room does without him if he cannot come
-  const corps = lireCorps(await (await fetch(adresse)).arrayBuffer()), choirzy = await chiot;
-  const gl = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'low-power' });
+  const res = await fetch(adresse);
+  if (!res.ok) throw new Error(String(res.status));
+  const corps = lireCorps(await res.arrayBuffer()), choirzy = await chiot;
+  let gl: THREE.WebGLRenderer;
+  try {
+    gl = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'low-power' });
+  } catch {
+    gl = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'low-power' });
+  }
+  let perdu = false, libere = false;
+  const surPerte = (e: Event) => { e.preventDefault(); perdu = true; };
+  const surRetour = () => { perdu = false; drawn = ''; dimensionner(); };
+  canvas.addEventListener('webglcontextlost', surPerte);
+  canvas.addEventListener('webglcontextrestored', surRetour);
   const scene = new THREE.Scene(), stage = new THREE.Group(), cam = new THREE.PerspectiveCamera(FOV, 1, 0.5, 60);
   const decor = creerDecor(), objets = creerAccessoires();
   stage.add(decor.tapis, objets.groupe); scene.add(decor.salle, stage);
@@ -61,7 +73,7 @@ export async function creerScene(canvas: HTMLCanvasElement, seule = false): Prom
   const ombre = creerOmbreAuSol(), soleil = new THREE.Vector3(); auSol.uOmbre.value = ombre.texture;
 
   // body
-  const { corps: body, geo, bones, placer } = habit(corps);
+  const { corps: body, geo, bones, sk, placer } = habit(corps);
   stage.add(body);
 
   // movements, compiled the first time they are needed
@@ -152,8 +164,17 @@ export async function creerScene(canvas: HTMLCanvasElement, seule = false): Prom
     return { mid, w, top: clamp(top, 1.55, 3.6), plante: { x: plante, z: MUR + 0.35 }, chien: { x: chien, z: MUR + 0.5 } };
   };
   const poser = (v: Vue) => {
-    const tour = v.tour + drag.x, oeil = clamp(v.oeil + drag.y, 2, 42), dist = v.h / 2 / TAN; // higher, the room is only a floor
+    const tour = v.tour + drag.x, dist = v.h / 2 / TAN;
+    let oeil = clamp(v.oeil + drag.y, 2, 42); // higher, the room is only a floor
+    // keep the camera above the floor even when a tall bottom panel shifts v.y negative
+    const amp = Math.hypot(v.y, dist);
+    if (amp > 0.04 && v.y * Math.cos(oeil * D2R) + dist * Math.sin(oeil * D2R) < 0.04) {
+      const minOeil = (Math.asin(clamp(0.04 / amp, -1, 1)) - Math.atan2(v.y, dist)) / D2R;
+      oeil = clamp(Math.max(oeil, minOeil), 2, 42);
+    }
     drag.y = oeil - v.oeil; // a finger that goes on past the limit is felt at once when it comes back
+    const far = Math.max(60, dist + 15);
+    if (far !== cam.far) { cam.far = far; cam.updateProjectionMatrix(); }
     stage.rotation.y = -tour * D2R; auSol.uTourne.value.set(Math.cos(-tour * D2R), Math.sin(-tour * D2R));
     cam.rotation.set(-oeil * D2R, 0, 0);
     const ce = Math.cos(oeil * D2R), se = Math.sin(oeil * D2R);
@@ -221,18 +242,34 @@ export async function creerScene(canvas: HTMLCanvasElement, seule = false): Prom
 
   /** The grain of the image: two pixels for one of the page at most, and never more than a large screen needs. */
   const dimensionner = () => {
-    const { l, h } = size, px = Math.min(globalThis.devicePixelRatio || 1, 2, Math.sqrt(PIXELS / (l * h))) * fine, now = `${l} ${h} ${px}`;
+    const { l, h } = size;
+    if (!(l > 0 && h > 0)) return;
+    const px = Math.min(globalThis.devicePixelRatio || 1, 2, Math.sqrt(PIXELS / (l * h))) * fine, now = `${l} ${h} ${px}`;
     if (now !== drawn) { drawn = now; gl.setPixelRatio(px); gl.setSize(l, h, false); cam.aspect = l / h; cam.updateProjectionMatrix(); }
   };
+  let dprVu = globalThis.devicePixelRatio || 1;
   const vivre = (t: number, d: number) => choirzy?.vivre(t, d, cam.position);
   const s: Scene = {
     connait: (ex) => ex in MOUVEMENTS,
     exercices: () => Object.keys(MOUVEMENTS),
     phases: (ex) => lire({ ex }).phases.length,
-    precharger: async (ids) => { for (const ex of ids) lire({ ex }); },
+    async precharger(ids) {
+      const fiches = ids.map((ex) => lire({ ex }));
+      // warm silhouette clouds off the current frame so transitions stall less
+      for (const c of fiches) {
+        if (libere) return;
+        if (!c.nuage) {
+          nuage(c);
+          await new Promise((r) => setTimeout(r, 0));
+        }
+      }
+    },
     cadrer(l, h, m) {
-      const same = size.l === l && size.h === h, was = size.m;
+      if (!(l > 0 && h > 0)) return;
+      const dpr = globalThis.devicePixelRatio || 1;
+      const same = size.l === l && size.h === h && dpr === dprVu, was = size.m;
       if (same && was.haut === m.haut && was.droite === m.droite && was.bas === m.bas && was.gauche === m.gauche) return;
+      dprVu = dpr;
       size = { l, h, m: { ...m } }; dimensionner();
       for (const c of cache.values()) c.vue = undefined;
       for (const c of chemins.values()) c.vues = undefined;
@@ -253,8 +290,21 @@ export async function creerScene(canvas: HTMLCanvasElement, seule = false): Prom
     dureePlacement: (a, b) => passage(a, b).s,
     tourner(dx, dy) { drag.x -= dx * 0.35; drag.y += dy * 0.2; },
     decor(d) { if (d.feuilles !== undefined) decor.feuilles(d.feuilles); if (d.heure !== undefined) decor.heure(d.heure); },
-    rendre() { poserOmbres(E, objets.ombres); ombre.dessiner(gl, soleil.copy(LUMIERE).applyAxisAngle(up, -stage.rotation.y)); gl.render(scene, cam); },
-    liberer() { choirzy?.liberer(); ombre.liberer(); gl.dispose(); geo.dispose(); },
+    rendre() { if (perdu || libere) return; poserOmbres(E, objets.ombres); ombre.dessiner(gl, soleil.copy(LUMIERE).applyAxisAngle(up, -stage.rotation.y)); gl.render(scene, cam); },
+    liberer() {
+      libere = true;
+      canvas.removeEventListener('webglcontextlost', surPerte);
+      canvas.removeEventListener('webglcontextrestored', surRetour);
+      if (auSol.uOmbre.value === ombre.texture) auSol.uOmbre.value = null;
+      choirzy?.liberer();
+      decor.liberer();
+      objets.liberer();
+      ombre.liberer();
+      sk.dispose();
+      (body.material as THREE.Material).dispose();
+      geo.dispose();
+      gl.dispose();
+    },
   };
   return s;
 }

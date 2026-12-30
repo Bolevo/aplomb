@@ -164,8 +164,9 @@ export function rendreSeance() {
   effacee.value = null;
 }
 /** A file of this app: its settings take the place of these, its sessions join them. */
-export function importer(l: SeanceFaite[], r?: Reglages) {
+export async function importer(l: SeanceFaite[], r?: Reglages): Promise<boolean> {
   const connues = new Set(historique.value.map((s) => s.id));
-  void garder(l.filter((s) => !connues.has(s.id)));
+  const ok = await garder(l.filter((s) => !connues.has(s.id)));
   if (r) regler(r);
+  return ok;
 }

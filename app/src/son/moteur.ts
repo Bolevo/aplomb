@@ -169,6 +169,8 @@ export class Moteur {
     this.ancre = { ctx: c0 + elan, t };
     this.elanVoulu = elan;
     clearInterval(this.essaiMusique);
+    this.essai?.stop();
+    this.essai = null;
     this.porte = ctx.createGain();
     this.porte.connect(this.bus.voix);
     // what is over at t is not heard again; a sentence cut by the pause goes on where it was

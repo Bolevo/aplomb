@@ -60,6 +60,7 @@ class Platine {
   ) {
     this.el.preload = 'auto';
     this.el.preservesPitch = false;
+    (this.el as HTMLAudioElement & { webkitPreservesPitch?: boolean }).webkitPreservesPitch = false;
     this.gain = ctx.createGain();
     this.gain.gain.value = 0;
     ctx.createMediaElementSource(this.el).connect(this.gain).connect(out);
@@ -111,16 +112,21 @@ export class Musique {
   amorcer() {
     if (this.amorcee) return;
     this.amorcee = true;
-    if (!('standalone' in navigator)) return;
+    const apple = 'standalone' in navigator || /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (!apple) return;
     const url = URL.createObjectURL(silentWav(1));
-    for (let i = 0; i < 6; i++) {
+    const essais: Promise<unknown>[] = [];
+    for (let i = 0; i < 8; i++) {
       const p = this.ajouter();
       p.el.src = url;
-      void p.el.play().then(
-        () => p.s || p.el.pause(),
-        () => {},
+      essais.push(
+        p.el.play().then(
+          () => p.s || p.el.pause(),
+          () => {},
+        ),
       );
     }
+    void Promise.allSettled(essais).then(() => URL.revokeObjectURL(url));
   }
 
   private ajouter() {

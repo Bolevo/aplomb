@@ -86,7 +86,7 @@ export function contourner(E: Etat, f2: number[], trou: Cote[] = [], charge: Cha
       }
       if (!touche) break;
       const R = E.p[ix('upperarm01' + s)], p = perp(sub(coude, R), unit(sub(main, R)));
-      if (!Number.isFinite(p[0])) break;
+      if (len(p) <= 1e-6) break;
       replier(E, 'bras', c, main, p, f);
     }
   }
@@ -105,7 +105,7 @@ function devier(E: Etat, d: Detour, f: number[]): void {
   (['G', 'D'] as Cote[]).forEach((c, n) => {
     const v = (i: number): V3 => rot(E.q[0], [d[i], d[i + 1], d[i + 2]]), dc = v(6 * n), dm = v(6 * n + 3); if (len(dc) + len(dm) < 1e-5) return;
     const R = E.p[ix('upperarm01' + (n ? '.R' : '.L'))], main = add(E.p[COUDES[2 * n + 1]], dm), p = perp(sub(add(E.p[COUDES[2 * n]], dc), R), unit(sub(main, R)));
-    if (Number.isFinite(p[0])) replier(E, 'bras', c, main, p, f[n]);
+    if (len(p) > 1e-6) replier(E, 'bras', c, main, p, f[n]);
   });
 }
 /** The leg that kneels all along the way, if there is one on this side: where its hip, its knee and its foot are, and where its knee should be. */
@@ -122,7 +122,7 @@ function poser(P: PoseN, E: Etat, hausse = 0): void {
   if (Math.abs(monte) > 5e-4) { resoudre(P, E, hausse + monte); L = agenouille(P, E); }
   /** From `a`, over a length `l`, towards `b`, at the height of `b` when there is room for it. */
   const vers = (a: V3, b: V3, l: number): V3 => { const d = sub(b, a), p = plat(d), n = len(p), k = smooth(0.02, 0.12, n), y = clamp(d[1], -l, l), r = Math.sqrt(l * l - y * y); return add(a, mul(unit(add(mul(unit(d), 1 - k), mul([(p[0] / (n || 1)) * r, y, (p[2] / (n || 1)) * r], k / l))), l)); };
-  for (const { c, g, h, f } of L) { const k = vers(h, g, cuisse), to = vers(k, f, tibia), u = unit(sub(to, h)), p = perp(sub(k, h), u); if (Number.isFinite(p[0])) replier(E, 'jambe', c, to, p, 0); }
+  for (const { c, g, h, f } of L) { const k = vers(h, g, cuisse), to = vers(k, f, tibia), u = unit(sub(to, h)), p = perp(sub(k, h), u); if (len(p) > 1e-6) replier(E, 'jambe', c, to, p, 0); }
 }
 /** What the arms need on top of `d` not to go through the body. */
 export function detour(P: PoseN, d: Detour, route: number, E: Etat, trou: Cote[] = [], charge: Charge = VIDE): Detour {

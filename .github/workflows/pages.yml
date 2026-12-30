@@ -12,12 +12,12 @@ permissions:
   contents: read
 concurrency:
   group: pages-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 jobs:
   # the pictures of Nanou for the encyclopedia, in the poses of today
   nanou:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -32,11 +32,12 @@ jobs:
           name: nanou
           path: app/public/nanou
           retention-days: 1
-  # (built without the pictures if they failed: the app never waits for them, and the encyclopedia keeps its text)
+  # (requires nanou to succeed before deploy, so production never drops encyclopedia images)
   build:
     needs: nanou
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -56,6 +57,7 @@ jobs:
           path: dist
   essais:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -112,10 +114,10 @@ jobs:
           path: test-results
           retention-days: 5
   deploy:
-    # (said in full: by default a job is skipped when one it does not even name has failed, here `nanou`)
-    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.build.result == 'success' && needs.essais.result == 'success' && needs.modeles.result == 'success' && needs.navigateur.result == 'success' }}
-    needs: [build, essais, modeles, navigateur]
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.nanou.result == 'success' && needs.build.result == 'success' && needs.essais.result == 'success' && needs.modeles.result == 'success' && needs.navigateur.result == 'success' }}
+    needs: [nanou, build, essais, modeles, navigateur]
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       pages: write
       id-token: write

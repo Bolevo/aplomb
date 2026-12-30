@@ -26,7 +26,7 @@ export default defineConfig({
   // MOTEUR=webkit: the engine of Safari and of every browser on an iPhone. Apart, because it has to be
   // installed first (npx playwright install --with-deps webkit).
   projects: process.env.MOTEUR === 'webkit' ? [
-    { name: 'safari', testMatch: /profil|seance|donnees|ecran|encyclopedie|stable/, use: { ...devices['iPhone 13'], deviceScaleFactor: 1 } },
+    { name: 'safari', testMatch: /profil|seance|donnees|ecran|encyclopedie|stable|adresses|exercices|son|version/, use: { ...devices['iPhone 13'], deviceScaleFactor: 1 } },
   ] : [
     { name: 'telephone', testIgnore: /ecran|image|horsligne/, use: { ...devices['Pixel 7'], deviceScaleFactor: 1, ...courant } },
     { name: 'ecran', testMatch: /ecran/, use: { viewport: { width: 1440, height: 900 }, ...courant } },

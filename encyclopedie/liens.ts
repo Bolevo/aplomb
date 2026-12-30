@@ -31,14 +31,17 @@ for (let i = 0; i < l.length; i += 8) {
     console.log(`${k} : ${mal}\n  ${s.url}`);
   }));
 }
-const revues = l.map(([, s]) => /pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/.exec(s.url)?.[1]?.concat('[uid]') ?? /PMC\d+/.exec(s.url)?.[0]).filter((x) => !!x);
+const revues = l.map(([, s]) => /pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/.exec(s.url)?.[1]?.concat('[uid]') ?? /PMC\d+/.exec(s.url)?.[0]?.concat('[pmc]')).filter((x) => !!x);
 const chercher = async (filtre = '') => {
   const body = new URLSearchParams({ db: 'pubmed', retmode: 'json', retmax: '500', term: `(${revues.join(' OR ')})${filtre}` });
   const r = await fetch('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi', { method: 'POST', body, signal: AbortSignal.timeout(30_000) });
   return ((await r.json()) as { esearchresult: { idlist: string[] } }).esearchresult.idlist;
 };
 const connues = await chercher(), retirees = await chercher(' AND retracted publication[pt]');
-if (connues.length < revues.length) console.log(`PubMed ne retrouve que ${connues.length} études sur ${revues.length}.`);
+if (connues.length < revues.length) {
+  console.log(`PubMed ne retrouve que ${connues.length} études sur ${revues.length}.`);
+  perdus += revues.length - connues.length;
+}
 for (const id of retirees) console.log(`étude retirée par sa revue : https://pubmed.ncbi.nlm.nih.gov/${id}/`);
 perdus += retirees.length;
 console.log(`${l.length} liens et ${revues.length} études, ${perdus} à corriger.`);

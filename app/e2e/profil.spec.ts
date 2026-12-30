@@ -45,6 +45,20 @@ test.describe('the first time', () => {
     await page.locator('.soleil').click();
     await expect(page.locator('.app.joue')).toBeVisible();
   });
+  test('after an exercise shown by a link and pulled away, the question is in its place', async ({ page }) => {
+    await page.goto('./#exercice=planche');
+    await page.reload();
+    await expect(page.getByRole('dialog', { name: 'Les exercices' })).toBeVisible();
+    await page.waitForTimeout(600);
+    const b = (await page.locator('.tapis .poignee').boundingBox())!;
+    await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2);
+    await page.mouse.down();
+    await page.mouse.move(b.x + b.width / 2, b.y + 250, { steps: 5 });
+    await page.mouse.up();
+    const profil = page.getByRole('dialog', { name: 'Votre profil' });
+    const bas = async () => Math.round(((await profil.boundingBox()) ?? { y: 0, height: 0 }).y + ((await profil.boundingBox()) ?? { height: 0 }).height) - page.viewportSize()!.height;
+    await expect.poll(bas).toBeLessThanOrEqual(0);
+  });
   test('with a remote, Enter is enough', async ({ page }) => {
     await expect(page.getByRole('dialog', { name: 'Votre profil' })).toBeVisible();
     await page.keyboard.press('Enter');

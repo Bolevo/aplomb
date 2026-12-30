@@ -3323,7 +3323,7 @@
     "muscles": {"principaux": ["lombaires", "haut-dos"], "secondaires": ["fessiers", "deltoides"]},
     "etire": [],
     "mouvement": "extension",
-    "sollicite": []
+    "sollicite": ["lombaires"]
   },
   {
     "id": "superman",
@@ -3444,7 +3444,7 @@
     "muscles": {"principaux": ["haut-dos", "deltoides"], "secondaires": ["lombaires", "coiffe", "dorsaux"]},
     "etire": [],
     "mouvement": "tirer",
-    "sollicite": ["epaules"]
+    "sollicite": ["epaules", "lombaires"]
   },
   {
     "id": "tirage-ventre",
@@ -5007,7 +5007,7 @@
     "muscles": {"principaux": ["quadriceps", "deltoides"], "secondaires": ["grand-droit", "fessiers", "pectoraux", "transverse", "psoas"]},
     "etire": [],
     "mouvement": "corps-entier",
-    "sollicite": ["poignets"]
+    "sollicite": ["poignets", "genoux"]
   },
   {
     "id": "burpee-pompe",
@@ -5052,7 +5052,7 @@
     "muscles": {"principaux": ["pectoraux", "quadriceps"], "secondaires": ["triceps", "deltoides", "grand-droit", "fessiers", "psoas"]},
     "etire": [],
     "mouvement": "corps-entier",
-    "sollicite": ["poignets", "epaules"]
+    "sollicite": ["poignets", "epaules", "genoux"]
   },
   {
     "id": "burpee",
@@ -5098,7 +5098,7 @@
     "muscles": {"principaux": ["pectoraux", "quadriceps"], "secondaires": ["triceps", "deltoides", "grand-droit", "fessiers", "mollets", "psoas"]},
     "etire": [],
     "mouvement": "corps-entier",
-    "sollicite": ["poignets", "epaules", "impact"]
+    "sollicite": ["poignets", "epaules", "impact", "genoux"]
   },
   {
     "id": "patineur-saute",
@@ -5938,8 +5938,8 @@
     "style": "renfo",
     "famille": "haut",
     "groupe": "bras",
-    "lignee": "biceps",
-    "rang": 2,
+    "lignee": "biceps-elastique",
+    "rang": 1,
     "niveau": 2,
     "effort": 3,
     "position": "debout",

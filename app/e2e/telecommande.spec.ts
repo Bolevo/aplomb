@@ -77,3 +77,19 @@ test('everything can be reached with a remote', async ({ page }) => {
   await page.keyboard.press('Enter');
   await expect(page.locator('.app.repos')).toBeVisible();
 });
+
+test('the arrows go past a list, and never change what it says', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Les exercices' }).click();
+  await page.getByRole('button', { name: 'Jambes et fessiers', exact: true }).click();
+  const liste = page.locator('.p-exercices select').nth(1);
+  await page.waitForTimeout(600); // the panel is in its place
+  for (const k of ['ArrowDown', 'ArrowUp', 'ArrowLeft', 'ArrowRight']) {
+    await liste.focus();
+    await page.keyboard.press(k);
+    await expect(liste).toHaveValue('normal');
+  }
+  await liste.focus();
+  await page.keyboard.press('ArrowDown');
+  await expect(liste).not.toBeFocused();
+});

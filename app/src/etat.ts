@@ -3,7 +3,7 @@
 import { batch, computed, effect, signal } from '@preact/signals';
 import { actuelle, demande, garder, historique, inconnus, jour, modifierSeance, ouvrirChoix, pourLaVoix, preparee, reglages, relireChoix, retoucher } from './choix';
 import type { Bloc, Etape, Ressenti, Seance, SeanceFaite } from './contrat';
-import { chargerEnCours, CLE_EN_COURS, garderEnCours, type EnCours } from './donnees/enCours';
+import { chargerEnCours, CLE_EN_COURS, enCoursChange, garderEnCours, type EnCours } from './donnees/enCours';
 import { effacerTout } from './donnees/garde';
 import { oublierTout } from './donnees/historique';
 import { ecartJours, jourDe } from './donnees/jour';
@@ -137,6 +137,8 @@ const lectureActuelle = () => {
 
 /** What is said and heard in the session shown. */
 export const evenementsActuels = () => (frise.value ? lectureActuelle().evenements : []);
+/** The files it takes, in the order they are heard; the music apart. */
+export const sonsActuels = () => evenementsActuels().flatMap((e) => lectureActuelle().adresse(e) ?? []);
 
 // ------------------------------------------------------------------ changes to the session
 /** A change to the session shown, under way or not. */
@@ -268,14 +270,15 @@ export async function lancer(s = seance.value) {
     enLecture.value = true;
   });
   const l = lectureActuelle();
-  quittee = t;
-  const r = repriseA(frise.value!, l.evenements, t);
+  const de = (quittee = t);
+  const r = repriseA(frise.value!, l.evenements, de);
   elanPrevu = r.elan;
   m.placer(r.t);
   await m.preparer(l, r.t, r.elan);
   if (!enLecture.value || m.enLecture) return; // paused meanwhile
-  compteJusqua = quittee; // what is done again counts once
-  m.lire(lectureActuelle(), r.t, r.elan);
+  compteJusqua = t; // what is done again counts once
+  if (t === de) m.lire(lectureActuelle(), r.t, r.elan);
+  else m.lire(lectureActuelle(), t); // the person has gone elsewhere while the sounds were coming
   suivre();
   annoncer();
 }
@@ -316,7 +319,8 @@ export function aller(x: number) {
   if (enLecture.value && moteur?.enLecture) moteur.lire(lectureActuelle(), t);
   else {
     moteur?.placer(t);
-    essai.value = enSeance.value;
+    elanPrevu = 0;
+    essai.value = enSeance.value && !enLecture.value;
   }
   suivre();
   annoncer();
@@ -458,21 +462,34 @@ export const estDuJour = (p: { ambiance?: string }) => !p.ambiance || p.ambiance
 // ------------------------------------------------------------------ opening the app
 function reprendre(e: EnCours) {
   debut = e.debut;
+  vuA = e.vu;
   faits = e.faits.map((x) => (Number.isFinite(x) ? x : 0));
   enCours.value = e.seance;
   t = Math.max(0, Math.min(friseDe(e.seance).total - 1, e.t));
   retenir();
+  suivre();
 }
 /** A session that will not go on is filed as it was left. */
 function classer(e: EnCours) {
   garderEnCours(null);
   if (partFaite(e) >= 0.1) ranger(e, compteCommeFaite(e));
 }
-export async function ouvrir() {
-  await ouvrirChoix();
+/** Standing still, the app shows the session the device keeps, when there is one to go on with. */
+function retrouver() {
   const e = chargerEnCours();
   if (e && e.jour === jour.value && !estAuBout(e) && actuelle(e.seance)) reprendre(e);
-  else if (e) classer(e);
+  else {
+    if (e) classer(e);
+    if (enSeance.value) clore();
+  }
+}
+/** Another window has gone on with the session, or ended it: seen here too, and not undone. */
+function relire() {
+  if (!document.hidden && !enLecture.value && !seule.value && enCoursChange()) retrouver();
+}
+export async function ouvrir() {
+  await ouvrirChoix();
+  retrouver();
   pret.value = true;
   suivre();
   if (!enSeance.value && !reglages.value.profil) panneau.value = 'profil';
@@ -504,21 +521,24 @@ export async function ouvrir() {
       partir();
     } else {
       jourSuivant();
+      relire();
       void relireChoix();
     }
   };
   document.addEventListener('visibilitychange', cacher);
-  // another window has written something, other than where its session has come to
+  // another window has written something; where its session has come to changes no choice
   addEventListener('storage', (e) => {
+    relire();
     if (e.key !== CLE_EN_COURS || !e.newValue) void relireChoix();
   });
   addEventListener('pagehide', partir);
   setInterval(jourSuivant, 60_000);
 }
-/** The app left open from one day to the next: today's session, not yesterday's. */
+/** The app left open from one day to the next: today's session, not yesterday's. One only just paused goes on
+ *  first: it belongs to the evening it began. */
 function jourSuivant() {
   const j = jourDe(Date.now());
-  if (j === jour.value || enLecture.value) return;
+  if (j === jour.value || enLecture.value || (enSeance.value && Date.now() - vuA < 30 * 60_000)) return;
   const e = enSeance.value ? chargerEnCours() : null;
   jour.value = j;
   if (e) classer(e);

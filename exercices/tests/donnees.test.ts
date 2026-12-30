@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { CATEGORIES, EXERCICES, MATERIEL, ZONES } from '../index';
+import { ACCESSOIRES } from '../commun';
 import reglages from '../donnees/reglages.json';
 import liste from '../donnees/exercices.json';
 import attente from '../donnees/en-attente.json';
@@ -86,5 +87,11 @@ describe('fiches', () => {
     for (const [nom, rangs] of l) {
       expect(rangs.sort((a, b) => a - b), nom).toEqual(rangs.map((_, i) => i + 1));
     }
+  });
+
+  it('… que l’on parcourt avec un seul accessoire : qui n’a pas l’autre n’irait jamais au bout', () => {
+    const l = new Map<string, Set<string>>();
+    for (const e of tous) for (const m of e.materiel) if (ACCESSOIRES.includes(m)) l.set(e.lignee, (l.get(e.lignee) ?? new Set()).add(m));
+    expect([...l].filter(([, m]) => m.size > 1).map(([nom]) => nom)).toEqual([]);
   });
 });

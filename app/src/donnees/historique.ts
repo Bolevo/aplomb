@@ -4,7 +4,7 @@
 import { createStore, promisifyRequest } from 'idb-keyval';
 import type { SeanceFaite } from '../contrat';
 import { chez } from './garde';
-import { ecartJours } from './jour';
+import { ecartJours, estUnJour } from './jour';
 
 // One entry per session, added and removed one by one: two windows open at the same time do not undo
 // what the other one keeps, and nothing is ever written over the whole.
@@ -50,7 +50,7 @@ export function lireHistorique(brut: unknown): SeanceFaite[] {
   if (!Array.isArray(brut)) return [];
   const vus = new Set<string>();
   return brut
-    .filter((s): s is SeanceFaite => !!s && typeof s === 'object' && typeof s.id === 'string' && /^\d{4}-\d\d-\d\d$/.test(s.jour) && Number.isFinite(s.debut) && Number.isFinite(s.duree) && Array.isArray(s.etapes))
+    .filter((s): s is SeanceFaite => !!s && typeof s === 'object' && typeof s.id === 'string' && estUnJour(s.jour) && Number.isFinite(s.debut) && Number.isFinite(s.duree) && Array.isArray(s.etapes))
     .map((s) => ({ ...s, compte: s.compte !== false, accent: String(s.accent ?? ''), etapes: s.etapes.filter((e) => e && typeof e.ex === 'string' && Number.isFinite(e.fait)) }))
     .filter((s) => !vus.has(s.id) && vus.add(s.id))
     .sort((a, b) => a.debut - b.debut);

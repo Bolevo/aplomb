@@ -323,6 +323,25 @@ test('the media buttons (notification, headset) drive the session', async ({ pag
   await expect(page.locator('.titre h1')).not.toHaveText(nom!);
 });
 
+test('the next exercise asked for while the sounds are still coming is the one that begins', async ({ page }) => {
+  let laisser = () => {};
+  const attendre = new Promise<void>((ok) => (laisser = ok));
+  await page.route('**/*.mp3', (r) => attendre.then(() => r.continue()));
+  await soleil(page).click();
+  await joue(page);
+  const titre = page.locator('.titre h1');
+  const premier = await titre.textContent();
+  await page.keyboard.press('ArrowRight');
+  await page.keyboard.press('ArrowRight');
+  await expect(titre).not.toHaveText(premier!);
+  const choisi = await titre.textContent();
+  laisser();
+  const compte = async () => Number(await soleil(page).locator('b').textContent());
+  const avant = await compte();
+  await expect.poll(compte).toBeLessThan(avant);
+  await expect(titre).toHaveText(choisi!);
+});
+
 test('longer or shorter while paused', async ({ page }) => {
   await soleil(page).click();
   await joue(page);

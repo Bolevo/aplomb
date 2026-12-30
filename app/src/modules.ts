@@ -79,9 +79,10 @@ export const plages: Source[] = musiques.flatMap((p) => {
   return url ? [{ ...p, url }] : [];
 });
 export const notes = musiques.filter((p) => 'notes' in p);
-/** Every sound file, for the offline copy: what today's session cannot do without, then the rest. */
-export function tousLesSons(duJour: (p: Plage) => boolean): { aujourdhui: string[]; ensuite: string[] } {
+/** Every sound file, for the offline copy: today's session first, which can be done as soon as it is there, then
+ *  what it can be changed into, then the other musics. */
+export function tousLesSons(seance: string[], duJour: (p: Plage) => boolean): { aujourdhui: string[]; ensuite: string[] } {
   const paroles = Object.entries(fichiers).flatMap(([f, u]) => (f.includes('/musique/') ? [] : [u]));
-  const aujourdhui = [...new Set([...paroles, ...plages.filter(duJour).map((p) => p.url)])];
+  const aujourdhui = [...new Set([...seance, ...plages.filter(duJour).map((p) => p.url), ...paroles])];
   return { aujourdhui, ensuite: plages.map((p) => p.url).filter((u) => !aujourdhui.includes(u)) };
 }

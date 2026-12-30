@@ -4,7 +4,7 @@ import { useEffect } from 'preact/hooks';
 import '@fontsource-variable/gabarito';
 import './themes.css';
 import './styles.css';
-import { basculer, enLecture, enSeance, estDuJour, fermer, finie, lancer, lien, ouvrir, panneau, partie, pause, precedent, pret, suivant, veiller } from './etat';
+import { basculer, enLecture, enSeance, estDuJour, fermer, finie, lancer, lien, ouvrir, panneau, partie, pause, precedent, pret, sonsActuels, suivant, veiller } from './etat';
 import { garderSons } from './son/horsLigne';
 import { Accueil, Bande, Consigne, Pause, pleinEcran, Soleil } from './ui/Ecran';
 import { allerVers, estFleche } from './ui/fleches';
@@ -52,16 +52,18 @@ function suivreRetour() {
 function touches(e: KeyboardEvent) {
   const cible = e.target as HTMLElement;
   if (e.ctrlKey || e.altKey || e.metaKey) return;
-  // a slider takes left and right for itself; a list opens with Enter
-  if (cible.closest('input, select')) {
-    if (e.key === 'Enter' && cible instanceof HTMLSelectElement) {
-      cible.showPicker?.();
-      return e.preventDefault();
-    }
-    if (e.key !== 'Escape' && e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
-  }
   const bouton = !!cible.closest('button, a, summary');
   const k = e.key;
+  // a list opens with Enter; closed, the arrows go past it, and never change what it says
+  if (cible instanceof HTMLSelectElement) {
+    if (estFleche(k)) e.preventDefault();
+    else if (k === 'Enter' && 'showPicker' in cible) {
+      cible.showPicker();
+      return e.preventDefault();
+    } else if (k !== 'Escape') return;
+  }
+  // a slider takes left and right for itself
+  if (cible.closest('input') && k !== 'Escape' && k !== 'ArrowUp' && k !== 'ArrowDown') return;
   // while the session plays, left and right are the exercise before and the one after
   const passer = enLecture.value && !panneau.value && (k === 'ArrowLeft' || k === 'ArrowRight');
   if (estFleche(k) && !passer) {
@@ -88,7 +90,7 @@ function App() {
     void ouvrir();
     const offs = [suivreRetour(), veiller(), suivreVersion(auRepos)];
     addEventListener('keydown', touches);
-    garderSons(estDuJour);
+    garderSons(sonsActuels, estDuJour);
     return () => {
       offs.forEach((o) => o());
       removeEventListener('keydown', touches);

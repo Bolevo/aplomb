@@ -41,6 +41,8 @@ describe('saved data', () => {
     const b = faite('2026-01-01');
     expect(lireHistorique([a, null, { id: 3 }, { ...b, etapes: 'x' }, b]).map((s) => s.jour)).toEqual(['2026-01-01', '2026-01-02']);
     expect(fusionner([a], [a, b])).toHaveLength(2);
+    for (const jour of ['2026-12-99', '2026-13-01', '2026-02-30', '2026-1-1', '', 3]) expect(lireHistorique([{ ...a, jour }])).toEqual([]);
+    expect(lireHistorique([faite('2028-02-29')])).toHaveLength(1);
   });
   it('two sessions made from the same one are two sessions', () => {
     const faire = (debut: number) => bilanDe({ seance, faits: [10, 20, 30], debut, jour: '2026-01-01' }, true);

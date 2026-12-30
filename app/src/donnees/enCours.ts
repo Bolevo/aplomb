@@ -20,4 +20,4 @@ export function lireEnCours(brut: unknown): EnCours | null {
   return { ...e, vu: Number.isFinite(e.vu) ? e.vu : e.debut };
 }
 export const CLE_EN_COURS = chez('encours');
-export const { charger: chargerEnCours, garder: garderEnCours } = gardeDe('encours', lireEnCours);
+export const { charger: chargerEnCours, garder: garderEnCours, change: enCoursChange } = gardeDe('encours', lireEnCours);

@@ -4,6 +4,8 @@ export function jourDe(ms: number): string {
   const d = new Date(ms - 4 * 3600_000);
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
+/** Of the calendar, written this way: a 99th of December is not one. */
+export const estUnJour = (j: unknown): j is string => typeof j === 'string' && /^\d{4}-\d\d-\d\d$/.test(j) && !Number.isNaN(Date.parse(`${j}T12:00:00Z`)) && jourPlus(j, 0) === j;
 /** Days from a to b (b - a). */
 export function ecartJours(a: string, b: string): number {
   return Math.round((Date.parse(`${b}T12:00:00Z`) - Date.parse(`${a}T12:00:00Z`)) / 86_400_000);

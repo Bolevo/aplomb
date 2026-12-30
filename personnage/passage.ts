@@ -57,7 +57,8 @@ const allonge2 = v(allonge1, { en: [-0.42, null, 0], pel: 84, buste: 82, tete: 7
 const versHanche: PoseDef = { en: [-0.19, null, -0.09], pel: 82, roul: 20, buste: 74, tete: 66, brasG: sol(0.24, 0.2, [-1, 0, 0.7]), brasD: sol(0.23, 0.15, [-1, 0, 0.7]), jambes: { lev: 85, plan: 0, genou: 92, pointe: 60 } };
 const hanche: PoseDef = { en: [-0.13, null, -0.19], pel: 80, roul: 50, rot: -16, buste: 65, tete: 58, brasG: sol(0.28, 0.28, [-0.8, 0, 0.8]), brasD: sol(0.27, 0.06, [-0.6, 0.3, 0.8]), jambes: { lev: 74, plan: 0, genou: 90, pointe: 40 } };
 const glisse: PoseDef = { en: [-0.07, null, -0.14], pel: 82, roul: 64, rot: -8, buste: 66, tete: 62, brasG: { main: [0.52, null, 0.1], versCoude: [-0.5, -1, 0.1], doigts: [1, 0, -0.1], versPaume: [0, -1, 0], plat: 1, poing: 0 }, brasD: sol(0.3, 0.12, [-0.5, 0.5, 0.7]), jambes: { lev: 62, plan: 0, genou: 90, pointe: 30 } };
-const surCote: PoseDef = { en: [-0.03, null, -0.07], pel: 88, roul: 77, buste: 82, tete: 80, brasG: { main: [0.7, null, 0.02], versCoude: [0.2, 0, -1], doigts: [1, 0, -0.2], versPaume: [0, -1, 0], plat: 1, poing: 0 }, brasD: sol(0.29, 0.22, [0.2, 1, 0.6]), jambes: { lev: 50, plan: 0, genou: 91, pointe: 20 } };
+/** The arm that was under the head slides on the floor, long, to the front of the face. Nearer, its elbow would have no room but in the floor or in the head. */
+const surCote: PoseDef = { en: [-0.03, null, -0.07], pel: 88, roul: 77, buste: 82, tete: 80, brasG: { main: [0.94, null, 0.2], versCoude: [-0.3, 0.2, 1], doigts: [1, 0, -0.2], versPaume: [0, -1, 0], plat: 1, poing: 0 }, brasD: sol(0.29, 0.22, [0.2, 1, 0.6]), jambes: { lev: 50, plan: 0, genou: 91, pointe: 20 } };
 
 // rolling over
 const bascule: PoseDef = { en: [-0.03, null, 0], pel: 90, roul: 42, buste: 88, tete: 84, brasG: { lev: 166, plan: 24, coude: 14, paume: 0, poing: 0.1 }, brasD: sol(0.3, 0.29, [0, 1, 0.6]), jambeG: { lev: 6, plan: 0, genou: 12, pointe: 30 }, jambeD: { lev: 26, plan: 10, genou: 52, pointe: 25 } };

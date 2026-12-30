@@ -112,7 +112,7 @@ describe('le programme', () => {
     const h = suivre([...Array(20).keys()]);
     // Un jour léger se reconnaît d'un jour exigeant. Les routines d'alors n'avaient pas de jour Pilates.
     for (const s of h.filter((x) => x.theme !== 'pilates')) expect(themeDe(sans(s)) === 'mobilite', `${s.jour} ${s.theme}`).toBe(s.theme === 'mobilite');
-    for (const accent of ['abdos', 'jambes', 'haut', 'dos', 'cardio', 'pilates', 'souplesse', 'calme']) {
+    for (const accent of ['haut-du-corps', 'abdos', 'jambes', 'haut', 'dos', 'cardio', 'pilates', 'souplesse', 'calme']) {
       const s = faite(composer({ ...base, accent, routine: 'equilibre' }), base.jour);
       expect(themeDe(sans(s)), accent).toBe(ACCENTS.find((a) => a.id === accent)!.theme);
     }

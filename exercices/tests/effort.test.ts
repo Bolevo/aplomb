@@ -21,7 +21,7 @@ const cas = (accents: string[], minutes = [15]) => accents.flatMap((a) => NIVEAU
 const part = <T,>(l: T[], f: (x: T) => boolean) => l.filter(f).length / l.length;
 
 describe('l’effort attend que le corps soit chaud', () => {
-  it.each(cas(['equilibre', 'muscle', 'cardio', 'pilates', 'jambes', 'haut']))('%s, niveau %i, %i minutes', (accent, niveau, minutes) => {
+  it.each(cas(['equilibre', 'muscle', 'cardio', 'pilates', 'jambes', 'haut', 'haut-du-corps']))('%s, niveau %i, %i minutes', (accent, niveau, minutes) => {
     const chaud = Math.min(REGLAGES.chauffe.max, REGLAGES.chauffe.part * minutes * 60);
     const tot = mois(accent, niveau, minutes).filter(({ s }) => {
       let t = 0;
@@ -61,7 +61,7 @@ describe('une série a une fin', () => {
       for (const x of pas(s)) if (x.bloc !== 'retour') max = Math.max(max, (t = sur(x.e) ? t + x.prep + x.duree : 0));
       return max;
     };
-    for (const [accent, niveau, minutes] of cas(['equilibre', 'muscle', 'pilates', 'dos'])) {
+    for (const [accent, niveau, minutes] of cas(['equilibre', 'muscle', 'pilates', 'dos', 'haut-du-corps'])) {
       const l = [1, 2, 3].flatMap((graine) => mois(accent, niveau, minutes, graine)); // un mois ne suffit pas pour dire « rarement »
       expect(part(l, ({ s }) => plusLongue(s, (e) => e.sollicite.includes('poignets')) > 180), `${accent} ${niveau}, mains`).toBeLessThan(0.1);
       expect(part(l, ({ s }) => plusLongue(s, (e) => e.position === 'ventre') > 150), `${accent} ${niveau}, ventre`).toBeLessThan(0.15);

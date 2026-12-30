@@ -109,6 +109,20 @@ Sur un sol dur, ni le dos, ni les genoux, ni les coudes ne peuvent se poser. L'a
 
 Ce que l'on perd sans tapis, et que rien ne remplace vraiment debout : les enroulés allongés, le gainage latéral, l'oiseau-chien à quatre pattes, le dos à plat ventre, le souffle allongé. Les séances restent équilibrées, avec moins de variété.
 
+### « Haut du corps » : le type de séance du 30/12
+
+Bras, épaules, dos et abdos, sans les jambes. Demandé par une personne qui utilise l'app. Aucun exercice nouveau : sur trente séances d'essai, il en revient une trentaine de différents.
+
+| Constat | Dans l'app |
+|---|---|
+| **Pratique.** Une séance du haut du corps équilibrée pousse et tire ; sans matériel, tirer manque vraiment. Allongé sur le ventre, on fait travailler le haut du dos, légèrement ; un élastique comble le mieux ce manque. ([CUNY](https://pressbooks.cuny.edu/homefitness/chapter/upper-body-workouts-without-equipment/), lu) | Un quart du travail pour le dos, préférence aux tirages : au moins un dans plus de neuf séances sur dix. Un élastique ou des poids doublent la part des tirages |
+| **Pratique.** Poitrine et dos d'abord, puis épaules, bras et abdos : des bras ou des abdos déjà fatigués gênent le reste. Alterner poitrine et dos laisse l'un récupérer pendant que l'autre travaille. ([Smartlog](https://smartlog.jp/144782), guide japonais, lu) | `places` de la recette : les bras tôt, le dos au milieu, les abdos tard. Les quatre premières minutes restent modérées, ce qui fait parfois commencer par le dos ou un gainage |
+| **Pratique.** Une séance bras et abdos en groupes de trois : deux gestes de muscles opposés, puis souvent un d'abdos, sans vraie pause. Le reste de la semaine, les jambes. ([Fitness Blender](https://fitnessblender.com/videos/upper-body-strength-training-and-core-workout-abs-and-upper-body-supersets), lu) | Les muscles alternent hors du temps fort. Le lendemain, « Complet » reprend son tour |
+| **Recherche.** Haut et bas du corps en séances séparées, ou tout le corps chaque fois : même force et même muscle en douze semaines, à travail égal. 50 femmes au départ. ([Pedersen et al. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9107721/), lu) | « Haut du corps » vaut une séance complète, si les jambes ont aussi leurs jours : c'est donc un type pour une fois, pas une routine |
+| **Recherche.** À plat ventre, lever les bras tendus en I, en Y et en T est ce qui active le plus le bas du trapèze, parmi huit exercices de dos ; pour le grand dorsal, ce sont les tractions. 19 hommes, une mesure électrique, pas un progrès. ([mémoire, université du Wisconsin](https://minds.wisc.edu/items/76a74fe2-531c-40aa-a626-45e6fe1581ed), résumé lu) | « L'ange » et « Coudes vers les côtes », sur le ventre, tiennent lieu de tirages sans matériel. Le grand dorsal et les biceps y travaillent peu |
+
+**Ce qui est un jugement** : la part de chaque zone. On lit souvent qu'il faut tirer deux fois plus que pousser pour protéger ses épaules ; aucune étude trouvée ne le montre.
+
 ### Où sont les pieds, dans les exercices allongés
 
 | Constat | Dans l'app |

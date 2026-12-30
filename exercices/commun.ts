@@ -89,8 +89,9 @@ export interface Recette {
   cardio?: number;
   /** Part de chaque partie du corps, en proportion. Ce qui n'est pas nommé n'est jamais proposé. */
   parts: Record<string, number>;
-  /** Jambes, haut du corps et centre ont chacun au moins un exercice, quel que soit le thème. */
-  complete?: boolean;
+  /** Ce que la séance touche au moins une fois, même courte et quel que soit le thème : les grandes zones des thèmes (jambes,
+   *  haut du corps, abdos), ou les parties groupées ici. */
+  complete?: boolean | string[][];
   /** Ordre propre à cette recette, sinon `places` de reglages.json : 0 au début du corps de séance, 1 à la fin. */
   places?: Record<string, number>;
   /** Entre deux exercices d'une même partie, préférence pour celui qui fait monter le souffle. */

@@ -57,7 +57,8 @@ const allonge2 = v(allonge1, { en: [-0.42, null, 0], pel: 84, buste: 82, tete: 7
 const versHanche: PoseDef = { en: [-0.19, null, -0.09], pel: 82, roul: 20, buste: 74, tete: 66, brasG: sol(0.24, 0.2, [-1, 0, 0.7]), brasD: sol(0.23, 0.15, [-1, 0, 0.7]), jambes: { lev: 85, plan: 0, genou: 92, pointe: 60 } };
 const hanche: PoseDef = { en: [-0.13, null, -0.19], pel: 80, roul: 50, rot: -16, buste: 65, tete: 58, brasG: sol(0.28, 0.28, [-0.8, 0, 0.8]), brasD: sol(0.27, 0.06, [-0.6, 0.3, 0.8]), jambes: { lev: 74, plan: 0, genou: 90, pointe: 40 } };
 const glisse: PoseDef = { en: [-0.07, null, -0.14], pel: 82, roul: 64, rot: -8, buste: 66, tete: 62, brasG: { main: [0.52, null, 0.1], versCoude: [-0.5, -1, 0.1], doigts: [1, 0, -0.1], versPaume: [0, -1, 0], plat: 1, poing: 0 }, brasD: sol(0.3, 0.12, [-0.5, 0.5, 0.7]), jambes: { lev: 62, plan: 0, genou: 90, pointe: 30 } };
-const surCote: PoseDef = { en: [-0.03, null, -0.07], pel: 88, roul: 77, buste: 82, tete: 80, brasG: { main: [0.7, null, 0.02], versCoude: [0.2, 0, -1], doigts: [1, 0, -0.2], versPaume: [0, -1, 0], plat: 1, poing: 0 }, brasD: sol(0.29, 0.22, [0.2, 1, 0.6]), jambes: { lev: 50, plan: 0, genou: 91, pointe: 20 } };
+/** The arm that was under the head slides on the floor, long, to the front of the face. Nearer, its elbow would have no room but in the floor or in the head. */
+const surCote: PoseDef = { en: [-0.03, null, -0.07], pel: 88, roul: 77, buste: 82, tete: 80, brasG: { main: [0.94, null, 0.2], versCoude: [-0.3, 0.2, 1], doigts: [1, 0, -0.2], versPaume: [0, -1, 0], plat: 1, poing: 0 }, brasD: sol(0.29, 0.22, [0.2, 1, 0.6]), jambes: { lev: 50, plan: 0, genou: 91, pointe: 20 } };
 
 // rolling over
 const bascule: PoseDef = { en: [-0.03, null, 0], pel: 90, roul: 42, buste: 88, tete: 84, brasG: { lev: 166, plan: 24, coude: 14, paume: 0, poing: 0.1 }, brasD: sol(0.3, 0.29, [0, 1, 0.6]), jambeG: { lev: 6, plan: 0, genou: 12, pointe: 30 }, jambeD: { lev: 26, plan: 10, genou: 52, pointe: 25 } };
@@ -74,7 +75,7 @@ const croise1: PoseDef = { en: [-0.22, null, 0], pel: -6, buste: 6, tete: 4, rot
 /** Half-way between two poses on one foot, the trunk bent: both feet down, half risen. */
 const DEMI_PENCHE: PoseDef = { en: [-0.09, 0.79, 0], pel: 42, buste: 40, tete: 30, bras: { lev: 34, plan: 62, coude: 18, paume: 20 }, jambes: pied(0, 0.09) };
 /** A known way: seconds, and the poses met on it (in the order of the name). */
-const VOIES: [Position, Position, number, Cle[]][] = [
+export const VOIES: [Position, Position, number, Cle[]][] = [
   ['debout', 'quatre-pattes', 7, [[0.11, poidsG], [0.24, fenteHaute], [0.41, genouPose], [0.52, passeGenou], [0.64, deuxGenoux], [0.79, pencheGenoux], [0.89, mainsPosees]]],
   ['debout', 'assis', 6.5, [[0.19, demiSquat], [0.35, accroupi], [0.49, mainCote], [0.65, assisSerre], [0.83, piedsLoin]]],
   ['debout', 'tailleur', 7, [[0.18, demiSquat], [0.33, accroupi], [0.46, mainCote], [0.6, assisSerre], [0.81, croise1]]],
@@ -90,7 +91,7 @@ const VOIES: [Position, Position, number, Cle[]][] = [
 ];
 
 /** From one side to the other, over the back. */
-const RETOURNER: Cle[] = [[0.17, surCote], [0.3, surFlanc], [0.41, versDos], [0.5, v(DOS, { en: [0, null, 0], jambes: { lev: 62, plan: 0, genou: 96, pointe: 10 }, bras: { lev: 56, plan: 20, coude: 50, paume: 0, poing: 0.12 } })], [0.59, miroir(versDos)], [0.7, miroir(surFlanc)], [0.83, miroir(surCote)]];
+export const RETOURNER: Cle[] = [[0.17, surCote], [0.3, surFlanc], [0.41, versDos], [0.5, v(DOS, { en: [0, null, 0], jambes: { lev: 62, plan: 0, genou: 96, pointe: 10 }, bras: { lev: 56, plan: 20, coude: 50, paume: 0, poing: 0.12 } })], [0.59, miroir(versDos)], [0.7, miroir(surFlanc)], [0.83, miroir(surCote)]];
 
 interface Troncon { s: number; cles: Cle[]; vers: Position }
 const LIENS = {} as Record<Position, Troncon[]>;
@@ -493,6 +494,7 @@ function poseSur(ch: Chemin, k: number): { p: PoseN; tour: number } {
   const a = K[j], b = K[j + 1], d = b.u - a.u, x = clamp((u - a.u) / d, 0, 1), z0 = K[j - 1], z1 = K[j + 2];
   const e = entre(a.p, b.p, clamp(x, 1e-6, 1 - 1e-6), z0?.p, z1?.p, z0 ? d / (a.u - z0.u) : 1, z1 ? d / (z1.u - b.u) : 1), p: PoseN = { ...e, G: { ...e.G }, D: { ...e.D } };
   const rythme = { G: smooth(0, 1, x), D: smooth(0, 1, x) }; // how far each knee is
+  const flanc = smooth(40, 70, Math.min(Math.abs(a.p.tronc[3]), Math.abs(b.p.tronc[3]))); // on the side, the arm that carried slides: lifted, it would leave her in the air
   for (const w of ['jambe', 'bras'] as const) {
     const porte = a.p.anc.v[3] < 0.5 || b.p.anc.v[3] < 0.5;
     const moves = (['G', 'D'] as Cote[]).map((c) => {
@@ -512,7 +514,7 @@ function poseSur(ch: Chemin, k: number): { p: PoseN; tour: number } {
       // what carries the body goes one at a time; seated or lying, the two may overlap
       const e = porte ? 0.49 : seule ? 0.6 : 0.7, y = !both ? x : first ? clamp(x / e, 0, 1) : clamp((x - 1 + e) / e, 0, 1), q = entre(a.p, b.p, clamp(y, 1e-6, 1 - 1e-6))[c]; // both descriptions of the limb, always
       if (w === 'jambe') rythme[c] = smooth(0, 1, y);
-      const l = q[w], at = l.v.slice(); at[1] += Math.sin(Math.PI * smooth(0, 1, y)) * Math.min(croise(i) ? 0.17 : 0.07, moves[i] * 0.3);
+      const l = q[w], at = l.v.slice(); at[1] += Math.sin(Math.PI * smooth(0, 1, y)) * Math.min(croise(i) ? 0.17 : 0.07, moves[i] * 0.3) * (w === 'bras' ? 1 - flanc : 1);
       let tour = 0; const h = p[c].bras; // a foot that comes forward outside the hand of its side goes round that arm
       if (w === 'jambe' && h.m === 'cible:sol' && h.v[3] && b.p[c][w].m.endsWith(':sol') && b.p[c][w].v[0] > h.v[0] - 0.2 && b.p[c][w].v[2] > h.v[2] && a.p[c][w].v[0] < h.v[0] - 0.3) tour = Math.sin(Math.PI * smooth(0.05, 0.95, y)) * 0.17;
       at[2] += tour;

@@ -657,7 +657,8 @@ ul {
   font-weight: 600;
   white-space: nowrap;
 }
-.passer button:disabled {
+.passer button:disabled,
+.plus .choix button:disabled {
   opacity: 0.35;
   cursor: default;
 }

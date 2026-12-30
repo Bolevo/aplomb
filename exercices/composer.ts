@@ -274,10 +274,17 @@ const effortMoyen = (gs: Groupe[]) => gs.reduce((t, g) => t + g.e.effort, 0) / g
 const parties = (c: Contexte) => Object.keys(c.recette.parts).filter((p) => c.recette.parts[p]! > 0);
 const secondes = (gs: Groupe[], p: string) => gs.reduce((t, g) => t + (g.bloc === 'corps' && partDe(g.e) === p ? temps(g) : 0), 0);
 
-/** Une séance complète touche chaque grande zone au moins une fois : est-ce que celle de cette partie attend encore ? */
+/** Parmi les zones que cette séance promet de toucher toutes, celle de cette partie, s'il y en a une. */
+const zonePromise = (c: Contexte, p: string): string | undefined => {
+  const { complete } = c.recette;
+  if (Array.isArray(complete)) return complete.find((zone) => zone.includes(p))?.[0];
+  const theme = themeDuGroupe(p);
+  return complete && PAR_THEME.get(theme)?.zone ? theme : undefined;
+};
+/** Est-ce que la zone de cette partie attend encore son exercice ? */
 const attend = (c: Contexte, p: string, deja: Groupe[]) => {
-  const zone = themeDuGroupe(p);
-  return !!c.recette.complete && !!PAR_THEME.get(zone)?.zone && !deja.some((g) => g.bloc === 'corps' && themeDuGroupe(g.e.groupe) === zone);
+  const zone = zonePromise(c, p);
+  return !!zone && !deja.some((g) => g.bloc === 'corps' && zonePromise(c, partDe(g.e)) === zone);
 };
 
 const dureeEveil = (c: Contexte) => Math.max(35, c.cible * c.recette.eveil);
@@ -397,13 +404,14 @@ function choisirCorps(c: Contexte, budget: number, dedans: Groupe[], max = 99): 
     if (g) ajouter({ ...g, place: placeDe(c, g.e) });
   }
   // Les repères du thème ensuite, sans leur laisser plus de la moitié du temps, ni celui d'une zone qui attend.
-  const enAttente = (gs: Groupe[]) => new Set(parties(c).filter((p) => attend(c, p, gs)).map(themeDuGroupe)).size;
+  const enAttente = (gs: Groupe[]) => new Set(parties(c).filter((p) => attend(c, p, gs)).map((p) => zonePromise(c, p))).size;
   if (!dedans.length) for (const lignee of c.reperes) {
     if (reste < budget / 2) break;
     const [g] = remplir(c, 'corps', reste, choisis, (e) => e.lignee === lignee && !tropNeuf(c, e, choisis), () => 0, 1, (_, l) => varianteDuJour(c, l, horsCardio));
     if (!g || reste - temps(g) < 45 * enAttente([...choisis, g])) continue;
     ajouter({ ...g, place: placeDe(c, g.e) });
   }
+  const enchaine = haut >= 4 && tempsFortPossible(c);
   while (choisis.length < max) {
     const tous = [...dedans, ...choisis];
     const ordre = priorites(c, tous);
@@ -411,7 +419,7 @@ function choisirCorps(c: Contexte, budget: number, dedans: Groupe[], max = 99): 
     let g = c.cible >= REGLAGES.progression.cycle.deuxSeries && !ordre.some((p) => attend(c, p, tous))
       ? reprendre(tous, 'corps', reste, 2, (e) => c.reperes.has(e.lignee)) : undefined;
     // Tant que rien ne peut faire un temps fort, on cherche de quoi enchaîner avec un effort déjà choisi.
-    if (!g && haut >= 4 && choisis.length > 1 && !ordre.some((p) => attend(c, p, tous)) && !tous.some((x) => x.fort)) {
+    if (!g && enchaine && choisis.length > 1 && !ordre.some((p) => attend(c, p, tous)) && !tous.some((x) => x.fort)) {
       const duJour = (p: string) => themeDuGroupe(p) === c.zone;
       const trouve = trouverTempsFort(c, tous);
       const seuil = effortMoyen(tous.filter((x) => x.bloc === 'corps'));
@@ -476,12 +484,20 @@ function choisirRetour(c: Contexte, budget: number, dedans: Groupe[], doux: bool
   return [...etirements, ...fin];
 }
 
-/** Le temps fort : deux ou trois efforts de suite sur la même zone, sans changer de position. C'est lui que l'on sent.
- *  Rien que des gestes déjà pratiqués, puisqu'on y met de l'intensité. */
+/** Dans un temps fort, rien que des gestes déjà pratiqués, puisqu'on y met de l'intensité. Au tout début, ils sont tous nouveaux. */
+const pratique = (c: Contexte, e: Exercice) => c.bilan.seances < 3 || c.bilan.lignees.has(e.lignee);
+
+/** Rien à chercher si la personne n'a encore pratiqué aucun enchaînement parmi ce qui peut venir ici : sa première séance sans
+ *  tapis, par exemple. */
+function tempsFortPossible(c: Contexte): boolean {
+  const l = [...LIGNEES.keys()].flatMap((x) => varianteDuJour(c, x)?.e ?? []).filter((e) => COEUR.includes(e.famille) && (estCardio(e) ? c.cardio : !!c.recette.parts[partDe(e)]) && pratique(c, e));
+  return l.some((a, i) => l.some((b, j) => j > i && enchainables(a, b)));
+}
+
+/** Le temps fort : deux ou trois efforts de suite sur la même zone, sans changer de position. C'est lui que l'on sent. */
 function trouverTempsFort(c: Contexte, gs: Groupe[]): Groupe[] {
   const { zones, longueur, prudent } = REGLAGES.tempsFort;
   const n = c.d.niveau === -1 || c.bilan.seances < prudent ? longueur - 1 : longueur;
-  const connu = (g: Groupe) => c.bilan.seances < 3 || c.bilan.lignees.has(g.e.lignee);
   const corps = gs.filter((g) => g.bloc === 'corps');
   const moyen = effortMoyen(corps);
   let choix: Groupe[] = [];
@@ -490,7 +506,7 @@ function trouverTempsFort(c: Contexte, gs: Groupe[]): Groupe[] {
     const bons: Groupe[] = [];
     // La séance commence debout : il faut alors de quoi monter avant le temps fort.
     const max = lieu === 'debout' ? Math.min(n, corps.filter((g) => g.e.position === lieu).length - 1) : n;
-    const possibles = corps.filter((g) => !g.fige && !g.final && zone.includes(partDe(g.e)) && g.e.position === lieu && g.e.effort >= 3 && connu(g));
+    const possibles = corps.filter((g) => !g.fige && !g.final && zone.includes(partDe(g.e)) && g.e.position === lieu && g.e.effort >= 3 && pratique(c, g.e));
     for (const g of possibles.sort((a, b) => b.e.effort - a.e.effort)) {
       const poignets = bons.filter((x) => x.e.sollicite.includes('poignets')).length;
       if (bons.length < max && !bons.some((x) => x.e.id === g.e.id) && !(poignets >= 2 && g.e.sollicite.includes('poignets'))) bons.push(g);
@@ -761,12 +777,12 @@ function contexte(d: Demande, accent: Accent, recette: string, theme: string | u
 /** Secondes gardées à l'échauffement pour le geste qui réchauffe, mise en place comprise. */
 const RECHAUFFER = 54;
 
-/** Ce groupe est seul à tenir une promesse de la séance : du cardio dans son bloc, ou une grande zone du corps. */
+/** Ce groupe est seul à tenir une promesse de la séance : du cardio dans son bloc, ou une zone à toucher. */
 function seulPour(c: Contexte, g: Groupe, gs: Groupe[]): boolean {
   const autres = gs.filter((x) => x !== g && x.bloc === g.bloc);
   if (estCardio(g.e)) return !autres.some((x) => estCardio(x.e));
-  const zone = themeDuGroupe(g.e.groupe);
-  return g.bloc === 'corps' && !!c.recette.complete && !!PAR_THEME.get(zone)?.zone && !autres.some((x) => themeDuGroupe(x.e.groupe) === zone);
+  const zone = zonePromise(c, partDe(g.e));
+  return g.bloc === 'corps' && !!zone && !autres.some((x) => zonePromise(c, partDe(x.e)) === zone);
 }
 
 function assembler(c: Contexte): Groupe[] {

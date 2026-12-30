@@ -3,7 +3,7 @@ import { ACCENTS, CATEGORIES, EXERCICES, NIVEAUX, ajuster, composer, remplacer, 
 import { dureeCycle, enPlace, partDe } from '../commun';
 import { dureeTotale } from '../composer';
 import { simuler } from '../outils/simuler';
-import type { Demande, Seance, SeanceFaite } from '../types';
+import type { Demande, Etape, Seance, SeanceFaite } from '../types';
 
 const base: Demande = { jour: '2027-01-04', minutes: 15, materiel: [], exclus: [], favoris: [], historique: [] };
 const TOUT = ['poids', 'elastique', 'coussin'];
@@ -245,7 +245,7 @@ describe('accessoires', () => {
 });
 
 describe('chaque thème va au bout de son idée', () => {
-  const seances = (d: Partial<Demande>) => Array.from({ length: 20 }, (_, graine) => composer({ ...base, routine: 'souplesse', graine, ...d }));
+  const seances = (d: Partial<Demande>, fois = 20) => Array.from({ length: fois }, (_, graine) => composer({ ...base, routine: 'souplesse', graine, ...d }));
   const souffle = (s: Seance) => s.etapes.filter((x) => EXERCICES[x.ex]!.mouvement === 'respiration').reduce((t, x) => t + x.duree, 0);
 
   it('« Calme » finit par plusieurs minutes de souffle lent, quelle que soit sa durée', () => {
@@ -261,6 +261,53 @@ describe('chaque thème va au bout de son idée', () => {
   it('« Dos » laisse de côté les enroulements et les rotations', () => {
     const gestes = seances({ accent: 'dos' }).flatMap((s) => s.etapes.filter((x) => x.bloc === 'corps').map((x) => EXERCICES[x.ex]!.mouvement));
     expect(gestes.filter((m) => ['flexion', 'rotation', 'adduction'].includes(m)).length / gestes.length).toBeLessThan(0.03);
+  });
+
+  describe('« Haut du corps » : tout ce qui est au-dessus de la taille, et rien d’autre', () => {
+    const ZONES = { bras: ['bras', 'epaules'], dos: ['dos'], abdos: ['ventre', 'taille', 'gainage'] };
+    const TIRER = (x: Etape) => EXERCICES[x.ex]!.mouvement === 'tirer' && partDe(EXERCICES[x.ex]!) === 'dos';
+    const corps = (s: Seance) => s.etapes.filter((x) => x.bloc === 'corps');
+    const part = (l: Etape[], ps: string[]) => l.filter((x) => ps.includes(partDe(EXERCICES[x.ex]!))).reduce((t, x) => t + x.duree, 0) / l.reduce((t, x) => t + x.duree, 0);
+    /** Quelqu'un qui a l'habitude de « Complet », avec un tapis. */
+    const historique = [6, 20].map((jours) => simuler({ niveau: 0, assiduite: 0.9, materiel: [], minutes: 15, echec: 0.03 }, jours).historique);
+    const d = { accent: 'haut-du-corps', routine: 'equilibre', jour: '2027-02-10' };
+
+    it('les bras, le dos et les abdos y sont chaque fois, même en cinq minutes', () => {
+      for (const h of [[], ...historique]) for (const { id: niveau } of NIVEAUX) for (const minutes of [5, 15, 30]) for (const materiel of [[], TOUT]) for (const s of seances({ ...d, historique: h, niveau, minutes, materiel }, 5)) {
+        const nom = `${niveau} ${minutes} ${materiel} : ${corps(s).map((x) => x.ex)}`;
+        for (const ps of Object.values(ZONES)) expect(part(corps(s), ps), nom).toBeGreaterThan(0);
+        expect(part(corps(s), Object.values(ZONES).flat()), nom).toBe(1);
+      }
+    });
+
+    it('un équilibre entre les trois, dès la première fois sans tapis', () => {
+      for (const tapis of [true, false]) for (const h of [[], ...historique]) for (const { id: niveau } of NIVEAUX) {
+        const l = seances({ ...d, historique: h, niveau, ...(tapis ? {} : { tapis }) }).flatMap(corps);
+        const nom = `tapis ${tapis}, ${h.length} séances, niveau ${niveau}`;
+        // Debout, sans accessoire et sans pompe à sa portée, qui débute n'a que trois gestes de bras : les abdos complètent.
+        const peu = !tapis && niveau < 0;
+        for (const [z, min, max] of [['bras', peu ? 0.25 : 0.32, 0.5], ['dos', 0.12, 0.32], ['abdos', 0.28, peu ? 0.58 : 0.48]] as const) {
+          expect(part(l, ZONES[z]), `${z}, ${nom}`).toBeGreaterThan(min);
+          expect(part(l, ZONES[z]), `${z}, ${nom}`).toBeLessThan(max);
+        }
+      }
+    });
+
+    it('on y tire autant que le permet ce que l’on a, et on commence par les bras', () => {
+      for (const materiel of [[], ['poids'], ['elastique']]) for (const h of historique) {
+        const l = seances({ ...d, historique: h, materiel });
+        expect(l.filter((s) => corps(s).some(TIRER)).length / l.length, `${materiel}`).toBeGreaterThan(0.75);
+        const rang = (s: Seance, ps: string[]) => { const r = corps(s).flatMap((x, i) => (ps.includes(partDe(EXERCICES[x.ex]!)) ? [i] : [])); return r.reduce((a, b) => a + b, 0) / r.length; };
+        expect(l.filter((s) => rang(s, ZONES.bras) < rang(s, ZONES.abdos)).length / l.length, `${materiel}`).toBeGreaterThan(0.6);
+      }
+    });
+
+    it('elle finit par étirer la poitrine ou les côtés du dos', () => {
+      for (const s of seances({ ...d, historique: historique[1]! })) {
+        const etires = s.etapes.filter((x) => x.bloc === 'retour').flatMap((x) => EXERCICES[x.ex]!.etire);
+        expect(etires.some((m) => ['pectoraux', 'dorsaux'].includes(m)), s.etapes.map((x) => x.ex).join(' ')).toBe(true);
+      }
+    });
   });
 
   it('« Jambes » étire les jambes', () => {

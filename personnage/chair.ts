@@ -1,7 +1,8 @@
 // The body takes up room: an arm that would go through a thigh, the hips or the chest goes round them.
 // Pure functions of the pose, like the solver: the same moment always gives the same body.
 import { add, clamp, dot, len, mad, mix, mul, perp, qinv, rot, smooth, sub, unit, type V3 } from './maths';
-import type { Cote, Membres, PoseN } from './pose';
+import { affleurer, doigts } from './peau';
+import type { Canal, Cote, Membres, PoseN } from './pose';
 import { auDessus, type Etat, Etat as Nouveau, MOU, NOMS, prise, replier, resoudre } from './solveur';
 
 const ix = (n: string) => NOMS.indexOf(n);
@@ -41,6 +42,8 @@ function libre(m: Membres): number {
 }
 /** Same for both arms. On the way between two exercises (`route` from 0 to 1), a hand is free as soon as it has left the floor. */
 const libres = (P: PoseN, E: Etat, route: number): number[] => (['G', 'D'] as Cote[]).map((c, n) => mix(libre(P[c]), smooth(0.05, 0.14, E.p[COUDES[2 * n + 1]][1]), route));
+/** For each hand: 0 when it is laid on the floor, where it stays, 1 when it can move to rest on the skin. */
+const enlair = (P: PoseN): number[] => (['G', 'D'] as Cote[]).map((c) => { const m = P[c], f = (b: Canal) => (b.m.endsWith(':sol') ? 1 - b.v[3] : 1), a = f(m.bras); return m.vers?.bras ? mix(a, f(m.vers.bras), m.vers.k) : a; });
 /** How to leave a piece of the body from a point inside it. Not straight away from its middle: an arm that crosses a thigh would then
  *  change side all at once. It leaves along a line that starts near the inner side of the piece, so nearly always outwards. */
 function sortir(x: V3, y: Volume, r: number, out: V3, biais: number): V3 | null {
@@ -95,7 +98,7 @@ export function contourner(E: Etat, f2: number[], trou: Cote[] = [], charge: Cha
 
 /** A pose of an exercise, as it is shown. */
 export function tenir(P: PoseN, E: Etat = new Nouveau()): Etat {
-  resoudre(P, E); contourner(E, libres(P, E, 0)); auDessus(E, MOU, 0);
+  const f = enlair(P); resoudre(P, E); contourner(E, libres(P, E, 0)); affleurer(E, f); doigts(E, f); auDessus(E, MOU, 0);
   return E;
 }
 /** How far the elbow and the wrist of each arm are moved, seen from the hips: left elbow, left wrist, right elbow, right wrist (3 numbers each). */
@@ -128,7 +131,7 @@ function poser(P: PoseN, E: Etat, hausse = 0): void {
 /** What the arms need on top of `d` not to go through the body. */
 export function detour(P: PoseN, d: Detour, route: number, E: Etat, trou: Cote[] = [], charge: Charge = VIDE): Detour {
   poser(P, E); const f = libres(P, E, route); devier(E, d, f);
-  const avant = COUDES.map((i) => E.p[i]), q = qinv(E.q[0]); contourner(E, f, trou, charge, route);
+  const avant = COUDES.map((i) => E.p[i]), q = qinv(E.q[0]); contourner(E, f, trou, charge, route); affleurer(E, enlair(P));
   return COUDES.flatMap((i, n) => rot(q, sub(E.p[i], avant[n])));
 }
 
@@ -136,6 +139,6 @@ export function detour(P: PoseN, d: Detour, route: number, E: Etat, trou: Cote[]
 export interface Sol { hausse: number; large: number; bras: Detour }
 /** A pose on the way between two exercises: nothing goes through the floor, and what stands on it stays there. */
 export function resoudrePassage(P: PoseN, sol: Sol, E: Etat = new Nouveau()): Etat {
-  poser(P, E, sol.hausse); devier(E, sol.bras, libres(P, E, sol.large)); auDessus(E, MOU, sol.large);
+  poser(P, E, sol.hausse); devier(E, sol.bras, libres(P, E, sol.large)); doigts(E, enlair(P)); auDessus(E, MOU, sol.large);
   return E;
 }

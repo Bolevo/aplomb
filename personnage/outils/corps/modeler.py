@@ -174,11 +174,16 @@ def part(a):
 want = dict(main=60, avantbras=24, bras=14, pied=60, tibia=34, cuisse=40, tete=50, tronc=120); G = {}
 for i in range(m):
     if tag[i, 0] < 230: G.setdefault(part(N[top[i, 0]]), []).append(i)
-contacts = {}
-for k, l in G.items(): # an even sample of the skin
+def semer(l, k): # an even sample of the skin: k points, each one as far as can be from those before
     l = np.array(l); d = np.full(len(l), 1e9); c = 0; o = []
-    for _ in range(min(len(l), want[k.rstrip('GD')])): o.append(int(l[c])); d = np.minimum(d, ((v[l] - v[l[c]]) ** 2).sum(1)); c = int(d.argmax())
-    contacts[k] = o
+    for _ in range(min(len(l), k)): o.append(int(l[c])); d = np.minimum(d, ((v[l] - v[l[c]]) ** 2).sum(1)); c = int(d.argmax())
+    return o
+contacts = {k: semer(l, want[k.rstrip('GD')]) for k, l in G.items()}
+# what a hand can rest on (peau.ts): closer together, and for the head what is seen of it, hair or skin
+dense = dict(main=110, avantbras=50, bras=60, pied=100, tibia=90, cuisse=170, tete=230, tronc=360); loin = {}
+for i in range(m):
+    if part(N[top[i, 0]]) == 'tete' and v[i, 1] > JT[1] - .03: a = v[i] - JT - [0, .07, 0]; r_ = np.linalg.norm(a); k = (int(np.arccos(a[1] / r_) / np.pi * 14), int((np.arctan2(a[2], a[0]) / np.pi + 1) * 14)); loin[k] = max(loin.get(k, (0, 0)), (r_, i))
+peau = {k: semer(sorted(i for _, i in loin.values()) if k == 'tete' else l, dense[k.rstrip('GD')]) for k, l in G.items()}
 r = lambda a: [round(float(x), 6) for x in a]
-json.dump({'sommets': m, 'triangles': len(tri), 'bas': r(lo), 'haut': r(hi), 'noms': N, 'parent': PAR, 'tete': [[round(float(x), 5) for x in p] for p in J], 'oeil': r(E1), 'rayon': r(sc), 'echelle': ECHELLE, 'contacts': contacts}, open(sortie + '/squelette.json', 'w'), separators=(',', ':'))
+json.dump({'sommets': m, 'triangles': len(tri), 'bas': r(lo), 'haut': r(hi), 'noms': N, 'parent': PAR, 'tete': [[round(float(x), 5) for x in p] for p in J], 'oeil': r(E1), 'rayon': r(sc), 'echelle': ECHELLE, 'contacts': contacts, 'peau': peau}, open(sortie + '/squelette.json', 'w'), separators=(',', ':'))
 print(m, 'points', len(tri), 'triangles', 'eye', E1.round(4), 'top', hi.round(3), 'low', lo.round(3), 'hairline front/ear ok')

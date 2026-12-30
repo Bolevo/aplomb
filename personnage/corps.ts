@@ -1,5 +1,6 @@
 // The mesh of the body, and the sample of its skin that finds the floor.
 import S from './squelette.json';
+import { poserPeau } from './peau';
 import { type Contacts, poserContacts } from './solveur';
 
 export interface Corps { positions: Float32Array; index: Uint16Array; normales: Int8Array; os: Uint8Array; poids: Uint8Array; zones: Uint8Array }
@@ -14,6 +15,7 @@ export function lireCorps(b: ArrayBuffer): Corps {
   for (let i = 0; i < n * 3; i++) positions[i] = S.bas[i % 3] + (q[i] / 65535) * (S.haut[i % 3] - S.bas[i % 3]);
   const corps = { positions, index, normales, os, poids, zones };
   poserContacts(Object.entries(S.contacts as Record<string, number[]>).map(([part, l]) => echantillon(corps, part, l)));
+  poserPeau(Object.entries(S.peau as Record<string, number[]>).map(([part, l]) => ({ ...echantillon(corps, part, l), n: Float32Array.from({ length: l.length * 3 }, (_, i) => normales[l[(i / 3) | 0] * 3 + (i % 3)] / 127) })));
   return corps;
 }
 

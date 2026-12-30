@@ -78,7 +78,7 @@ const ecart = v(pl, { jambeD: { ...tendu(0.36, -0.9), ouv: 8 } }), enRoute = v(p
 
 // ---- running on the spot: pushed by one foot, received by the other, both in the air between the two
 /** Arms of a runner; `k` from -1 (the right one forward) to 1 (the left one). */
-const course = (k: number): PoseDef => { const b = (x: number): Bras => ({ lev: 6 + 42 * x, plan: 2, coude: 92, paume: 0, poing: 0.6 }); return { brasG: b(k), brasD: b(-k) }; };
+const course = (k: number): PoseDef => { const b = (x: number): Bras => ({ lev: 6 + 42 * x, plan: 2, coude: 92, paume: 0, poing: 0.6, ecart: 8 }); return { brasG: b(k), brasD: b(-k) }; };
 const courir = (h: number, d: number, k: number, jambeG: Jambe, jambeD: Jambe): PoseDef => v(DEBOUT, { en: [0, h, d], lacet: -4 * k, rot: 8 * k, trot: -4 * k, pel: 3, buste: 4, tete: 2, ...course(k), jambeG, jambeD });
 const coureur: Cle[] = [
   [0.28, courir(0.845, 0.022, -0.5, leve(52, 74, 20, 0.845, 0, 0.085), sol(-0.03, 0.08, 40))],

@@ -123,9 +123,9 @@ test('a session gone on with in another window is not undone by the one left pau
   // further there: further here
   const e = await lu<EnCours>(page, '/#encours');
   const ecrire = (p: Partial<EnCours>) => autre.evaluate((v) => localStorage.setItem('/#encours', JSON.stringify(v)), { ...e, ...p });
-  await ecrire({ t: 100, faits: [e.seance.etapes[0].duree, 20] });
+  await ecrire({ t: 100, faits: [280] });
   await page.getByRole('button', { name: 'Quitter la séance' }).click();
-  await expect(page.getByRole('dialog')).toContainText('Vous avez fait 1 min');
+  await expect(page.getByRole('dialog')).toContainText('Vous avez fait 5 min');
   await page.goBack();
   await autre.reload();
   // ended there: here too, and the whole of it is kept
